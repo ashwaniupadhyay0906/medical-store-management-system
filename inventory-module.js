@@ -197,3 +197,32 @@
   const oldStart=window.startApp;window.startApp=function(name){const r=oldStart?oldStart(name):undefined;setTimeout(inventoryNav,0);return r};
   inventoryNav();
 })();
+document.addEventListener("click", (e) => {
+    const sidebar = document.querySelector(".sidebar");
+    const overlay = document.querySelector(".sidebar-overlay");
+
+    if (!sidebar) return;
+
+    // Mobile only
+    if (window.innerWidth <= 768) {
+
+        // Inventory ke submenu item par click
+        const submenuItem = e.target.closest(
+            ".sidebar .submenu a, .sidebar .submenu button, .sidebar .sidebar-submenu a"
+        );
+
+        if (submenuItem) {
+            // थोड़ा delay taaki navigation/state update ho jaye
+            setTimeout(() => {
+                sidebar.classList.remove("open");
+                sidebar.classList.remove("active");
+                document.body.classList.remove("sidebar-open");
+
+                if (overlay) {
+                    overlay.classList.remove("active");
+                    overlay.style.display = "";
+                }
+            }, 100);
+        }
+    }
+});
