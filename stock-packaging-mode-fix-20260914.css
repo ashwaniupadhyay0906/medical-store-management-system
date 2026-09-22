@@ -1,0 +1,110 @@
+/* STOCK + PACKAGING + THEME VISIBILITY FIX — 2026-09-14
+   Scoped to the authenticated application only. Public landing page is untouched. */
+
+html[data-msms-theme="dark"] #app .sale-medicine-combobox,
+html[data-msms-theme="night"] #app .sale-medicine-combobox,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .sale-medicine-combobox{
+  color:#e8f2f0 !important;
+}
+html[data-msms-theme="dark"] #app .sale-medicine-options,
+html[data-msms-theme="night"] #app .sale-medicine-options,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .sale-medicine-options{
+  background:#0f181a !important;
+  color:#e8f2f0 !important;
+  border-color:#395055 !important;
+  box-shadow:0 18px 42px rgba(0,0,0,.38) !important;
+}
+html[data-msms-theme="dark"] #app .sale-medicine-option,
+html[data-msms-theme="night"] #app .sale-medicine-option,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .sale-medicine-option{
+  background:#0f181a !important;
+  color:#e8f2f0 !important;
+  -webkit-text-fill-color:#e8f2f0 !important;
+  opacity:1 !important;
+}
+html[data-msms-theme="dark"] #app .sale-medicine-option:hover,
+html[data-msms-theme="night"] #app .sale-medicine-option:hover,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .sale-medicine-option:hover{
+  background:#203336 !important;
+  color:#ffffff !important;
+}
+html[data-msms-theme="dark"] #app .sale-medicine-option strong,
+html[data-msms-theme="night"] #app .sale-medicine-option strong,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .sale-medicine-option strong{
+  color:#f2faf8 !important;
+  -webkit-text-fill-color:#f2faf8 !important;
+  opacity:1 !important;
+}
+html[data-msms-theme="dark"] #app .sale-medicine-option small,
+html[data-msms-theme="night"] #app .sale-medicine-option small,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .sale-medicine-option small{
+  color:#9bb1b0 !important;
+  -webkit-text-fill-color:#9bb1b0 !important;
+  opacity:1 !important;
+}
+html[data-msms-theme="dark"] #app .sale-medicine-option mark,
+html[data-msms-theme="night"] #app .sale-medicine-option mark,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .sale-medicine-option mark{
+  background:#7b6b18 !important;
+  color:#fffbe0 !important;
+  -webkit-text-fill-color:#fffbe0 !important;
+}
+html[data-msms-theme="dark"] #app .sale-medicine-no-result,
+html[data-msms-theme="night"] #app .sale-medicine-no-result,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .sale-medicine-no-result{
+  background:#0f181a !important;
+  color:#9bb1b0 !important;
+}
+
+html[data-msms-theme="dark"] #app .sale-estimate-polished,
+html[data-msms-theme="night"] #app .sale-estimate-polished,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .sale-estimate-polished{
+  background:#3a2d18 !important;
+  color:#f2c875 !important;
+  border:1px solid #654d28 !important;
+  opacity:1 !important;
+}
+html[data-msms-theme="dark"] #app .sale-estimate-polished span,
+html[data-msms-theme="night"] #app .sale-estimate-polished span,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .sale-estimate-polished span{
+  color:#f0b95c !important;
+  -webkit-text-fill-color:#f0b95c !important;
+}
+html[data-msms-theme="dark"] #app .sale-estimate-polished strong,
+html[data-msms-theme="night"] #app .sale-estimate-polished strong,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .sale-estimate-polished strong{
+  color:#fff4d6 !important;
+  -webkit-text-fill-color:#fff4d6 !important;
+  opacity:1 !important;
+}
+
+/* Selected medicine name/details must remain readable in every dark application mode. */
+html[data-msms-theme="dark"] #app .sale-fields-polished label,
+html[data-msms-theme="night"] #app .sale-fields-polished label,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .sale-fields-polished label{
+  color:#dcebe8 !important;
+}
+
+/* Prevent native/legacy hover rules from painting application table rows white. */
+html[data-msms-theme="dark"] #app .content .table tbody tr:hover,
+html[data-msms-theme="night"] #app .content .table tbody tr:hover,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .content .table tbody tr:hover{
+  background:#1d2c2f !important;
+}
+html[data-msms-theme="dark"] #app .content .table tbody tr:hover td,
+html[data-msms-theme="night"] #app .content .table tbody tr:hover td,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .content .table tbody tr:hover td{
+  background:#1d2c2f !important;
+  color:#e8f2f0 !important;
+}
+html[data-msms-theme="dark"] #app .content .table tbody tr:hover td strong,
+html[data-msms-theme="night"] #app .content .table tbody tr:hover td strong,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .content .table tbody tr:hover td strong{
+  color:#f2faf8 !important;
+  -webkit-text-fill-color:#f2faf8 !important;
+}
+
+/* Inventory stock conversion: one base package contains N inner units. */
+html[data-msms-theme="dark"] #app .inventory-module,
+html[data-msms-theme="night"] #app .inventory-module,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .inventory-module{color:#e8f2f0}

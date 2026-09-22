@@ -1,0 +1,7 @@
+Medical Store Management System - Forgot Password & Export Fix
+
+1. Forgot Password no longer asks for email before showing recovery choices.
+2. Recover with security question uses the registered email already present in the login form (or saved account email) and opens the saved security question(s) directly.
+3. Recover with email OTP asks for the registered email only after the Email OTP option is selected, then sends the OTP and allows password reset.
+4. Export/print directory reports now use A4 portrait orientation and wrap table columns so the browser print dialog defaults to portrait instead of landscape.
+5. Existing layout and other workflows were preserved.

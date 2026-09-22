@@ -1,0 +1,11 @@
+MSMS final repair
+
+Fixed:
+- Public landing page raw JavaScript/code leak caused by nested </script> tags inside export-generated HTML strings.
+- Export chooser is now loaded from a dedicated JS file so generated CSV/Excel/PDF HTML cannot terminate the main page script.
+- Export button opens the chooser first; CSV + Excel and Professional PDF are available only after explicit selection.
+- Inventory bulk selection/delete now resolves records by stable selection key and row index fallback, including records without an id.
+- Customer/supplier selection uses the same stable-key fallback.
+- Security/session/customer/supplier fixes from the supplied version are preserved.
+
+Do not open public landing export controls as authenticated app controls; the chooser only intercepts export controls inside #app.

@@ -1,0 +1,764 @@
+/* FINAL THEME POLISH / CROSS-MODULE OVERRIDE
+   This file is intentionally loaded after every feature stylesheet.
+   It fixes legacy hard-coded palette values without changing module logic. */
+
+html[data-msms-theme="dark"],
+html[data-msms-theme="night"],
+html[data-msms-theme="system"][data-msms-system-dark="1"]{
+  --ink:#e8f2f0 !important;
+  --muted:#9bb1b0 !important;
+  --line:#304348 !important;
+  --bg:#0d1416 !important;
+}
+html[data-msms-theme="night"]{
+  --bg:#070b0d !important;
+  --ink:#e8f2f0 !important;
+  --muted:#9bb1b0 !important;
+  --line:#27373b !important;
+}
+html[data-msms-theme="light"],
+html[data-msms-theme="system"][data-msms-system-dark="0"]{
+  --ink:#193641 !important;
+  --muted:#7a9098 !important;
+  --line:#e8eff0 !important;
+  --bg:#f7faf9 !important;
+}
+
+/* Module roots must not keep legacy dark-blue text when the selected mode is dark. */
+html[data-msms-theme="dark"] #app .content .finance-page,
+html[data-msms-theme="night"] #app .content .finance-page,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .content .finance-page,
+html[data-msms-theme="dark"] #app .content .reports-page,
+html[data-msms-theme="night"] #app .content .reports-page,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .content .reports-page,
+html[data-msms-theme="dark"] #app .content .ref-dashboard,
+html[data-msms-theme="night"] #app .content .ref-dashboard,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .content .ref-dashboard,
+html[data-msms-theme="dark"] #app .content .dashboard-page,
+html[data-msms-theme="night"] #app .content .dashboard-page,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .content .dashboard-page{
+  color:#e8f2f0 !important;
+}
+html[data-msms-theme="night"] #app .content .finance-page,
+html[data-msms-theme="night"] #app .content .reports-page,
+html[data-msms-theme="night"] #app .content .ref-dashboard,
+html[data-msms-theme="night"] #app .content .dashboard-page{
+  color:#e8f2f0 !important;
+}
+
+/* Neutral numeric values, KPIs and totals. Semantic positive/negative classes are restored below. */
+html[data-msms-theme="dark"] #app .content .amount,
+html[data-msms-theme="dark"] #app .content .value,
+html[data-msms-theme="dark"] #app .content .total,
+html[data-msms-theme="dark"] #app .content .subtotal,
+html[data-msms-theme="dark"] #app .content .due-total,
+html[data-msms-theme="dark"] #app .content .balance_amount,
+html[data-msms-theme="dark"] #app .content .total_amount,
+html[data-msms-theme="dark"] #app .content .grand_total,
+html[data-msms-theme="dark"] #app .content .paid_amount,
+html[data-msms-theme="dark"] #app .content .return_amount,
+html[data-msms-theme="dark"] #app .content .revised_amount,
+html[data-msms-theme="night"] #app .content .amount,
+html[data-msms-theme="night"] #app .content .value,
+html[data-msms-theme="night"] #app .content .total,
+html[data-msms-theme="night"] #app .content .subtotal,
+html[data-msms-theme="night"] #app .content .due-total,
+html[data-msms-theme="night"] #app .content .balance_amount,
+html[data-msms-theme="night"] #app .content .total_amount,
+html[data-msms-theme="night"] #app .content .grand_total,
+html[data-msms-theme="night"] #app .content .paid_amount,
+html[data-msms-theme="night"] #app .content .return_amount,
+html[data-msms-theme="night"] #app .content .revised_amount,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .content .amount,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .content .value,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .content .total,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .content .subtotal,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .content .due-total,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .content .balance_amount,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .content .total_amount,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .content .grand_total,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .content .paid_amount,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .content .return_amount,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .content .revised_amount,
+html[data-msms-theme="dark"] #app .content .finance-card strong,
+html[data-msms-theme="night"] #app .content .finance-card strong,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .content .finance-card strong,
+html[data-msms-theme="dark"] #app .content .report-card-body>strong,
+html[data-msms-theme="night"] #app .content .report-card-body>strong,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .content .report-card-body>strong,
+html[data-msms-theme="dark"] #app .content .ref-stat-copy strong,
+html[data-msms-theme="night"] #app .content .ref-stat-copy strong,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .content .ref-stat-copy strong,
+html[data-msms-theme="dark"] #app .content .ref-period-total,
+html[data-msms-theme="night"] #app .content .ref-period-total,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .content .ref-period-total{
+  color:#e8f2f0 !important;
+  -webkit-text-fill-color:#e8f2f0 !important;
+}
+
+/* Dashboard stat amounts and dues. */
+html[data-msms-theme="dark"] #app .content .dashboard-stat-cards .card .amount,
+html[data-msms-theme="night"] #app .content .dashboard-stat-cards .card .amount,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .content .dashboard-stat-cards .card .amount,
+html[data-msms-theme="dark"] #app .content .dashboard-outstanding strong,
+html[data-msms-theme="night"] #app .content .dashboard-outstanding strong,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .content .dashboard-outstanding strong{
+  color:#e8f2f0 !important;
+  -webkit-text-fill-color:#e8f2f0 !important;
+}
+
+/* Preserve semantic colors after neutral amount normalization. */
+html[data-msms-theme="dark"] #app .content .report-up,
+html[data-msms-theme="night"] #app .content .report-up,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .content .report-up,
+html[data-msms-theme="dark"] #app .content .finance-amount.positive,
+html[data-msms-theme="night"] #app .content .finance-amount.positive,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .content .finance-amount.positive,
+html[data-msms-theme="dark"] #app .content .ref-dues span:first-child strong,
+html[data-msms-theme="night"] #app .content .ref-dues span:first-child strong,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .content .ref-dues span:first-child strong{
+  color:#31c6ab !important;
+  -webkit-text-fill-color:#31c6ab !important;
+}
+html[data-msms-theme="dark"] #app .content .report-down,
+html[data-msms-theme="night"] #app .content .report-down,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .content .report-down,
+html[data-msms-theme="dark"] #app .content .ref-dues span:nth-child(2) strong,
+html[data-msms-theme="night"] #app .content .ref-dues span:nth-child(2) strong,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .content .ref-dues span:nth-child(2) strong{
+  color:#ff7180 !important;
+  -webkit-text-fill-color:#ff7180 !important;
+}
+
+/* Reports: all white legacy panels, controls, chart grid and payment donut are themed. */
+html[data-msms-theme="dark"] #app .content .report-panel,
+html[data-msms-theme="night"] #app .content .report-panel,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .content .report-panel,
+html[data-msms-theme="dark"] #app .content .reports-tabs,
+html[data-msms-theme="night"] #app .content .reports-tabs,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .content .reports-tabs,
+html[data-msms-theme="dark"] #app .content .reports-date-box,
+html[data-msms-theme="night"] #app .content .reports-date-box,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .content .reports-date-box,
+html[data-msms-theme="dark"] #app .content .reports-presets button,
+html[data-msms-theme="night"] #app .content .reports-presets button,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .content .reports-presets button,
+html[data-msms-theme="dark"] #app .content .reports-export,
+html[data-msms-theme="night"] #app .content .reports-export{
+  background:#172326 !important;
+  color:#e8f2f0 !important;
+  border-color:#304348 !important;
+}
+html[data-msms-theme="night"] #app .content .report-panel,
+html[data-msms-theme="night"] #app .content .reports-tabs,
+html[data-msms-theme="night"] #app .content .reports-date-box,
+html[data-msms-theme="night"] #app .content .reports-presets button,
+html[data-msms-theme="night"] #app .content .reports-export,
+html[data-msms-theme="night"] #app .content .report-card{
+  background:#10181a !important;
+}
+html[data-msms-theme="dark"] #app .content .report-chart,
+html[data-msms-theme="night"] #app .content .report-chart,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .content .report-chart{
+  background:repeating-linear-gradient(to bottom,transparent 0,transparent 39px,#304348 40px) !important;
+  border-color:#304348 !important;
+}
+html[data-msms-theme="dark"] #app .content .report-chart line,
+html[data-msms-theme="night"] #app .content .report-chart line,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .content .report-chart line{
+  stroke:#304348 !important;
+}
+html[data-msms-theme="dark"] #app .content .report-chart-tooltip,
+html[data-msms-theme="night"] #app .content .report-chart-tooltip,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .content .report-chart-tooltip{
+  background:#172326 !important;
+  color:#c7d7d5 !important;
+  border-color:#304348 !important;
+}
+html[data-msms-theme="dark"] #app .content .report-chart-tooltip strong,
+html[data-msms-theme="night"] #app .content .report-chart-tooltip strong,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .content .report-chart-tooltip strong{
+  color:#e8f2f0 !important;
+}
+html[data-msms-theme="dark"] #app .content .report-table td,
+html[data-msms-theme="night"] #app .content .report-table td,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .content .report-table td,
+html[data-msms-theme="dark"] #app .content .report-table th,
+html[data-msms-theme="night"] #app .content .report-table th,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .content .report-table th{
+  color:#e8f2f0 !important;
+  border-color:#304348 !important;
+}
+html[data-msms-theme="dark"] #app .content .payment-donut>div,
+html[data-msms-theme="night"] #app .content .payment-donut>div,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .content .payment-donut>div,
+html[data-msms-theme="dark"] #app .content .payment-summary,
+html[data-msms-theme="night"] #app .content .payment-summary,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .content .payment-summary{
+  background:#172326 !important;
+  color:#e8f2f0 !important;
+}
+html[data-msms-theme="night"] #app .content .payment-donut>div,
+html[data-msms-theme="night"] #app .content .payment-summary{
+  background:#10181a !important;
+}
+html[data-msms-theme="dark"] #app .content .payment-donut span,
+html[data-msms-theme="night"] #app .content .payment-donut span,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .content .payment-donut span{
+  color:#9bb1b0 !important;
+}
+
+/* Finance: hard-coded white donut hole/filter/table values are overridden. */
+html[data-msms-theme="dark"] #app .content .finance-donut-hole,
+html[data-msms-theme="night"] #app .content .finance-donut-hole,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .content .finance-donut-hole{
+  background:#172326 !important;
+  color:#e8f2f0 !important;
+}
+html[data-msms-theme="night"] #app .content .finance-donut-hole{background:#10181a !important;}
+html[data-msms-theme="dark"] #app .content .finance-donut-hole span,
+html[data-msms-theme="night"] #app .content .finance-donut-hole span,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .content .finance-donut-hole span{
+  color:#9bb1b0 !important;
+}
+html[data-msms-theme="dark"] #app .content .finance-filters input,
+html[data-msms-theme="dark"] #app .content .finance-filters select,
+html[data-msms-theme="night"] #app .content .finance-filters input,
+html[data-msms-theme="night"] #app .content .finance-filters select,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .content .finance-filters input,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .content .finance-filters select{
+  background:#0f181a !important;
+  color:#e8f2f0 !important;
+  border-color:#304348 !important;
+}
+html[data-msms-theme="dark"] #app .content .finance-table th,
+html[data-msms-theme="night"] #app .content .finance-table th,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .content .finance-table th{
+  background:#1d2c2f !important;
+  color:#9bb1b0 !important;
+}
+html[data-msms-theme="dark"] #app .content .finance-table td,
+html[data-msms-theme="night"] #app .content .finance-table td,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .content .finance-table td{
+  color:#e8f2f0 !important;
+  border-color:#304348 !important;
+}
+
+/* Dashboard/reference charts and panels. */
+html[data-msms-theme="dark"] #app .content .ref-panel,
+html[data-msms-theme="night"] #app .content .ref-panel,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .content .ref-panel,
+html[data-msms-theme="dark"] #app .content .ref-datebar,
+html[data-msms-theme="night"] #app .content .ref-datebar,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .content .ref-datebar,
+html[data-msms-theme="dark"] #app .content .ref-bottom-stats,
+html[data-msms-theme="night"] #app .content .ref-bottom-stats,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .content .ref-bottom-stats{
+  background:#172326 !important;
+  color:#e8f2f0 !important;
+  border-color:#304348 !important;
+}
+html[data-msms-theme="night"] #app .content .ref-panel,
+html[data-msms-theme="night"] #app .content .ref-datebar,
+html[data-msms-theme="night"] #app .content .ref-bottom-stats{background:#10181a !important;border-color:#27373b !important;}
+html[data-msms-theme="dark"] #app .content .ref-chart-grid line,
+html[data-msms-theme="night"] #app .content .ref-chart-grid line,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .content .ref-chart-grid line{
+  stroke:#304348 !important;
+}
+html[data-msms-theme="dark"] #app .content .ref-chart-dot,
+html[data-msms-theme="night"] #app .content .ref-chart-dot,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .content .ref-chart-dot{
+  stroke:#e8f2f0 !important;
+}
+
+/* Account/settings modal: the screenshot's white Mode dialog body was a legacy .account-section surface. */
+html[data-msms-theme="dark"] #account-modal .account-card,
+html[data-msms-theme="night"] #account-modal .account-card,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #account-modal .account-card,
+html[data-msms-theme="dark"] #account-modal .account-section,
+html[data-msms-theme="night"] #account-modal .account-section,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #account-modal .account-section,
+html[data-msms-theme="dark"] #account-modal .modal-actions,
+html[data-msms-theme="night"] #account-modal .modal-actions,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #account-modal .modal-actions{
+  background:#172326 !important;
+  color:#e8f2f0 !important;
+  border-color:#304348 !important;
+}
+html[data-msms-theme="night"] #account-modal .account-card,
+html[data-msms-theme="night"] #account-modal .account-section,
+html[data-msms-theme="night"] #account-modal .modal-actions{background:#10181a !important;border-color:#27373b !important;}
+html[data-msms-theme="dark"] #account-modal .account-card h2,
+html[data-msms-theme="night"] #account-modal .account-card h2,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #account-modal .account-card h2,
+html[data-msms-theme="dark"] #account-modal .account-card h3,
+html[data-msms-theme="night"] #account-modal .account-card h3,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #account-modal .account-card h3,
+html[data-msms-theme="dark"] #account-modal .account-card label,
+html[data-msms-theme="night"] #account-modal .account-card label,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #account-modal .account-card label,
+html[data-msms-theme="dark"] #account-modal .account-card .option-row,
+html[data-msms-theme="night"] #account-modal .account-card .option-row,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #account-modal .account-card .option-row{
+  color:#e8f2f0 !important;
+}
+html[data-msms-theme="dark"] #account-modal .account-card p,
+html[data-msms-theme="night"] #account-modal .account-card p,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #account-modal .account-card p,
+html[data-msms-theme="dark"] #account-modal .account-card small,
+html[data-msms-theme="night"] #account-modal .account-card small,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #account-modal .account-card small{
+  color:#9bb1b0 !important;
+}
+html[data-msms-theme="dark"] #account-modal .account-card input,
+html[data-msms-theme="dark"] #account-modal .account-card select,
+html[data-msms-theme="dark"] #account-modal .account-card textarea,
+html[data-msms-theme="night"] #account-modal .account-card input,
+html[data-msms-theme="night"] #account-modal .account-card select,
+html[data-msms-theme="night"] #account-modal .account-card textarea,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #account-modal .account-card input,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #account-modal .account-card select,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #account-modal .account-card textarea{
+  background:#0f181a !important;
+  color:#e8f2f0 !important;
+  border-color:#304348 !important;
+  -webkit-text-fill-color:#e8f2f0 !important;
+}
+
+/* Inline legacy white/dark-blue declarations inside the live app are overridden in dark modes.
+   Images/canvases and semantic status/primary elements are excluded. */
+html[data-msms-theme="dark"] #app .content [style*="background:#fff"]:not(img):not(svg):not(canvas):not(.primary):not(.status):not(.warning):not(.danger):not(.okay),
+html[data-msms-theme="dark"] #app .content [style*="background:#fff "]:not(img):not(svg):not(canvas):not(.primary):not(.status):not(.warning):not(.danger):not(.okay),
+html[data-msms-theme="night"] #app .content [style*="background:#fff"]:not(img):not(svg):not(canvas):not(.primary):not(.status):not(.warning):not(.danger):not(.okay),
+html[data-msms-theme="night"] #app .content [style*="background:#fff "]:not(img):not(svg):not(canvas):not(.primary):not(.status):not(.warning):not(.danger):not(.okay),
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .content [style*="background:#fff"]:not(img):not(svg):not(canvas):not(.primary):not(.status):not(.warning):not(.danger):not(.okay),
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .content [style*="background:#fff "]:not(img):not(svg):not(canvas):not(.primary):not(.status):not(.warning):not(.danger):not(.okay){
+  background:#172326 !important;
+}
+html[data-msms-theme="night"] #app .content [style*="background:#fff"]:not(img):not(svg):not(canvas):not(.primary):not(.status):not(.warning):not(.danger):not(.okay){
+  background:#10181a !important;
+}
+
+/* Light/System-light must restore readable legacy values too. */
+html[data-msms-theme="light"] #app .content .finance-page,
+html[data-msms-theme="system"][data-msms-system-dark="0"] #app .content .finance-page,
+html[data-msms-theme="light"] #app .content .reports-page,
+html[data-msms-theme="system"][data-msms-system-dark="0"] #app .content .reports-page,
+html[data-msms-theme="light"] #app .content .ref-dashboard,
+html[data-msms-theme="system"][data-msms-system-dark="0"] #app .content .ref-dashboard,
+html[data-msms-theme="light"] #app .content .dashboard-page,
+html[data-msms-theme="system"][data-msms-system-dark="0"] #app .content .dashboard-page{
+  color:#193641 !important;
+}
+html[data-msms-theme="light"] #app .content .finance-card strong,
+html[data-msms-theme="system"][data-msms-system-dark="0"] #app .content .finance-card strong,
+html[data-msms-theme="light"] #app .content .report-card-body>strong,
+html[data-msms-theme="system"][data-msms-system-dark="0"] #app .content .report-card-body>strong,
+html[data-msms-theme="light"] #app .content .ref-stat-copy strong,
+html[data-msms-theme="system"][data-msms-system-dark="0"] #app .content .ref-stat-copy strong,
+html[data-msms-theme="light"] #app .content .amount,
+html[data-msms-theme="system"][data-msms-system-dark="0"] #app .content .amount{
+  color:#193641 !important;
+  -webkit-text-fill-color:#193641 !important;
+}
+html[data-msms-theme="light"] #account-modal .account-card,
+html[data-msms-theme="system"][data-msms-system-dark="0"] #account-modal .account-card,
+html[data-msms-theme="light"] #account-modal .account-section,
+html[data-msms-theme="system"][data-msms-system-dark="0"] #account-modal .account-section,
+html[data-msms-theme="light"] #account-modal .modal-actions{
+  background:#fff !important;
+  color:#193641 !important;
+  border-color:#e8eff0 !important;
+}
+
+/* =========================================================
+   FINAL VISIBILITY / ACTIVE-STATE PATCH 2026-09-07
+   - Sidebar: every route gets a clear selected state.
+   - Header Administrator/profile menu: follows selected mode.
+   - Mode dialog/options: readable in every mode.
+   - KPI/amount values: never inherit legacy dark-blue text.
+   - Semantic status colors remain intact.
+   ========================================================= */
+
+/* Sidebar navigation — selected item must be unmistakable. */
+html[data-msms-theme="dark"] #app .sidebar .nav-item,
+html[data-msms-theme="night"] #app .sidebar .nav-item,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .sidebar .nav-item{
+  color:#a9bfbd !important;
+  border-radius:9px !important;
+}
+html[data-msms-theme="dark"] #app .sidebar .nav-item.active,
+html[data-msms-theme="night"] #app .sidebar .nav-item.active,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .sidebar .nav-item.active{
+  background:linear-gradient(90deg,#17383b 0%,#1d3437 100%) !important;
+  color:#73ead7 !important;
+  box-shadow:inset 3px 0 0 #0aa58c,0 5px 14px rgba(0,0,0,.16) !important;
+  font-weight:800 !important;
+}
+html[data-msms-theme="night"] #app .sidebar .nav-item.active{
+  background:linear-gradient(90deg,#123033 0%,#17292c 100%) !important;
+  color:#79ebd9 !important;
+}
+html[data-msms-theme="dark"] #app .sidebar .nav-item.active > span,
+html[data-msms-theme="night"] #app .sidebar .nav-item.active > span,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .sidebar .nav-item.active > span{
+  background:#0aa58c !important;
+  color:#fff !important;
+  border-color:#0aa58c !important;
+  box-shadow:0 4px 12px rgba(10,165,140,.22) !important;
+}
+html[data-msms-theme="dark"] #app .sidebar .nav-item:hover,
+html[data-msms-theme="night"] #app .sidebar .nav-item:hover,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .sidebar .nav-item:hover{
+  background:#182d30 !important;
+  color:#e8f2f0 !important;
+}
+html[data-msms-theme="dark"] #app .sidebar .nav-item:not(.active) > span,
+html[data-msms-theme="night"] #app .sidebar .nav-item:not(.active) > span,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .sidebar .nav-item:not(.active) > span{
+  border:1px solid #304348 !important;
+  background:#1a292c !important;
+}
+
+/* Light/System-light selected state. */
+html[data-msms-theme="light"] #app .sidebar .nav-item,
+html[data-msms-theme="system"][data-msms-system-dark="0"] #app .sidebar .nav-item{
+  color:#60777e !important;
+}
+html[data-msms-theme="light"] #app .sidebar .nav-item.active,
+html[data-msms-theme="system"][data-msms-system-dark="0"] #app .sidebar .nav-item.active{
+  background:linear-gradient(90deg,#dff6ee 0%,#eefbf8 100%) !important;
+  color:#087e6d !important;
+  box-shadow:inset 3px 0 0 #0aa58c,0 4px 12px rgba(10,165,140,.08) !important;
+  font-weight:800 !important;
+}
+html[data-msms-theme="light"] #app .sidebar .nav-item.active > span,
+html[data-msms-theme="system"][data-msms-system-dark="0"] #app .sidebar .nav-item.active > span{
+  background:#0aa58c !important;
+  color:#fff !important;
+  border-color:#0aa58c !important;
+}
+html[data-msms-theme="light"] #app .sidebar .nav-item:hover,
+html[data-msms-theme="system"][data-msms-system-dark="0"] #app .sidebar .nav-item:hover{
+  background:#f0fbf8 !important;
+  color:#087e6d !important;
+}
+
+/* Inventory alert badge remains readable in both themes. */
+html[data-msms-theme="dark"] #app .sidebar .nav-item .alert-dot,
+html[data-msms-theme="night"] #app .sidebar .nav-item .alert-dot,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .sidebar .nav-item .alert-dot{
+  background:#f6bc3f !important;
+  color:#172326 !important;
+}
+
+/* Header Administrator/profile dropdown — no white legacy menu in dark/night. */
+html[data-msms-theme="dark"] #app .profile-menu,
+html[data-msms-theme="night"] #app .profile-menu,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .profile-menu,
+html[data-msms-theme="dark"] #app .dashboard-profile-popover,
+html[data-msms-theme="night"] #app .dashboard-profile-popover,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .dashboard-profile-popover{
+  background:#172326 !important;
+  color:#e8f2f0 !important;
+  border:1px solid #304348 !important;
+  box-shadow:0 18px 42px rgba(0,0,0,.42) !important;
+}
+html[data-msms-theme="night"] #app .profile-menu,
+html[data-msms-theme="night"] #app .dashboard-profile-popover{
+  background:#10181a !important;
+  border-color:#27373b !important;
+}
+html[data-msms-theme="dark"] #app .profile-menu .menu-user,
+html[data-msms-theme="night"] #app .profile-menu .menu-user,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .profile-menu .menu-user{
+  border-color:#304348 !important;
+}
+html[data-msms-theme="dark"] #app .profile-menu .menu-user strong,
+html[data-msms-theme="night"] #app .profile-menu .menu-user strong,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .profile-menu .menu-user strong,
+html[data-msms-theme="dark"] #app .profile-menu button,
+html[data-msms-theme="night"] #app .profile-menu button,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .profile-menu button,
+html[data-msms-theme="dark"] #app .dashboard-profile-popover button,
+html[data-msms-theme="night"] #app .dashboard-profile-popover button,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .dashboard-profile-popover button{
+  color:#e8f2f0 !important;
+  background:transparent !important;
+}
+html[data-msms-theme="dark"] #app .profile-menu .menu-user small,
+html[data-msms-theme="night"] #app .profile-menu .menu-user small,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .profile-menu .menu-user small{
+  color:#9bb1b0 !important;
+}
+html[data-msms-theme="dark"] #app .profile-menu button:hover,
+html[data-msms-theme="night"] #app .profile-menu button:hover,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .profile-menu button:hover,
+html[data-msms-theme="dark"] #app .dashboard-profile-popover button:hover,
+html[data-msms-theme="night"] #app .dashboard-profile-popover button:hover,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .dashboard-profile-popover button:hover{
+  background:#20383b !important;
+  color:#73ead7 !important;
+}
+html[data-msms-theme="dark"] #app .profile-menu .logout,
+html[data-msms-theme="night"] #app .profile-menu .logout,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .profile-menu .logout{
+  color:#ff7b86 !important;
+  border-color:#304348 !important;
+}
+
+/* Dashboard profile popover uses its own buttons/classes and therefore needs its own text rules. */
+html[data-msms-theme="dark"] #app .dashboard-profile-popover button span,
+html[data-msms-theme="night"] #app .dashboard-profile-popover button span,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .dashboard-profile-popover button span{
+  color:inherit !important;
+}
+
+/* Light profile menus. */
+html[data-msms-theme="light"] #app .profile-menu,
+html[data-msms-theme="system"][data-msms-system-dark="0"] #app .profile-menu,
+html[data-msms-theme="light"] #app .dashboard-profile-popover,
+html[data-msms-theme="system"][data-msms-system-dark="0"] #app .dashboard-profile-popover{
+  background:#fff !important;
+  color:#193641 !important;
+  border-color:#e1ebeb !important;
+  box-shadow:0 14px 35px rgba(22,58,64,.14) !important;
+}
+html[data-msms-theme="light"] #app .profile-menu button,
+html[data-msms-theme="system"][data-msms-system-dark="0"] #app .profile-menu button,
+html[data-msms-theme="light"] #app .dashboard-profile-popover button,
+html[data-msms-theme="system"][data-msms-system-dark="0"] #app .dashboard-profile-popover button{
+  color:#39545d !important;
+  background:transparent !important;
+}
+html[data-msms-theme="light"] #app .profile-menu button:hover,
+html[data-msms-theme="system"][data-msms-system-dark="0"] #app .profile-menu button:hover,
+html[data-msms-theme="light"] #app .dashboard-profile-popover button:hover,
+html[data-msms-theme="system"][data-msms-system-dark="0"] #app .dashboard-profile-popover button:hover{
+  background:#e8f8f3 !important;
+  color:#0a9a85 !important;
+}
+
+/* Mode/account dialogs: all headings, option rows, radios and separators are readable. */
+html[data-msms-theme="dark"] #account-modal .account-card,
+html[data-msms-theme="night"] #account-modal .account-card,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #account-modal .account-card{
+  background:#172326 !important;
+  color:#e8f2f0 !important;
+  border:1px solid #304348 !important;
+}
+html[data-msms-theme="night"] #account-modal .account-card{background:#10181a !important;border-color:#27373b !important;}
+html[data-msms-theme="dark"] #account-modal .account-card h2,
+html[data-msms-theme="night"] #account-modal .account-card h2,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #account-modal .account-card h2,
+html[data-msms-theme="dark"] #account-modal .account-card h3,
+html[data-msms-theme="night"] #account-modal .account-card h3,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #account-modal .account-card h3,
+html[data-msms-theme="dark"] #account-modal .account-card label,
+html[data-msms-theme="night"] #account-modal .account-card label,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #account-modal .account-card label{
+  color:#e8f2f0 !important;
+}
+html[data-msms-theme="dark"] #account-modal .account-card > p,
+html[data-msms-theme="night"] #account-modal .account-card > p,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #account-modal .account-card > p,
+html[data-msms-theme="dark"] #account-modal .account-section > p,
+html[data-msms-theme="night"] #account-modal .account-section > p,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #account-modal .account-section > p,
+html[data-msms-theme="dark"] #account-modal .option-row small,
+html[data-msms-theme="night"] #account-modal .option-row small,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #account-modal .option-row small{
+  color:#9bb1b0 !important;
+}
+html[data-msms-theme="dark"] #account-modal .account-section,
+html[data-msms-theme="night"] #account-modal .account-section,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #account-modal .account-section,
+html[data-msms-theme="dark"] #account-modal .option-row,
+html[data-msms-theme="night"] #account-modal .option-row,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #account-modal .option-row{
+  border-color:#304348 !important;
+}
+html[data-msms-theme="dark"] #account-modal .option-row strong,
+html[data-msms-theme="night"] #account-modal .option-row strong,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #account-modal .option-row strong{
+  color:#e8f2f0 !important;
+}
+html[data-msms-theme="dark"] #account-modal input,
+html[data-msms-theme="dark"] #account-modal select,
+html[data-msms-theme="dark"] #account-modal textarea,
+html[data-msms-theme="night"] #account-modal input,
+html[data-msms-theme="night"] #account-modal select,
+html[data-msms-theme="night"] #account-modal textarea,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #account-modal input,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #account-modal select,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #account-modal textarea{
+  background:#0f181a !important;
+  color:#e8f2f0 !important;
+  border-color:#304348 !important;
+}
+html[data-msms-theme="dark"] #account-modal input::placeholder,
+html[data-msms-theme="night"] #account-modal input::placeholder,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #account-modal input::placeholder,
+html[data-msms-theme="dark"] #account-modal textarea::placeholder,
+html[data-msms-theme="night"] #account-modal textarea::placeholder,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #account-modal textarea::placeholder{
+  color:#7f9796 !important;
+}
+
+/* KPI amounts in live modules: legacy #142f4c / #17334e values must not disappear on dark. */
+html[data-msms-theme="dark"] #app .content .msms-stat strong,
+html[data-msms-theme="night"] #app .content .msms-stat strong,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .content .msms-stat strong,
+html[data-msms-theme="dark"] #app .content .msms-stat > div,
+html[data-msms-theme="night"] #app .content .msms-stat > div,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .content .msms-stat > div{
+  color:#e8f2f0 !important;
+  -webkit-text-fill-color:#e8f2f0 !important;
+}
+html[data-msms-theme="dark"] #app .content .msms-stat small,
+html[data-msms-theme="night"] #app .content .msms-stat small,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .content .msms-stat small,
+html[data-msms-theme="dark"] #app .content .msms-stat em,
+html[data-msms-theme="night"] #app .content .msms-stat em,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .content .msms-stat em{
+  color:#9bb1b0 !important;
+  -webkit-text-fill-color:#9bb1b0 !important;
+}
+html[data-msms-theme="dark"] #app .content .msms-mini-grid strong,
+html[data-msms-theme="night"] #app .content .msms-mini-grid strong,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .content .msms-mini-grid strong,
+html[data-msms-theme="dark"] #app .content .msms-table td strong,
+html[data-msms-theme="night"] #app .content .msms-table td strong,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .content .msms-table td strong{
+  color:#e8f2f0 !important;
+  -webkit-text-fill-color:#e8f2f0 !important;
+}
+html[data-msms-theme="dark"] #app .content .msms-mini-grid span,
+html[data-msms-theme="night"] #app .content .msms-mini-grid span,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .content .msms-mini-grid span{
+  background:#1d2c2f !important;
+  color:#9bb1b0 !important;
+}
+
+/* Finance cards and all numeric values. */
+html[data-msms-theme="dark"] #app .content .finance-card strong,
+html[data-msms-theme="night"] #app .content .finance-card strong,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .content .finance-card strong,
+html[data-msms-theme="dark"] #app .content .finance-amount,
+html[data-msms-theme="night"] #app .content .finance-amount,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .content .finance-amount{
+  color:#e8f2f0 !important;
+  -webkit-text-fill-color:#e8f2f0 !important;
+}
+html[data-msms-theme="dark"] #app .content .finance-card span,
+html[data-msms-theme="night"] #app .content .finance-card span,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .content .finance-card span,
+html[data-msms-theme="dark"] #app .content .finance-card small,
+html[data-msms-theme="night"] #app .content .finance-card small,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .content .finance-card small{
+  color:#9bb1b0 !important;
+}
+html[data-msms-theme="dark"] #app .content .finance-amount.positive,
+html[data-msms-theme="night"] #app .content .finance-amount.positive,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .content .finance-amount.positive{
+  color:#31c6ab !important;
+  -webkit-text-fill-color:#31c6ab !important;
+}
+
+/* Reports and other KPI-style numeric blocks. */
+html[data-msms-theme="dark"] #app .content .stat-value,
+html[data-msms-theme="night"] #app .content .stat-value,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .content .stat-value,
+html[data-msms-theme="dark"] #app .content .stat-number,
+html[data-msms-theme="night"] #app .content .stat-number,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .content .stat-number,
+html[data-msms-theme="dark"] #app .content .kpi-value,
+html[data-msms-theme="night"] #app .content .kpi-value,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .content .kpi-value{
+  color:#e8f2f0 !important;
+  -webkit-text-fill-color:#e8f2f0 !important;
+}
+
+/* Generic white legacy rows inside administrator dialogs, excluding semantic badges/buttons. */
+html[data-msms-theme="dark"] #app .account-card .account-section,
+html[data-msms-theme="night"] #app .account-card .account-section,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .account-card .account-section{
+  background:transparent !important;
+}
+
+/* Ensure the selected mode itself is visually obvious in the radio rows. */
+html[data-msms-theme="dark"] #account-modal input[type="radio"],
+html[data-msms-theme="night"] #account-modal input[type="radio"],
+html[data-msms-theme="system"][data-msms-system-dark="1"] #account-modal input[type="radio"]{
+  accent-color:#65b7ff !important;
+}
+
+/* =========================================================
+   FINAL LIVE DATE/TIME CONTRAST PATCH 2026-09-07
+   The dashboard clock has legacy hard-coded blue text.  Keep the
+   live date/time clearly highlighted in the selected application mode.
+   ========================================================= */
+html[data-msms-theme="dark"] #app .content .dashboard-live-datetime,
+html[data-msms-theme="night"] #app .content .dashboard-live-datetime,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .content .dashboard-live-datetime{
+  background:linear-gradient(135deg,#172d30 0%,#142326 100%) !important;
+  border-color:#315154 !important;
+  color:#e8f2f0 !important;
+}
+html[data-msms-theme="night"] #app .content .dashboard-live-datetime{
+  background:linear-gradient(135deg,#101f22 0%,#0d1719 100%) !important;
+  border-color:#273b3f !important;
+}
+html[data-msms-theme="dark"] #app .content .dashboard-live-datetime small,
+html[data-msms-theme="night"] #app .content .dashboard-live-datetime small,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .content .dashboard-live-datetime small{
+  color:#83b9b2 !important;
+  -webkit-text-fill-color:#83b9b2 !important;
+}
+html[data-msms-theme="dark"] #app .content .dashboard-live-datetime strong,
+html[data-msms-theme="night"] #app .content .dashboard-live-datetime strong,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .content .dashboard-live-datetime strong{
+  color:#f2fbf9 !important;
+  -webkit-text-fill-color:#f2fbf9 !important;
+  text-shadow:0 0 10px rgba(115,234,215,.08);
+}
+html[data-msms-theme="dark"] #app .content .dashboard-live-icon,
+html[data-msms-theme="night"] #app .content .dashboard-live-icon,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .content .dashboard-live-icon{
+  background:#203a3d !important;
+  color:#73ead7 !important;
+  border-color:#315154 !important;
+}
+html[data-msms-theme="dark"] #app .content .dashboard-live-divider,
+html[data-msms-theme="night"] #app .content .dashboard-live-divider,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .content .dashboard-live-divider{
+  background:#365357 !important;
+}
+
+html[data-msms-theme="light"] #app .content .dashboard-live-datetime,
+html[data-msms-theme="system"][data-msms-system-dark="0"] #app .content .dashboard-live-datetime{
+  background:linear-gradient(135deg,#f5fcfa 0%,#edf8f5 100%) !important;
+  border-color:#d3e9e3 !important;
+  color:#193641 !important;
+}
+html[data-msms-theme="light"] #app .content .dashboard-live-datetime small,
+html[data-msms-theme="system"][data-msms-system-dark="0"] #app .content .dashboard-live-datetime small{
+  color:#5f7b83 !important;
+  -webkit-text-fill-color:#5f7b83 !important;
+}
+html[data-msms-theme="light"] #app .content .dashboard-live-datetime strong,
+html[data-msms-theme="system"][data-msms-system-dark="0"] #app .content .dashboard-live-datetime strong{
+  color:#123f49 !important;
+  -webkit-text-fill-color:#123f49 !important;
+}
+html[data-msms-theme="light"] #app .content .dashboard-live-icon,
+html[data-msms-theme="system"][data-msms-system-dark="0"] #app .content .dashboard-live-icon{
+  background:#fff !important;
+  color:#079b86 !important;
+  border-color:#d3e9e3 !important;
+}
+html[data-msms-theme="light"] #app .content .dashboard-live-divider,
+html[data-msms-theme="system"][data-msms-system-dark="0"] #app .content .dashboard-live-divider{
+  background:#cfe2dd !important;
+}

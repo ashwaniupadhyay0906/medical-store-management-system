@@ -1,0 +1,49 @@
+/* Real UI fix v8: public header contrast, stock-location UX, and footer-safe notifications. */
+
+/* Public landing page: never allow the brand/title to become low-contrast in dark modes. */
+.public-page .public-logo,
+.public-page .public-logo *{
+  color:#173f4b !important;
+  -webkit-text-fill-color:#173f4b !important;
+}
+.public-page .public-logo small{
+  color:#6d8992 !important;
+  -webkit-text-fill-color:#6d8992 !important;
+}
+
+html[data-msms-theme="dark"] .public-page .public-logo,
+html[data-msms-theme="night"] .public-page .public-logo,
+html[data-msms-theme="system"][data-msms-system-dark="1"] .public-page .public-logo,
+html[data-msms-theme="dark"] .public-page .public-logo > *,
+html[data-msms-theme="night"] .public-page .public-logo > *,
+html[data-msms-theme="system"][data-msms-system-dark="1"] .public-page .public-logo > *{
+  color:#f2fffc !important;
+  -webkit-text-fill-color:#f2fffc !important;
+}
+html[data-msms-theme="dark"] .public-page .public-logo small,
+html[data-msms-theme="night"] .public-page .public-logo small,
+html[data-msms-theme="system"][data-msms-system-dark="1"] .public-page .public-logo small{
+  color:#8fd9ce !important;
+  -webkit-text-fill-color:#8fd9ce !important;
+}
+
+/* Keep public header controls visible and readable in every supported mode. */
+.public-page .public-nav .public-actions{display:flex !important;align-items:center !important;visibility:visible !important;opacity:1 !important;}
+.public-page .public-nav .public-secondary{color:#41616a !important;background:#fff !important;border-color:#d4e4e3 !important;}
+.public-page .public-nav .public-primary{color:#fff !important;background:#0a9a85 !important;}
+html[data-msms-theme="dark"] .public-page .public-nav .public-secondary,
+html[data-msms-theme="night"] .public-page .public-nav .public-secondary,
+html[data-msms-theme="system"][data-msms-system-dark="1"] .public-page .public-nav .public-secondary{
+  background:#162529 !important;color:#effaf7 !important;border-color:#3d5a5f !important;
+}
+
+/* Stock location: make the empty-field state unambiguous and move validation focus back to the field. */
+#app #new-stock-location::placeholder{color:#789096 !important;opacity:1 !important;font-weight:500 !important;}
+#app #new-stock-location:focus{border-color:var(--teal,#0a9a85) !important;box-shadow:0 0 0 3px rgba(10,154,133,.12) !important;}
+
+/* Toast must never sit over the account/profile footer. */
+#app .toast{bottom:88px !important;z-index:10020 !important;max-width:min(420px,calc(100vw - 40px)) !important;}
+@media(max-width:700px){#app .toast{bottom:76px !important;right:14px !important;max-width:calc(100vw - 28px) !important;}}
+
+/* The account footer belongs to normal document flow; it must not be fixed/sticky. */
+#app #account-footer.detailed-account-footer{position:relative !important;top:auto !important;bottom:auto !important;}

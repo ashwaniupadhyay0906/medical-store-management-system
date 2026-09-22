@@ -1,0 +1,47 @@
+.profile-avatar{position:relative!important;overflow:hidden!important;border:2px solid #e6f5f1!important;box-shadow:0 4px 12px rgba(10,154,133,.18)!important}
+.profile-avatar img{position:absolute!important;inset:0!important;display:block!important;width:100%!important;height:100%!important;max-width:none!important;object-fit:cover!important;object-position:center!important;transform:scale(1.04)!important}
+.profile-avatar img:not(.hidden)+span{display:none!important}
+.profile>.profile-avatar{width:44px!important;height:44px!important;padding:0!important;background:#e4af78!important;cursor:pointer}
+.profile-menu .profile-avatar{width:42px!important;height:42px!important;padding:0!important}
+.profile-avatar.has-photo{cursor:zoom-in}
+.profile-photo-edit{position:absolute;right:-3px;bottom:-3px;width:24px;height:24px;border:2px solid #fff;border-radius:50%;display:grid;place-items:center;background:#087d70;color:#fff;font-size:12px;line-height:1;box-shadow:0 3px 10px rgba(8,125,112,.32);z-index:4;cursor:pointer}
+.profile-photo-edit:hover{background:#064f49;transform:scale(1.06)}
+.account-photo .profile-avatar{width:76px!important;height:76px!important;border-width:3px!important}
+.profile-photo-preview{display:grid;place-items:center;min-height:360px;max-height:68vh;overflow:hidden;border-radius:14px;background:linear-gradient(135deg,#edf8f5,#f8fbfa);border:1px solid #d8ebe5}
+.profile-photo-preview img{width:min(100%,520px);max-height:66vh;object-fit:contain;display:block}
+.sidebar .logo.logo-with-brand-image{display:flex;flex-direction:row;align-items:center;gap:10px;padding-bottom:22px}
+.sidebar .logo .sidebar-brand-logo{width:46px;height:46px;display:block;object-fit:cover;border:1px solid #cfe8e1;border-radius:13px;background:#fff;box-shadow:0 5px 14px rgba(10,91,79,.13);flex:none}
+.breadcrumbs{flex:1 1 auto;min-width:0}.breadcrumbs h1.has-store-welcome{display:flex;align-items:center;gap:12px;line-height:1.25;flex-wrap:nowrap;white-space:nowrap}
+.breadcrumbs h1 .store-welcome{display:inline-flex;align-items:center;padding:1px 8px;border-radius:7px;background:linear-gradient(120deg,#047f83,#0baf7a);border:1px solid #058c78;color:#fff;font:700 21px/1.25 'Plus Jakarta Sans',sans-serif;letter-spacing:-.45px;box-shadow:0 4px 11px rgba(8,145,119,.18)}
+.auth-art .brand,.mobile-brand,.public-brand-with-logo{gap:10px!important}
+.auth-brand-logo,.mobile-brand-logo,.public-brand-logo{width:42px;height:42px;object-fit:cover;border-radius:13px;background:#fff;border:1px solid rgba(255,255,255,.45);box-shadow:0 5px 16px rgba(0,0,0,.16);flex:none}
+.mobile-brand-logo,.public-brand-logo{border-color:#cfe9e2;box-shadow:0 4px 12px rgba(10,91,79,.12)}
+@media(max-width:1050px){.breadcrumbs h1.has-store-welcome{gap:8px}.breadcrumbs h1 .store-welcome{font-size:16px;padding:2px 7px}}
+@media(max-width:900px){.breadcrumbs h1.has-store-welcome{gap:7px;align-items:flex-start;flex-direction:column;white-space:normal}.breadcrumbs h1 .store-welcome{font-size:15px;padding:4px 9px}}
+@media(max-width:700px){.sidebar .logo .sidebar-brand-logo{width:38px;height:38px}}
+
+/* Brand and help panel remain fixed; only the navigation list scrolls. */
+.sidebar{overflow:hidden!important}
+.sidebar .logo{flex:0 0 auto!important}
+.sidebar nav{flex:1 1 auto!important;min-height:0!important;overflow-y:auto!important;overflow-x:hidden!important;padding:4px 0 12px!important;scrollbar-gutter:stable}
+.sidebar-bottom{flex:0 0 auto!important;position:relative;z-index:2;background:#fff;padding-top:8px}
+
+/* Use fixed grid rows so nav never overlaps the logo or the help section. */
+.sidebar{display:grid!important;grid-template-rows:120px minmax(0,1fr) auto!important;height:100vh!important;padding-bottom:14px!important;box-sizing:border-box!important}
+.sidebar>.logo{grid-row:1!important;min-height:0!important;position:relative!important;z-index:5!important;background:#fff!important;overflow:hidden!important}
+.sidebar nav{grid-row:2!important;height:100%!important;margin:0!important}
+.sidebar .sidebar-bottom{grid-row:3!important;margin-top:0!important;z-index:5!important}
+
+.public-contact h3{display:flex;align-items:center;gap:10px}.footer-system-logo{width:38px;height:38px;object-fit:cover;border-radius:11px;background:#fff;border:1px solid rgba(205,241,231,.6);box-shadow:0 4px 12px rgba(0,0,0,.18);flex:none}
+
+/* Keep navigation inside its own scroll area below the fixed brand block. */
+.sidebar>.logo{flex:none;position:relative;z-index:2;background:#fff}.sidebar>nav{flex:1 1 auto;min-height:0;overflow-y:auto;overflow-x:hidden;overscroll-behavior:contain;padding:1px 4px 8px 0;scrollbar-gutter:stable}.sidebar>.sidebar-bottom{flex:none;position:relative;z-index:2;background:#fff;padding-top:8px}.sidebar>nav::-webkit-scrollbar{width:7px}.sidebar>nav::-webkit-scrollbar-thumb{background:#9ab1b0;border-radius:10px}.sidebar>nav::-webkit-scrollbar-track{background:transparent}
+
+/* Attractive, colourful sidebar navigation. */
+.sidebar .nav-item{position:relative;overflow:hidden;transition:transform .18s ease,background .18s ease,color .18s ease,box-shadow .18s ease}
+.sidebar .nav-item>span{width:25px;height:25px;display:grid;place-items:center;border-radius:7px;background:#edf6f5;color:#168d7c;font-size:14px;transition:background .18s ease,color .18s ease}
+.sidebar .nav-item:hover{transform:translateX(3px);background:#f0fbf8;color:#067f70;box-shadow:0 5px 14px rgba(11,120,103,.08)}
+.sidebar .nav-item.active{background:linear-gradient(100deg,#dff6ee,#ecfbf6);box-shadow:inset 3px 0 0 #0aa58c;color:#057d6c}
+.sidebar .nav-item.active>span{background:#0aa58c;color:#fff}
+.sidebar .nav-item[data-page="billing"]>span{background:#e7f7f3;color:#008f78}.sidebar .nav-item[data-page="purchases"]>span{background:#eef4ff;color:#467bd0}.sidebar .nav-item[data-page="returns"]>span{background:#fff1e7;color:#d47a18}.sidebar .nav-item[data-page="medicines"]>span{background:#f2edff;color:#805ec8}.sidebar .nav-item[data-page="inventory"]>span{background:#fff5df;color:#c78410}.sidebar .nav-item[data-page="customers"]>span{background:#e7f8fb;color:#178da5}.sidebar .nav-item[data-page="suppliers"]>span{background:#fbeaf0;color:#ba5577}.sidebar .nav-item[data-page="expenses"]>span{background:#fff0ed;color:#c8674e}.sidebar .nav-item[data-page="sales-dues"]>span,.sidebar .nav-item[data-page="purchase-dues"]>span{background:#fff4df;color:#c68113}.sidebar .nav-item[data-page="reports"]>span{background:#e9f1ff;color:#477dd4}.sidebar .nav-item[data-page="staff"]>span{background:#eff4f3;color:#587279}.sidebar .nav-item[data-page="settings"]>span{background:#f2eeff;color:#7864c1}
+@media(max-width:720px){.sidebar .nav-item:hover{transform:none}.sidebar .nav-item>span{width:23px;height:23px}}

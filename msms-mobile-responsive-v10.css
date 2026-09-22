@@ -1,0 +1,171 @@
+/* MSMS V10 — mobile responsive stabilization only.
+   Keeps desktop layout unchanged.  Mobile summary cards stay 2-up and wide tables scroll instead of collapsing. */
+
+@media (max-width: 760px){
+  /* Finance / Expenses & Income summary cards: 2 x 2. */
+  #app .content .finance-cards{
+    display:grid !important;
+    grid-template-columns:repeat(2,minmax(0,1fr)) !important;
+    gap:8px !important;
+    width:100% !important;
+    min-width:0 !important;
+  }
+  #app .content .finance-cards .finance-card{
+    min-width:0 !important;
+    width:auto !important;
+    min-height:116px !important;
+    padding:13px !important;
+    box-sizing:border-box !important;
+  }
+  #app .content .finance-card span{
+    margin-left:46px !important;
+    font-size:10px !important;
+    line-height:1.25 !important;
+  }
+  #app .content .finance-card strong{
+    margin:7px 0 5px 46px !important;
+    font-size:18px !important;
+    line-height:1.15 !important;
+    white-space:nowrap !important;
+  }
+  #app .content .finance-card small{
+    margin-left:46px !important;
+    font-size:8px !important;
+    line-height:1.3 !important;
+  }
+  #app .content .finance-icon{
+    left:12px !important;
+    top:13px !important;
+    width:34px !important;
+    height:34px !important;
+    font-size:14px !important;
+  }
+
+  /* Reports summary cards: 2 columns on small screens, not one card per row. */
+  #app .content .reports-cards{
+    display:grid !important;
+    grid-template-columns:repeat(2,minmax(0,1fr)) !important;
+    gap:8px !important;
+    width:100% !important;
+    min-width:0 !important;
+  }
+  #app .content .reports-cards .report-card{
+    min-width:0 !important;
+    width:auto !important;
+    min-height:100px !important;
+    padding:12px !important;
+    gap:8px !important;
+    box-sizing:border-box !important;
+  }
+  #app .content .reports-cards .report-card-icon{
+    width:32px !important;
+    height:32px !important;
+    flex:0 0 32px !important;
+    font-size:14px !important;
+  }
+  #app .content .reports-cards .report-card-body{
+    min-width:0 !important;
+  }
+  #app .content .reports-cards .report-card-body>span{
+    font-size:8px !important;
+    line-height:1.2 !important;
+  }
+  #app .content .reports-cards .report-card-body>strong{
+    font-size:16px !important;
+    line-height:1.15 !important;
+    margin:5px 0 3px !important;
+    white-space:nowrap !important;
+  }
+  #app .content .reports-cards .report-card-body>small,
+  #app .content .reports-cards .report-card-trend{
+    font-size:8px !important;
+    line-height:1.2 !important;
+  }
+
+  /* Staff table: preserve readable column widths and allow native horizontal scrolling. */
+  #app .content .msms-staff-table-card{
+    width:100% !important;
+    max-width:100% !important;
+    min-width:0 !important;
+    overflow-x:auto !important;
+    overflow-y:hidden !important;
+    -webkit-overflow-scrolling:touch !important;
+    box-sizing:border-box !important;
+  }
+  #app .content .msms-staff-table-card .msms-staff-table{
+    width:max-content !important;
+    min-width:980px !important;
+    max-width:none !important;
+    table-layout:auto !important;
+  }
+  #app .content .msms-staff-table-card .msms-staff-table th,
+  #app .content .msms-staff-table-card .msms-staff-table td{
+    white-space:nowrap !important;
+    word-break:normal !important;
+    overflow-wrap:normal !important;
+  }
+  #app .content .msms-staff-table-card .msms-staff-name{
+    min-width:190px !important;
+    white-space:nowrap !important;
+  }
+
+  /* Finance transaction tables remain horizontally scrollable on mobile. */
+  #app .content .finance-table-wrap{
+    width:100% !important;
+    max-width:100% !important;
+    overflow-x:auto !important;
+    overflow-y:hidden !important;
+    -webkit-overflow-scrolling:touch !important;
+  }
+  #app .content .finance-table-wrap .finance-table{
+    width:max-content !important;
+    min-width:980px !important;
+  }
+
+  /* Reports tables: preserve columns and scroll instead of crushing text. */
+  #app .content .report-table-wrap{
+    width:100% !important;
+    max-width:100% !important;
+    overflow-x:auto !important;
+    overflow-y:hidden !important;
+    -webkit-overflow-scrolling:touch !important;
+  }
+  #app .content .report-table-wrap .report-table{
+    width:max-content !important;
+    min-width:620px !important;
+  }
+
+  /* Keep small-screen page content inside the viewport. */
+  #app .content .finance-page,
+  #app .content .reports-page,
+  #app .content .msms-staff-page{
+    min-width:0 !important;
+    max-width:100% !important;
+  }
+}
+
+@media (max-width:430px){
+  #app .content .finance-cards,
+  #app .content .reports-cards{
+    gap:7px !important;
+  }
+  #app .content .finance-cards .finance-card{
+    min-height:112px !important;
+    padding:11px !important;
+  }
+  #app .content .finance-card span{font-size:9px !important;margin-left:43px !important;}
+  #app .content .finance-card strong{font-size:17px !important;margin-left:43px !important;}
+  #app .content .finance-card small{font-size:7.5px !important;margin-left:43px !important;}
+  #app .content .finance-icon{left:10px !important;top:11px !important;width:31px !important;height:31px !important;}
+
+  #app .content .reports-cards .report-card{
+    min-height:96px !important;
+    padding:10px !important;
+  }
+  #app .content .reports-cards .report-card-icon{
+    width:30px !important;
+    height:30px !important;
+    flex-basis:30px !important;
+  }
+  #app .content .reports-cards .report-card-body>strong{font-size:15px !important;}
+}

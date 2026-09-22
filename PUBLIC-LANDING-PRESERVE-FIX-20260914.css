@@ -1,0 +1,164 @@
+/* PUBLIC LANDING PAGE PRESERVATION — 2026-09-14
+   Desktop reference: logo left, Features/How it works/Security centered,
+   Log in + Create account right. No hamburger on desktop.
+   Theme changes are palette-only; geometry/layout stays identical.
+*/
+
+/* Desktop public header: use a stable three-zone grid so the middle nav
+   cannot disappear or drift when the theme changes. */
+#public-home .public-nav{
+  display:grid !important;
+  grid-template-columns:minmax(0,1fr) auto minmax(0,1fr) !important;
+  align-items:center !important;
+  width:100% !important;
+  min-height:82px !important;
+  height:82px !important;
+  box-sizing:border-box !important;
+  padding:0 7% !important;
+  gap:24px !important;
+}
+#public-home .public-logo{
+  grid-column:1 !important;
+  justify-self:start !important;
+  flex:none !important;
+  min-width:0 !important;
+}
+#public-home .public-nav nav{
+  grid-column:2 !important;
+  display:flex !important;
+  align-items:center !important;
+  justify-content:center !important;
+  gap:30px !important;
+  position:static !important;
+  margin:0 !important;
+  padding:0 !important;
+}
+#public-home .public-actions{
+  grid-column:3 !important;
+  justify-self:end !important;
+  display:flex !important;
+  align-items:center !important;
+  justify-content:flex-end !important;
+  gap:10px !important;
+  margin-left:0 !important;
+}
+#public-home .public-menu-toggle{
+  display:none !important;
+}
+#public-home .public-nav nav a{
+  display:inline-flex !important;
+  align-items:center !important;
+  white-space:nowrap !important;
+}
+
+/* Keep the landing page's existing visual language across all theme modes.
+   Only colors/shadows change below; sizing, spacing, typography and layout do not. */
+#public-home .public-page,
+#public-home .public-nav,
+#public-home .public-hero,
+#public-home .public-section,
+#public-home .public-section.light,
+#public-home .public-preview,
+#public-home .public-card,
+#public-home .public-contact,
+#public-home .public-footer{
+  box-sizing:border-box !important;
+}
+#public-home .public-page *{
+  transition-property:color,background-color,border-color,box-shadow !important;
+}
+#public-home .public-card:hover,
+#public-home .preview-stats div:hover{
+  transform:none !important;
+}
+
+/* Desktop footer: use the full available width instead of leaving a large
+   unused area on the right. */
+#public-home .public-contact.footer-enhanced{
+  width:100% !important;
+  max-width:none !important;
+  display:grid !important;
+  grid-template-columns:minmax(0,1.35fr) minmax(250px,.85fr) minmax(280px,1.15fr) !important;
+  grid-template-rows:auto !important;
+  gap:28px 38px !important;
+  align-items:start !important;
+  padding:34px 7% 28px !important;
+  margin:0 !important;
+}
+#public-home .public-footer-brand{
+  grid-column:1 !important;
+  grid-row:1 !important;
+  min-width:0 !important;
+}
+#public-home .footer-creator{
+  grid-column:2 !important;
+  grid-row:1 !important;
+  min-width:0 !important;
+  border-left:1px solid rgba(177,230,220,.28) !important;
+  border-top:0 !important;
+  padding:0 0 0 28px !important;
+}
+#public-home .footer-access{
+  grid-column:3 !important;
+  grid-row:1 !important;
+  width:auto !important;
+  max-width:none !important;
+  justify-self:stretch !important;
+  min-width:0 !important;
+  text-align:left !important;
+  border-top:0 !important;
+  border-left:1px solid rgba(177,230,220,.28) !important;
+  padding:0 0 0 28px !important;
+}
+#public-home .footer-access-copy{
+  max-width:none !important;
+  margin:0 !important;
+}
+
+/* Tablet/phone: restore the compact responsive navigation intentionally. */
+@media (max-width:1024px){
+  #public-home .public-nav{
+    display:flex !important;
+    height:auto !important;
+    min-height:68px !important;
+    padding:12px 4% !important;
+    gap:12px !important;
+  }
+  #public-home .public-nav nav{
+    display:none !important;
+  }
+  #public-home .public-actions{
+    display:flex !important;
+    margin-left:auto !important;
+  }
+  #public-home .public-menu-toggle{
+    display:inline-flex !important;
+    align-items:center !important;
+    justify-content:center !important;
+  }
+  #public-home .public-contact.footer-enhanced{
+    grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr) !important;
+    grid-template-rows:auto auto !important;
+    gap:18px 16px !important;
+    padding:26px 4% 22px !important;
+  }
+  #public-home .public-footer-brand{grid-column:1 !important;grid-row:1 !important}
+  #public-home .footer-creator{
+    grid-column:2 !important;grid-row:1 !important;
+    border-left:1px solid rgba(177,230,220,.28) !important;
+    border-top:0 !important;
+    padding:0 0 0 16px !important;
+  }
+  #public-home .footer-access{
+    grid-column:1 / -1 !important;grid-row:2 !important;
+    border-left:0 !important;
+    border-top:1px solid rgba(177,230,220,.28) !important;
+    padding:15px 4px 0 !important;
+    text-align:center !important;
+  }
+}
+
+@media (max-width:700px){
+  #public-home .public-nav{padding:11px 14px !important;min-height:70px !important}
+  #public-home .public-contact.footer-enhanced{padding:26px 18px 22px !important}
+}

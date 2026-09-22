@@ -1,0 +1,480 @@
+
+/* ============================================================
+   MSMS V22 — FINAL RESPONSIVE DASHBOARD OVERRIDE
+   Based directly on V20. Desktop/laptop/large-screen layout is
+   intentionally preserved. Only tablet/phone presentation is changed.
+   ============================================================ */
+
+/* ---------- Header: never allow controls to overlap ---------- */
+#app .workspace > header{
+  box-sizing:border-box!important;
+  min-width:0!important;
+  display:flex!important;
+  align-items:center!important;
+}
+
+#app .workspace > header .breadcrumbs{
+  min-width:0!important;
+  flex:1 1 auto!important;
+  overflow:visible!important;
+}
+
+#app .workspace > header .breadcrumbs h1{
+  min-width:0!important;
+  overflow:visible!important;
+  text-overflow:clip!important;
+}
+
+#app .workspace > header .header-actions{
+  flex:0 0 auto!important;
+  min-width:max-content!important;
+  display:flex!important;
+  align-items:center!important;
+  justify-content:flex-end!important;
+  gap:8px!important;
+  position:relative!important;
+  z-index:50!important;
+}
+
+#app .workspace > header .header-actions .icon-btn,
+#app .workspace > header .header-actions .global-search-button,
+#app .workspace > header .header-actions .notification{
+  box-sizing:border-box!important;
+  flex:0 0 36px!important;
+  width:36px!important;
+  min-width:36px!important;
+  height:36px!important;
+  min-height:36px!important;
+  margin:0!important;
+  padding:0!important;
+  display:grid!important;
+  place-items:center!important;
+  position:relative!important;
+}
+
+#app .workspace > header .header-actions .notification{
+  display:grid!important;
+  visibility:visible!important;
+  opacity:1!important;
+}
+
+#app .workspace > header .header-actions .notification i{
+  position:absolute!important;
+  right:5px!important;
+  top:5px!important;
+}
+
+/* ---------- Dashboard welcome: give it its own clear row ---------- */
+#app .dashboard-page > .dashboard-welcome{
+  position:relative!important;
+  z-index:1!important;
+  clear:both!important;
+}
+
+/* ---------- Tablet ---------- */
+@media (min-width:601px) and (max-width:1024px){
+  #app .workspace > header{
+    height:82px!important;
+    padding:10px 16px!important;
+    align-items:center!important;
+  }
+
+  #app .workspace > header .breadcrumbs h1{
+    font-size:16px!important;
+    line-height:1.3!important;
+    white-space:normal!important;
+  }
+
+  #app .workspace > header .header-actions{
+    gap:7px!important;
+  }
+
+  #app .workspace > header .header-actions .icon-btn,
+  #app .workspace > header .header-actions .global-search-button,
+  #app .workspace > header .header-actions .notification{
+    display:grid!important;
+    flex:0 0 34px!important;
+    width:34px!important;
+    min-width:34px!important;
+    height:34px!important;
+    min-height:34px!important;
+  }
+
+  #app .content{
+    padding-top:18px!important;
+  }
+
+  #app .dashboard-page > .dashboard-welcome{
+    margin-top:5px!important;
+    margin-bottom:10px!important;
+  }
+
+  /* Three footer sections side-by-side. */
+  #account-footer.detailed-account-footer{
+    width:auto!important;
+    margin:20px 16px 20px!important;
+    padding:18px 14px 0!important;
+    grid-template-columns:minmax(105px,.65fr) minmax(0,1.55fr) minmax(0,1.25fr)!important;
+    gap:0!important;
+  }
+
+  #account-footer.detailed-account-footer .footer-section{
+    min-width:0!important;
+    padding:0 10px 18px!important;
+  }
+
+  #account-footer.detailed-account-footer .footer-section:first-child{
+    padding-left:0!important;
+  }
+
+  #account-footer.detailed-account-footer .footer-section:last-of-type{
+    padding-right:0!important;
+  }
+
+  #account-footer.detailed-account-footer .footer-section + .footer-section{
+    border-left:1px solid rgba(225,255,250,.22)!important;
+    border-top:0!important;
+  }
+
+  #account-footer.detailed-account-footer .footer-fields-grid{
+    grid-template-columns:1fr!important;
+    gap:8px!important;
+  }
+
+  #account-footer.detailed-account-footer .footer-field span{
+    font-size:7px!important;
+  }
+
+  #account-footer.detailed-account-footer .footer-field strong{
+    font-size:9px!important;
+    line-height:1.3!important;
+  }
+}
+
+/* ---------- Phone / iPhone ---------- */
+@media (max-width:600px){
+  #app .workspace > header{
+    height:84px!important;
+    min-height:84px!important;
+    padding:11px 8px 10px!important;
+    align-items:center!important;
+    gap:5px!important;
+  }
+
+  #app .workspace > header .menu{
+    flex:0 0 30px!important;
+    width:30px!important;
+    min-width:30px!important;
+    height:30px!important;
+    min-height:30px!important;
+  }
+
+  #app .workspace > header .breadcrumbs{
+    flex:1 1 auto!important;
+    min-width:0!important;
+    overflow:visible!important;
+    padding-top:2px!important;
+  }
+
+  #app .workspace > header .breadcrumbs > span{
+    display:none!important;
+  }
+
+  #app .workspace > header .breadcrumbs h1{
+    font-size:10.5px!important;
+    line-height:1.35!important;
+    margin:0!important;
+    white-space:normal!important;
+    display:block!important;
+    overflow:visible!important;
+    text-overflow:clip!important;
+    overflow-wrap:anywhere!important;
+  }
+
+  #app .workspace > header .header-actions{
+    flex:0 0 auto!important;
+    min-width:max-content!important;
+    gap:4px!important;
+  }
+
+  /* Search + notification + profile: three separate buttons. */
+  #app .workspace > header .header-actions .icon-btn,
+  #app .workspace > header .header-actions .global-search-button,
+  #app .workspace > header .header-actions .notification{
+    display:grid!important;
+    visibility:visible!important;
+    opacity:1!important;
+    flex:0 0 30px!important;
+    width:30px!important;
+    min-width:30px!important;
+    height:30px!important;
+    min-height:30px!important;
+    margin:0!important;
+    padding:0!important;
+    place-items:center!important;
+  }
+
+  #app .workspace > header .header-actions .notification{
+    display:grid!important;
+  }
+
+  #app .workspace > header .header-actions .profile{
+    flex:0 0 31px!important;
+    width:31px!important;
+    min-width:31px!important;
+    height:31px!important;
+    min-height:31px!important;
+    padding:0!important;
+    margin:0!important;
+    display:grid!important;
+    place-items:center!important;
+  }
+
+  #app .workspace > header .header-actions .profile-avatar{
+    width:31px!important;
+    min-width:31px!important;
+    height:31px!important;
+    min-height:31px!important;
+  }
+
+  #app .workspace > header .header-actions .profile > span:not(.profile-more),
+  #app .workspace > header .header-actions .profile > b,
+  #app .workspace > header .header-actions .profile-more{
+    display:none!important;
+  }
+
+  /* Move the welcome block down into a clean separate row. */
+  #app .content{
+    padding:14px 10px 26px!important;
+  }
+
+  #app .dashboard-page > .dashboard-welcome{
+    margin-top:6px!important;
+    margin-bottom:12px!important;
+    padding:10px!important;
+    min-height:46px!important;
+  }
+
+  #app .dashboard-page > .dashboard-welcome strong{
+    font-size:11px!important;
+    line-height:1.35!important;
+  }
+
+  #app .dashboard-page > .dashboard-welcome small{
+    font-size:8px!important;
+    line-height:1.35!important;
+  }
+
+  /* Keep the four dashboard cards 2 x 2. */
+  #app .dashboard-page > .dashboard-stat-cards{
+    grid-template-columns:repeat(2,minmax(0,1fr))!important;
+    gap:7px!important;
+  }
+
+  /* Outstanding dues remain compact and side-by-side. */
+  #app .dashboard-page > .dashboard-outstanding .dashboard-dues{
+    grid-template-columns:repeat(2,minmax(0,1fr))!important;
+  }
+
+  /* Quick actions remain 2 x 2. */
+  #app .dashboard-page > .dashboard-actions-section .dashboard-quick-actions{
+    grid-template-columns:repeat(2,minmax(0,1fr))!important;
+  }
+
+  /* =========================================================
+     FOOTER — THREE SECTIONS SIDE-BY-SIDE ON PHONE TOO
+     Administrator | Shop & User Profile | Licence & Business
+     ========================================================= */
+  #account-footer.detailed-account-footer{
+    box-sizing:border-box!important;
+    width:calc(100% - 20px)!important;
+    margin:18px 10px 16px!important;
+    padding:12px 7px 0!important;
+    display:grid!important;
+    grid-template-columns:minmax(0,.62fr) minmax(0,1.52fr) minmax(0,1.22fr)!important;
+    gap:0!important;
+    border-radius:10px!important;
+    overflow:hidden!important;
+  }
+
+  #account-footer.detailed-account-footer .footer-section{
+    display:block!important;
+    width:auto!important;
+    min-width:0!important;
+    padding:0 6px 12px!important;
+    overflow:visible!important;
+  }
+
+  #account-footer.detailed-account-footer .footer-section:first-child{
+    padding-left:0!important;
+  }
+
+  #account-footer.detailed-account-footer .footer-section:last-of-type{
+    padding-right:0!important;
+  }
+
+  #account-footer.detailed-account-footer .footer-section + .footer-section{
+    border-left:1px solid rgba(225,255,250,.25)!important;
+    border-top:0!important;
+    padding-top:0!important;
+  }
+
+  #account-footer.detailed-account-footer .footer-section-title{
+    margin:0 0 8px!important;
+    font-size:7px!important;
+    line-height:1.2!important;
+    letter-spacing:.55px!important;
+  }
+
+  /* Administrator: only photo/name/role. */
+  #account-footer.detailed-account-footer .footer-admin-person{
+    display:block!important;
+    min-width:0!important;
+  }
+
+  #account-footer.detailed-account-footer .footer-avatar{
+    width:39px!important;
+    height:39px!important;
+    min-width:39px!important;
+    margin-bottom:6px!important;
+  }
+
+  #account-footer.detailed-account-footer .footer-initials{
+    font-size:12px!important;
+  }
+
+  #account-footer.detailed-account-footer .footer-admin-name{
+    min-width:0!important;
+  }
+
+  #account-footer.detailed-account-footer .footer-admin-name strong{
+    font-size:7.8px!important;
+    line-height:1.25!important;
+    overflow-wrap:anywhere!important;
+    word-break:break-word!important;
+  }
+
+  #account-footer.detailed-account-footer .footer-admin-name small{
+    font-size:6.4px!important;
+    line-height:1.2!important;
+    margin-top:2px!important;
+  }
+
+  #account-footer.detailed-account-footer .footer-upload-profile{
+    font-size:6px!important;
+    padding:4px 4px!important;
+    min-height:20px!important;
+    width:100%!important;
+    margin-top:5px!important;
+  }
+
+  /* All fields remain present. They wrap instead of being hidden. */
+  #account-footer.detailed-account-footer .footer-fields-grid{
+    display:grid!important;
+    grid-template-columns:1fr!important;
+    gap:7px!important;
+    width:100%!important;
+  }
+
+  #account-footer.detailed-account-footer .footer-field{
+    min-width:0!important;
+    overflow:visible!important;
+  }
+
+  #account-footer.detailed-account-footer .footer-field span{
+    display:block!important;
+    font-size:5.7px!important;
+    line-height:1.2!important;
+    letter-spacing:.28px!important;
+    margin:0!important;
+    overflow-wrap:anywhere!important;
+  }
+
+  #account-footer.detailed-account-footer .footer-field strong{
+    display:block!important;
+    font-size:7.2px!important;
+    line-height:1.28!important;
+    margin-top:2px!important;
+    overflow-wrap:anywhere!important;
+    word-break:break-word!important;
+    white-space:normal!important;
+  }
+
+  #account-footer.detailed-account-footer .footer-bottom{
+    grid-column:1/-1!important;
+    min-width:0!important;
+    padding:8px 0 9px!important;
+    font-size:5.8px!important;
+    line-height:1.3!important;
+    gap:5px!important;
+  }
+
+  #account-footer.detailed-account-footer .footer-bottom span{
+    overflow-wrap:anywhere!important;
+    min-width:0!important;
+  }
+
+  #account-footer.detailed-account-footer .footer-bottom span:last-child{
+    margin-left:auto!important;
+    white-space:nowrap!important;
+  }
+}
+
+/* Very small phones: preserve the same three-column footer. */
+@media (max-width:360px){
+  #app .workspace > header{
+    height:82px!important;
+    min-height:82px!important;
+    padding-left:5px!important;
+    padding-right:5px!important;
+  }
+
+  #app .workspace > header .breadcrumbs h1{
+    font-size:9.5px!important;
+  }
+
+  #app .workspace > header .header-actions{
+    gap:3px!important;
+  }
+
+  #app .workspace > header .header-actions .icon-btn,
+  #app .workspace > header .header-actions .global-search-button,
+  #app .workspace > header .header-actions .notification{
+    flex-basis:28px!important;
+    width:28px!important;
+    min-width:28px!important;
+    height:28px!important;
+    min-height:28px!important;
+  }
+
+  #app .workspace > header .header-actions .profile,
+  #app .workspace > header .header-actions .profile-avatar{
+    flex-basis:29px!important;
+    width:29px!important;
+    min-width:29px!important;
+    height:29px!important;
+    min-height:29px!important;
+  }
+
+  #account-footer.detailed-account-footer{
+    width:calc(100% - 14px)!important;
+    margin-left:7px!important;
+    margin-right:7px!important;
+    padding-left:5px!important;
+    padding-right:5px!important;
+    grid-template-columns:minmax(0,.60fr) minmax(0,1.50fr) minmax(0,1.18fr)!important;
+  }
+
+  #account-footer.detailed-account-footer .footer-section{
+    padding-left:4px!important;
+    padding-right:4px!important;
+  }
+
+  #account-footer.detailed-account-footer .footer-field span{
+    font-size:5.2px!important;
+  }
+
+  #account-footer.detailed-account-footer .footer-field strong{
+    font-size:6.7px!important;
+  }
+}

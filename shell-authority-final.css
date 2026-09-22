@@ -1,0 +1,7 @@
+/* FINAL SHELL VISIBILITY CONTRACT */
+html[data-msms-shell="public"] #auth,
+html[data-msms-shell="public"] #app{display:none!important}
+html[data-msms-shell="auth"] #public-home,
+html[data-msms-shell="auth"] #app{display:none!important}
+html[data-msms-shell="app"] #auth,
+html[data-msms-shell="app"] #public-home{display:none!important}

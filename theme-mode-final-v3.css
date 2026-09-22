@@ -1,0 +1,254 @@
+/* =========================================================
+   MSMS THEME MODE FINAL V3 — 2026-09-16
+   Presentation-only repair. Keeps existing layout/geometry.
+   Dark/Night/System-dark must not inherit legacy light surfaces.
+   ========================================================= */
+
+/* Core legacy light blocks used by Billing / Returns / Inventory. */
+html[data-msms-theme="dark"] #app .sales-section-title,
+html[data-msms-theme="night"] #app .sales-section-title,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .sales-section-title,
+html[data-msms-theme="dark"] #app .medicine-picker,
+html[data-msms-theme="night"] #app .medicine-picker,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .medicine-picker,
+html[data-msms-theme="dark"] #app .medicine-picker-head,
+html[data-msms-theme="night"] #app .medicine-picker-head,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .medicine-picker-head,
+html[data-msms-theme="dark"] #app .return-preview,
+html[data-msms-theme="night"] #app .return-preview,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .return-preview,
+html[data-msms-theme="dark"] #app .sale-estimate-polished,
+html[data-msms-theme="night"] #app .sale-estimate-polished,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .sale-estimate-polished,
+html[data-msms-theme="dark"] #app .return-medicine-preview,
+html[data-msms-theme="night"] #app .return-medicine-preview,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .return-medicine-preview{
+  background:#172629 !important;
+  color:#eaf5f3 !important;
+  border-color:#3a5559 !important;
+}
+html[data-msms-theme="night"] #app .sales-section-title,
+html[data-msms-theme="night"] #app .medicine-picker,
+html[data-msms-theme="night"] #app .medicine-picker-head,
+html[data-msms-theme="night"] #app .return-preview,
+html[data-msms-theme="night"] #app .sale-estimate-polished,
+html[data-msms-theme="night"] #app .return-medicine-preview{
+  background:#10181a !important;
+  border-color:#2d4044 !important;
+}
+html[data-msms-theme="dark"] #app .sales-section-title small,
+html[data-msms-theme="night"] #app .sales-section-title small,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .sales-section-title small,
+html[data-msms-theme="dark"] #app .medicine-picker-head,
+html[data-msms-theme="night"] #app .medicine-picker-head,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .medicine-picker-head,
+html[data-msms-theme="dark"] #app .medicine-option small,
+html[data-msms-theme="night"] #app .medicine-option small,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .medicine-option small{
+  color:#9eb4b3 !important;
+}
+html[data-msms-theme="dark"] #app .medicine-option,
+html[data-msms-theme="night"] #app .medicine-option,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .medicine-option{
+  background:#121e20 !important;
+  color:#eaf5f3 !important;
+  border-color:#2d4145 !important;
+}
+html[data-msms-theme="dark"] #app .medicine-option:has(input:checked),
+html[data-msms-theme="night"] #app .medicine-option:has(input:checked),
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .medicine-option:has(input:checked){
+  background:#183533 !important;
+}
+
+/* Legacy light form surfaces inside the application. */
+html[data-msms-theme="dark"] #app .sale-fields-polished input,
+html[data-msms-theme="dark"] #app .sale-fields-polished select,
+html[data-msms-theme="dark"] #app .sale-medicine-dropdown,
+html[data-msms-theme="night"] #app .sale-fields-polished input,
+html[data-msms-theme="night"] #app .sale-fields-polished select,
+html[data-msms-theme="night"] #app .sale-medicine-dropdown,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .sale-fields-polished input,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .sale-fields-polished select,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .sale-medicine-dropdown{
+  background:#0f181a !important;
+  color:#eaf5f3 !important;
+  border-color:#354b50 !important;
+  -webkit-text-fill-color:#eaf5f3 !important;
+}
+html[data-msms-theme="dark"] #app .sale-fields-polished input[readonly],
+html[data-msms-theme="night"] #app .sale-fields-polished input[readonly],
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .sale-fields-polished input[readonly]{
+  background:#162427 !important;
+  color:#9eb4b3 !important;
+}
+
+/* Dashboard reference/live components: eliminate light re-render flashes. */
+html[data-msms-theme="dark"] #app .ref-dashboard,
+html[data-msms-theme="night"] #app .ref-dashboard,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .ref-dashboard,
+html[data-msms-theme="dark"] #app .ref-datebar,
+html[data-msms-theme="night"] #app .ref-datebar,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .ref-datebar,
+html[data-msms-theme="dark"] #app .ref-stat-card,
+html[data-msms-theme="night"] #app .ref-stat-card,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .ref-stat-card,
+html[data-msms-theme="dark"] #app .ref-dues,
+html[data-msms-theme="night"] #app .ref-dues,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .ref-dues,
+html[data-msms-theme="dark"] #app .ref-panel,
+html[data-msms-theme="night"] #app .ref-panel,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .ref-panel,
+html[data-msms-theme="dark"] #app .ref-bottom-stats,
+html[data-msms-theme="night"] #app .ref-bottom-stats,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .ref-bottom-stats{
+  background:#172629 !important;
+  color:#eaf5f3 !important;
+  border-color:#3a5559 !important;
+}
+html[data-msms-theme="night"] #app .ref-dashboard,
+html[data-msms-theme="night"] #app .ref-datebar,
+html[data-msms-theme="night"] #app .ref-stat-card,
+html[data-msms-theme="night"] #app .ref-dues,
+html[data-msms-theme="night"] #app .ref-panel,
+html[data-msms-theme="night"] #app .ref-bottom-stats{background:#10181a !important;border-color:#2d4044 !important;}
+html[data-msms-theme="dark"] #app .ref-panel-head select,
+html[data-msms-theme="night"] #app .ref-panel-head select,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .ref-panel-head select,
+html[data-msms-theme="dark"] #app .ref-actions button,
+html[data-msms-theme="night"] #app .ref-actions button,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .ref-actions button,
+html[data-msms-theme="dark"] #app .ref-bottom-stats button,
+html[data-msms-theme="night"] #app .ref-bottom-stats button,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .ref-bottom-stats button{
+  background:#121f21 !important;
+  color:#eaf5f3 !important;
+  border-color:#354b50 !important;
+}
+html[data-msms-theme="dark"] #app .ref-head h2,
+html[data-msms-theme="night"] #app .ref-head h2,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .ref-head h2,
+html[data-msms-theme="dark"] #app .ref-stat-copy strong,
+html[data-msms-theme="night"] #app .ref-stat-copy strong,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .ref-stat-copy strong,
+html[data-msms-theme="dark"] #app .ref-dues h3,
+html[data-msms-theme="night"] #app .ref-dues h3,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .ref-dues h3,
+html[data-msms-theme="dark"] #app .ref-panel-head h3,
+html[data-msms-theme="night"] #app .ref-panel-head h3,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .ref-panel-head h3,
+html[data-msms-theme="dark"] #app .ref-bottom-stats strong,
+html[data-msms-theme="night"] #app .ref-bottom-stats strong,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .ref-bottom-stats strong{
+  color:#eaf5f3 !important;
+}
+html[data-msms-theme="dark"] #app .ref-head p,
+html[data-msms-theme="night"] #app .ref-head p,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .ref-head p,
+html[data-msms-theme="dark"] #app .ref-stat-copy small,
+html[data-msms-theme="night"] #app .ref-stat-copy small,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .ref-stat-copy small,
+html[data-msms-theme="dark"] #app .ref-dues p,
+html[data-msms-theme="night"] #app .ref-dues p,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .ref-dues p{
+  color:#9eb4b3 !important;
+}
+
+/* Trash screenshot-specific surfaces. */
+html[data-msms-theme="dark"] #app .trash-preserve-page .msms-live-head,
+html[data-msms-theme="night"] #app .trash-preserve-page .msms-live-head,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .trash-preserve-page .msms-live-head,
+html[data-msms-theme="dark"] #app .trash-preserve-page .msms-stats,
+html[data-msms-theme="night"] #app .trash-preserve-page .msms-stats,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .trash-preserve-page .msms-stats,
+html[data-msms-theme="dark"] #app .trash-preserve-page .msms-filter,
+html[data-msms-theme="night"] #app .trash-preserve-page .msms-filter,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .trash-preserve-page .msms-filter,
+html[data-msms-theme="dark"] #app .trash-preserve-page .msms-two-col,
+html[data-msms-theme="night"] #app .trash-preserve-page .msms-two-col,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .trash-preserve-page .msms-two-col,
+html[data-msms-theme="dark"] #app .trash-preserve-page .msms-panel,
+html[data-msms-theme="night"] #app .trash-preserve-page .msms-panel,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .trash-preserve-page .msms-panel{
+  background:#172629 !important;
+  color:#eaf5f3 !important;
+  border-color:#3a5559 !important;
+}
+html[data-msms-theme="night"] #app .trash-preserve-page .msms-live-head,
+html[data-msms-theme="night"] #app .trash-preserve-page .msms-stats,
+html[data-msms-theme="night"] #app .trash-preserve-page .msms-filter,
+html[data-msms-theme="night"] #app .trash-preserve-page .msms-two-col,
+html[data-msms-theme="night"] #app .trash-preserve-page .msms-panel{background:#10181a !important;border-color:#2d4044 !important;}
+html[data-msms-theme="dark"] #app .trash-preserve-page .msms-tabs,
+html[data-msms-theme="night"] #app .trash-preserve-page .msms-tabs,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .trash-preserve-page .msms-tabs{
+  background:#121f21 !important;
+  border-color:#30484c !important;
+}
+html[data-msms-theme="dark"] #app .trash-preserve-page .msms-tabs button,
+html[data-msms-theme="night"] #app .trash-preserve-page .msms-tabs button,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .trash-preserve-page .msms-tabs button{
+  background:transparent !important;
+  color:#9eb4b3 !important;
+  border-color:transparent !important;
+}
+html[data-msms-theme="dark"] #app .trash-preserve-page .msms-tabs button.active,
+html[data-msms-theme="night"] #app .trash-preserve-page .msms-tabs button.active,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .trash-preserve-page .msms-tabs button.active{
+  background:#e8f5f2 !important;
+  color:#087d70 !important;
+}
+html[data-msms-theme="dark"] #app .trash-preserve-page .msms-table-wrap,
+html[data-msms-theme="night"] #app .trash-preserve-page .msms-table-wrap,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .trash-preserve-page .msms-table-wrap,
+html[data-msms-theme="dark"] #app .trash-preserve-page .msms-table,
+html[data-msms-theme="night"] #app .trash-preserve-page .msms-table,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .trash-preserve-page .msms-table{
+  background:#172629 !important;
+  color:#eaf5f3 !important;
+}
+html[data-msms-theme="night"] #app .trash-preserve-page .msms-table-wrap,
+html[data-msms-theme="night"] #app .trash-preserve-page .msms-table{background:#10181a !important;}
+
+/* Generic runtime class: this is the final fallback for dynamically injected legacy white surfaces. */
+html[data-msms-theme="dark"] #app .msms-theme-dark-surface-guard,
+html[data-msms-theme="night"] #app .msms-theme-dark-surface-guard,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .msms-theme-dark-surface-guard{
+  background:#172629 !important;
+  color:#eaf5f3 !important;
+  border-color:#3a5559 !important;
+  -webkit-text-fill-color:#eaf5f3 !important;
+}
+html[data-msms-theme="night"] #app .msms-theme-dark-surface-guard{background:#10181a !important;border-color:#2d4044 !important;}
+
+/* Inline legacy white backgrounds in app UI. Exclude actual document/image renderers. */
+html[data-msms-theme="dark"] #app [style*="background:#fff"]:not(.msms-real-viewer-frame),
+html[data-msms-theme="dark"] #app [style*="background: #fff"]:not(.msms-real-viewer-frame),
+html[data-msms-theme="dark"] #app [style*="background:#ffffff"]:not(.msms-real-viewer-frame),
+html[data-msms-theme="dark"] #app [style*="background: #ffffff"]:not(.msms-real-viewer-frame),
+html[data-msms-theme="dark"] #app [style*="background:white"]:not(.msms-real-viewer-frame),
+html[data-msms-theme="dark"] #app [style*="background: white"]:not(.msms-real-viewer-frame),
+html[data-msms-theme="night"] #app [style*="background:#fff"]:not(.msms-real-viewer-frame),
+html[data-msms-theme="night"] #app [style*="background: #fff"]:not(.msms-real-viewer-frame),
+html[data-msms-theme="night"] #app [style*="background:#ffffff"]:not(.msms-real-viewer-frame),
+html[data-msms-theme="night"] #app [style*="background: #ffffff"]:not(.msms-real-viewer-frame),
+html[data-msms-theme="night"] #app [style*="background:white"]:not(.msms-real-viewer-frame),
+html[data-msms-theme="night"] #app [style*="background: white"]:not(.msms-real-viewer-frame),
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app [style*="background:#fff"]:not(.msms-real-viewer-frame),
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app [style*="background: #fff"]:not(.msms-real-viewer-frame),
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app [style*="background:#ffffff"]:not(.msms-real-viewer-frame),
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app [style*="background: #ffffff"]:not(.msms-real-viewer-frame),
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app [style*="background:white"]:not(.msms-real-viewer-frame),
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app [style*="background: white"]:not(.msms-real-viewer-frame){
+  background:#172629 !important;
+  color:#eaf5f3 !important;
+  border-color:#3a5559 !important;
+  -webkit-text-fill-color:#eaf5f3 !important;
+}
+html[data-msms-theme="night"] #app [style*="background:#fff"]:not(.msms-real-viewer-frame),
+html[data-msms-theme="night"] #app [style*="background: #fff"]:not(.msms-real-viewer-frame),
+html[data-msms-theme="night"] #app [style*="background:#ffffff"]:not(.msms-real-viewer-frame),
+html[data-msms-theme="night"] #app [style*="background: #ffffff"]:not(.msms-real-viewer-frame),
+html[data-msms-theme="night"] #app [style*="background:white"]:not(.msms-real-viewer-frame),
+html[data-msms-theme="night"] #app [style*="background: white"]:not(.msms-real-viewer-frame){background:#10181a !important;border-color:#2d4044 !important;}
+
+/* Light mode remains intentionally untouched. */

@@ -1,0 +1,40 @@
+/* MSMS V9 — only responsive card columns; no desktop layout changes. */
+@media (max-width: 760px){
+  #app .content .cards,
+  #app .content .inventory-cards,
+  #app .content .msms-stats,
+  #app .content .dashboard-stat-cards,
+  #app .content .ref-stats{
+    display:grid !important;
+    grid-template-columns:repeat(2,minmax(0,1fr)) !important;
+    grid-auto-flow:row !important;
+    width:100% !important;
+    min-width:0 !important;
+    gap:8px !important;
+  }
+  #app .content .cards > .card,
+  #app .content .inventory-cards > .card,
+  #app .content .msms-stats > .msms-stat,
+  #app .content .dashboard-stat-cards > .card,
+  #app .content .ref-stats > .ref-stat-card{
+    min-width:0 !important;
+    width:auto !important;
+    max-width:none !important;
+    box-sizing:border-box !important;
+  }
+  #app .content .ref-dashboard.dashboard-mobile-stability-v6 .ref-stats{
+    grid-template-columns:repeat(2,minmax(0,1fr)) !important;
+  }
+  #app .content .ref-bottom-stats{
+    grid-template-columns:repeat(2,minmax(0,1fr)) !important;
+  }
+}
+@media (max-width: 430px){
+  #app .content .cards,
+  #app .content .inventory-cards,
+  #app .content .msms-stats,
+  #app .content .dashboard-stat-cards,
+  #app .content .ref-stats{
+    gap:7px !important;
+  }
+}

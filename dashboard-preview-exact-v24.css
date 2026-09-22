@@ -1,0 +1,170 @@
+/* MSMS v24 - exact dashboard preview layout
+   Desktop >=1025px: preserve the existing desktop dashboard.
+   Tablet/phone: use the requested compact side-by-side dashboard. */
+
+/* Never allow the dashboard header tools to overlap. */
+#app .workspace>header .breadcrumbs{min-width:0!important;}
+#app .workspace>header .header-actions{flex-shrink:0!important;white-space:nowrap!important;}
+#app .workspace>header .header-actions .icon-btn,
+#app .workspace>header .header-actions .notification{flex:0 0 36px!important;width:36px!important;min-width:36px!important;height:36px!important;min-height:36px!important;display:grid!important;place-items:center!important;visibility:visible!important;opacity:1!important;}
+#app .workspace>header .profile{flex:0 0 auto!important;min-width:36px!important;}
+#app .workspace>header .profile-more{display:none!important;}
+
+/* Footer is always after the dashboard content. */
+#account-footer.detailed-account-footer{box-sizing:border-box!important;position:relative!important;z-index:2!important;}
+#account-footer.detailed-account-footer .footer-section{min-width:0!important;}
+#account-footer.detailed-account-footer .footer-field{min-width:0!important;}
+#account-footer.detailed-account-footer .footer-field strong,
+#account-footer.detailed-account-footer .footer-field span{overflow-wrap:anywhere!important;word-break:break-word!important;}
+
+@media (min-width:1025px){
+  /* Desktop remains the original desktop presentation. */
+  #app .workspace>header{padding-left:34px!important;padding-right:34px!important;}
+  #app .workspace>.content{padding-left:34px!important;padding-right:34px!important;}
+  #account-footer.detailed-account-footer{
+    margin:0 34px 28px!important;
+    padding:22px 24px 0!important;
+    display:grid!important;
+    grid-template-columns:minmax(190px,.9fr) minmax(340px,1.6fr) minmax(280px,1.25fr)!important;
+    gap:0!important;
+    border-radius:12px!important;
+  }
+  #account-footer.detailed-account-footer .footer-section{padding:0 20px 20px!important;}
+  #account-footer.detailed-account-footer .footer-section:first-child{padding-left:0!important;}
+  #account-footer.detailed-account-footer .footer-section:last-of-type{padding-right:0!important;}
+  #account-footer.detailed-account-footer .footer-section+.footer-section{border-left:1px solid rgba(225,255,250,.2)!important;padding-left:24px!important;}
+  #account-footer.detailed-account-footer .footer-section-title{font-size:12px!important;letter-spacing:.7px!important;text-transform:uppercase!important;display:block!important;margin-bottom:16px!important;}
+  #account-footer.detailed-account-footer .footer-admin-person{display:flex!important;align-items:flex-start!important;gap:14px!important;}
+  #account-footer.detailed-account-footer .footer-avatar{width:64px!important;height:64px!important;min-width:64px!important;border-radius:50%!important;overflow:hidden!important;display:grid!important;place-items:center!important;}
+  #account-footer.detailed-account-footer .footer-avatar img{width:100%!important;height:100%!important;object-fit:cover!important;}
+  #account-footer.detailed-account-footer .footer-admin-name strong{font-size:14px!important;line-height:1.3!important;display:block!important;}
+  #account-footer.detailed-account-footer .footer-admin-name small{font-size:11px!important;display:block!important;margin-top:4px!important;}
+  #account-footer.detailed-account-footer .footer-account-menu{display:grid!important;place-items:center!important;width:30px!important;height:30px!important;margin-top:12px!important;border:1px solid rgba(225,255,250,.3)!important;border-radius:7px!important;background:transparent!important;color:#e4f5f1!important;cursor:pointer!important;}
+  #account-footer.detailed-account-footer .footer-upload-profile{display:none!important;}
+  #account-footer.detailed-account-footer .footer-fields-grid{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:12px 20px!important;}
+  #account-footer.detailed-account-footer .footer-field span{font-size:9px!important;line-height:1.2!important;text-transform:uppercase!important;letter-spacing:.4px!important;opacity:.72!important;display:block!important;}
+  #account-footer.detailed-account-footer .footer-field strong{font-size:12px!important;line-height:1.35!important;margin-top:3px!important;display:block!important;}
+  #account-footer.detailed-account-footer .footer-bottom{grid-column:1/-1!important;display:flex!important;justify-content:space-between!important;gap:15px!important;padding:12px 0!important;border-top:1px solid rgba(225,255,250,.2)!important;font-size:10px!important;}
+}
+
+@media (min-width:601px) and (max-width:1024px){
+  #app .workspace>header{padding:8px 14px!important;}
+  #app .workspace>header .breadcrumbs h1{font-size:15px!important;line-height:1.25!important;white-space:nowrap!important;overflow:hidden!important;text-overflow:ellipsis!important;}
+  #app .msms-exact-dashboard .dashboard-stat-cards{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:10px!important;}
+  #app .msms-exact-dashboard .dashboard-quick-actions{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:8px!important;}
+  #app .msms-exact-dashboard .dashboard-wide-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:10px!important;}
+  #app .msms-exact-dashboard .dashboard-sales-overview{grid-column:1/-1!important;}
+  #app .msms-exact-dashboard .dashboard-recent{grid-column:1!important;}
+  #app .msms-exact-dashboard .dashboard-stock{grid-column:2!important;}
+  #account-footer.detailed-account-footer{width:calc(100% - 28px)!important;margin:18px 14px 22px!important;padding:18px 14px 0!important;grid-template-columns:minmax(120px,.8fr) minmax(260px,1.6fr) minmax(220px,1.25fr)!important;gap:0!important;}
+  #account-footer.detailed-account-footer .footer-section{padding:0 12px 16px!important;}
+  #account-footer.detailed-account-footer .footer-section+.footer-section{border-left:1px solid rgba(225,255,250,.2)!important;border-top:0!important;padding-left:16px!important;}
+  #account-footer.detailed-account-footer .footer-section-title{font-size:9px!important;text-transform:uppercase!important;letter-spacing:.45px!important;display:block!important;margin-bottom:10px!important;}
+  #account-footer.detailed-account-footer .footer-avatar{width:48px!important;height:48px!important;min-width:48px!important;}
+  #account-footer.detailed-account-footer .footer-admin-name strong{font-size:10px!important;display:block!important;}
+  #account-footer.detailed-account-footer .footer-admin-name small{font-size:8px!important;display:block!important;margin-top:3px!important;}
+  #account-footer.detailed-account-footer .footer-fields-grid{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:8px 12px!important;}
+  #account-footer.detailed-account-footer .footer-field span{font-size:6.5px!important;display:block!important;text-transform:uppercase!important;opacity:.72!important;}
+  #account-footer.detailed-account-footer .footer-field strong{font-size:8px!important;display:block!important;margin-top:2px!important;}
+  #account-footer.detailed-account-footer .footer-bottom{grid-column:1/-1!important;display:flex!important;justify-content:space-between!important;padding:9px 0!important;border-top:1px solid rgba(225,255,250,.2)!important;font-size:7px!important;}
+}
+
+@media (max-width:600px){
+  html,body,#app{min-width:0!important;width:100%!important;max-width:100%!important;overflow-x:hidden!important;}
+  #app .workspace>header{height:74px!important;min-height:74px!important;padding:8px 8px!important;gap:5px!important;}
+  #app .workspace>header .menu{flex:0 0 30px!important;width:30px!important;min-width:30px!important;height:30px!important;}
+  #app .workspace>header .breadcrumbs{flex:1 1 auto!important;min-width:0!important;}
+  #app .workspace>header .breadcrumbs h1{font-size:10px!important;line-height:1.25!important;margin:0!important;white-space:normal!important;overflow:visible!important;text-overflow:clip!important;overflow-wrap:anywhere!important;}
+  #app .workspace>header .header-actions{gap:4px!important;flex:0 0 auto!important;min-width:0!important;}
+  #app .workspace>header .header-actions .icon-btn,
+  #app .workspace>header .header-actions .notification{width:30px!important;min-width:30px!important;height:30px!important;min-height:30px!important;flex-basis:30px!important;}
+  #app .workspace>header .profile{width:31px!important;min-width:31px!important;height:31px!important;padding:0!important;}
+  #app .workspace>header .profile-avatar{width:31px!important;height:31px!important;min-width:31px!important;min-height:31px!important;}
+  #app .workspace>header .profile>span:not(.profile-more),#app .workspace>header .profile>b,#app .workspace>header .profile-more{display:none!important;}
+
+  #app .content{padding:10px 10px 28px!important;overflow:visible!important;}
+  #app .msms-exact-dashboard{gap:10px!important;width:100%!important;}
+  #app .msms-exact-dashboard .msms-store-welcome{padding:10px 11px!important;min-height:48px!important;margin:0!important;display:flex!important;align-items:center!important;justify-content:space-between!important;}
+  #app .msms-exact-dashboard .msms-store-welcome strong{font-size:11px!important;line-height:1.3!important;display:block!important;overflow-wrap:anywhere!important;}
+  #app .msms-exact-dashboard .msms-store-welcome small{display:none!important;}
+  #app .msms-exact-dashboard .dashboard-overview-head h2{font-size:17px!important;line-height:1.2!important;}
+  #app .msms-exact-dashboard .dashboard-overview-head p{font-size:8px!important;line-height:1.35!important;margin-top:3px!important;}
+
+  /* EXACT 2x2 stat card arrangement. */
+  #app .msms-exact-dashboard .dashboard-stat-cards{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:7px!important;width:100%!important;}
+  #app .msms-exact-dashboard .dashboard-stat-cards .card{min-width:0!important;min-height:92px!important;padding:10px!important;overflow:visible!important;}
+  #app .msms-exact-dashboard .dashboard-stat-cards .card-top{font-size:8.5px!important;line-height:1.2!important;}
+  #app .msms-exact-dashboard .dashboard-stat-cards .amount{font-size:16px!important;line-height:1.1!important;margin:7px 0 3px!important;}
+  #app .msms-exact-dashboard .dashboard-stat-cards .trend{font-size:7px!important;line-height:1.25!important;white-space:normal!important;}
+
+  #app .msms-exact-dashboard .dashboard-outstanding{padding:10px!important;margin:0!important;}
+  #app .msms-exact-dashboard .dashboard-outstanding h3{font-size:11px!important;}
+  #app .msms-exact-dashboard .dashboard-outstanding p{display:none!important;}
+  #app .msms-exact-dashboard .dashboard-dues{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:7px!important;margin-top:7px!important;}
+  #app .msms-exact-dashboard .dashboard-dues div{display:flex!important;justify-content:space-between!important;gap:4px!important;min-width:0!important;}
+  #app .msms-exact-dashboard .dashboard-dues span,#app .msms-exact-dashboard .dashboard-dues strong{font-size:7.5px!important;}
+
+  #app .msms-exact-dashboard .dashboard-actions-section>h3{font-size:12px!important;margin:0 0 5px!important;}
+  #app .msms-exact-dashboard .dashboard-quick-actions{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:7px!important;}
+  #app .msms-exact-dashboard .dashboard-quick-action{min-height:43px!important;padding:7px!important;min-width:0!important;}
+  #app .msms-exact-dashboard .dashboard-quick-action strong{font-size:7px!important;line-height:1.2!important;white-space:normal!important;}
+  #app .msms-exact-dashboard .dashboard-new-sale{width:100%!important;min-height:39px!important;margin-top:7px!important;font-size:9.5px!important;}
+
+  /* Sales overview full width, then Recent + Stock side-by-side. */
+  #app .msms-exact-dashboard .dashboard-wide-grid{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:8px!important;width:100%!important;}
+  #app .msms-exact-dashboard .dashboard-sales-overview{grid-column:1/-1!important;min-width:0!important;}
+  #app .msms-exact-dashboard .dashboard-recent{grid-column:1!important;min-width:0!important;}
+  #app .msms-exact-dashboard .dashboard-stock{grid-column:2!important;min-width:0!important;}
+  #app .msms-exact-dashboard .dashboard-wide-grid .panel{padding:9px!important;min-width:0!important;overflow:visible!important;}
+  #app .msms-exact-dashboard .dashboard-wide-grid h3{font-size:10px!important;line-height:1.2!important;}
+  #app .msms-exact-dashboard .dashboard-wide-grid p{font-size:6.8px!important;line-height:1.25!important;}
+  #app .msms-exact-dashboard .dashboard-sales-overview .panel-header{display:flex!important;justify-content:space-between!important;align-items:flex-start!important;gap:5px!important;}
+  #app .msms-exact-dashboard .dashboard-sales-overview .sales-total{font-size:14px!important;margin-top:4px!important;}
+  #app .msms-exact-dashboard .dashboard-sales-overview .sales-total small{font-size:6px!important;}
+  #app .msms-exact-dashboard .dashboard-sales-overview select{font-size:6.5px!important;max-width:68px!important;padding:4px!important;}
+  #app .msms-exact-dashboard .dashboard-sales-overview .chart{height:92px!important;margin-top:5px!important;}
+  #app .msms-exact-dashboard .dashboard-sales-overview .chart-labels{font-size:5.5px!important;}
+  #app .msms-exact-dashboard .dashboard-recent .panel-header,#app .msms-exact-dashboard .dashboard-stock .panel-header{display:block!important;}
+  #app .msms-exact-dashboard .dashboard-recent .more,#app .msms-exact-dashboard .dashboard-stock .more{font-size:6.5px!important;margin-top:4px!important;}
+  #app .msms-exact-dashboard .dashboard-recent-row{display:flex!important;justify-content:space-between!important;gap:3px!important;padding:6px 0!important;min-width:0!important;}
+  #app .msms-exact-dashboard .dashboard-recent-row strong{font-size:6.8px!important;display:block!important;overflow-wrap:anywhere!important;}
+  #app .msms-exact-dashboard .dashboard-recent-row small{font-size:5.8px!important;display:block!important;overflow-wrap:anywhere!important;}
+  #app .msms-exact-dashboard .dashboard-recent-row>b{font-size:6.8px!important;white-space:nowrap!important;}
+  #app .msms-exact-dashboard .dashboard-stock-row{display:grid!important;grid-template-columns:19px minmax(0,1fr)!important;gap:4px!important;padding:5px 0!important;min-width:0!important;}
+  #app .msms-exact-dashboard .dashboard-stock-row>b{grid-column:2!important;}
+  #app .msms-exact-dashboard .dashboard-stock-row strong{font-size:6.8px!important;display:block!important;overflow-wrap:anywhere!important;}
+  #app .msms-exact-dashboard .dashboard-stock-row small{font-size:5.8px!important;display:block!important;}
+  #app .msms-exact-dashboard .dashboard-stock-row .status{font-size:5.5px!important;padding:2px 3px!important;}
+  #app .msms-exact-dashboard .dashboard-stock-icon{width:19px!important;height:19px!important;font-size:8px!important;display:grid!important;place-items:center!important;}
+
+  /* Exact three-column footer. It remains visible; text wraps rather than hiding. */
+  #account-footer.detailed-account-footer{width:calc(100% - 20px)!important;margin:18px 10px 14px!important;padding:14px 5px 0!important;display:grid!important;grid-template-columns:minmax(0,.78fr) minmax(0,1.35fr) minmax(0,1.15fr)!important;gap:0!important;overflow:visible!important;border-radius:10px!important;}
+  #account-footer.detailed-account-footer .footer-section{padding:0 6px 12px!important;overflow:visible!important;}
+  #account-footer.detailed-account-footer .footer-section+.footer-section{border-left:1px solid rgba(225,255,250,.25)!important;border-top:0!important;padding-top:0!important;}
+  #account-footer.detailed-account-footer .footer-section-title{font-size:6.2px!important;line-height:1.2!important;letter-spacing:.35px!important;text-transform:uppercase!important;margin:0 0 7px!important;display:block!important;}
+  #account-footer.detailed-account-footer .footer-admin-person{display:block!important;}
+  #account-footer.detailed-account-footer .footer-avatar{width:36px!important;height:36px!important;min-width:36px!important;margin-bottom:6px!important;}
+  #account-footer.detailed-account-footer .footer-admin-name strong{font-size:7px!important;line-height:1.25!important;display:block!important;overflow-wrap:anywhere!important;}
+  #account-footer.detailed-account-footer .footer-admin-name small{font-size:5.8px!important;line-height:1.2!important;display:block!important;margin-top:2px!important;}
+  #account-footer.detailed-account-footer .footer-account-menu{display:grid!important;place-items:center!important;width:21px!important;height:21px!important;padding:0!important;margin-top:6px!important;border:1px solid rgba(225,255,250,.35)!important;background:transparent!important;color:#e4f5f1!important;border-radius:6px!important;}
+  #account-footer.detailed-account-footer .footer-upload-profile{display:none!important;}
+  #account-footer.detailed-account-footer .footer-fields-grid{display:grid!important;grid-template-columns:1fr!important;gap:5px!important;}
+  #account-footer.detailed-account-footer .footer-field span{font-size:5px!important;line-height:1.2!important;letter-spacing:.15px!important;display:block!important;overflow-wrap:anywhere!important;}
+  #account-footer.detailed-account-footer .footer-field strong{font-size:6.4px!important;line-height:1.25!important;margin-top:1px!important;display:block!important;white-space:normal!important;overflow-wrap:anywhere!important;word-break:break-word!important;}
+  #account-footer.detailed-account-footer .footer-bottom{grid-column:1/-1!important;display:flex!important;justify-content:space-between!important;gap:5px!important;padding:8px 0 9px!important;border-top:1px solid rgba(225,255,250,.22)!important;font-size:5.2px!important;line-height:1.3!important;}
+  #account-footer.detailed-account-footer .footer-bottom span{min-width:0!important;overflow-wrap:anywhere!important;}
+}
+
+@media (max-width:360px){
+  #app .workspace>header{height:72px!important;min-height:72px!important;padding:7px 5px!important;}
+  #app .workspace>header .menu{flex-basis:28px!important;width:28px!important;min-width:28px!important;}
+  #app .workspace>header .breadcrumbs h1{font-size:9px!important;}
+  #app .workspace>header .header-actions{gap:3px!important;}
+  #app .workspace>header .header-actions .icon-btn,#app .workspace>header .header-actions .notification{width:28px!important;min-width:28px!important;height:28px!important;min-height:28px!important;flex-basis:28px!important;}
+  #app .workspace>header .profile,#app .workspace>header .profile-avatar{width:28px!important;min-width:28px!important;height:28px!important;min-height:28px!important;}
+  #app .content{padding-left:7px!important;padding-right:7px!important;}
+  #account-footer.detailed-account-footer{width:calc(100% - 14px)!important;margin-left:7px!important;margin-right:7px!important;grid-template-columns:minmax(0,.78fr) minmax(0,1.32fr) minmax(0,1.12fr)!important;padding-left:3px!important;padding-right:3px!important;}
+  #account-footer.detailed-account-footer .footer-section{padding-left:4px!important;padding-right:4px!important;}
+  #account-footer.detailed-account-footer .footer-field span{font-size:4.5px!important;}
+  #account-footer.detailed-account-footer .footer-field strong{font-size:5.8px!important;}
+}

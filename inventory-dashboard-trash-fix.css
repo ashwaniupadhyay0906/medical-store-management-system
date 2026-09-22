@@ -1,0 +1,7 @@
+/* Scoped UI polish for the five Inventory tabs. */
+#inventory-subnav{display:flex;flex-direction:column;gap:3px;margin:2px 0 8px;padding:2px 0 4px}
+#inventory-subnav [data-inventory-tab]{position:relative;width:calc(100% - 14px);margin-left:7px;border:0;background:transparent;color:#55717b;border-radius:9px;padding:10px 12px 10px 27px;text-align:left;font:600 12px 'DM Sans',sans-serif;cursor:pointer;transition:background .16s ease,color .16s ease,transform .16s ease}
+#inventory-subnav [data-inventory-tab]:hover{background:#f0f8f6;color:#087f70}
+#inventory-subnav [data-inventory-tab].active{background:#e6f7f2;color:#087f70;font-weight:700;box-shadow:inset 3px 0 0 #0a9a85}
+#inventory-subnav [data-inventory-tab].active:before{content:'';position:absolute;left:11px;top:50%;width:6px;height:6px;border-radius:50%;background:#0a9a85;transform:translateY(-50%)}
+.nav-item.inventory-parent.active{background:#e8f8f4;color:#087f70}

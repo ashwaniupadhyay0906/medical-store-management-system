@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <script>if(location.protocol==='file:')location.replace('http://localhost:3000');</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#f7faf9" />
+  <title>Medical Store Management System</title>
+  <link rel="icon" type="image/png" href="assets/pragati-medical-favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <script>(function(){try{var m=localStorage.getItem("pragatiThemeMode")||"light",d=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches;if(["light","dark","night","system"].indexOf(m)<0)m="light";document.documentElement.setAttribute("data-msms-theme",m);if(m==="system")document.documentElement.setAttribute("data-msms-system-dark",d?"1":"0");document.documentElement.style.colorScheme=(m==="light"||(m==="system"&&!d))?"light":"dark";}catch(e){document.documentElement.setAttribute("data-msms-theme","light");document.documentElement.style.colorScheme="light";}})();</script>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="mobile-platform.css?v=1" />
+  <link rel="stylesheet" href="brand-logo-profile.css?v=1" />
+  <link rel="stylesheet" href="responsive-cross-browser-fix.css?v=3" />
+  <link rel="stylesheet" href="dashboard-responsive-final.css?v=final1" />
+  <style>
+    .header-actions{position:relative}.account-card{max-height:85vh;overflow:auto}.account-section{margin-top:20px;border-top:1px solid #e8eff0;padding-top:17px}.account-section h3{font:700 14px 'Plus Jakarta Sans';margin:0 0 4px}.account-section>p{margin-bottom:12px}.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:0 12px}.option-row{display:flex;align-items:center;justify-content:space-between;padding:12px 0;border-bottom:1px solid #edf2f1;font-size:12px}.option-row strong{display:block;font-size:12px}.option-row small{display:block;color:#7a9098;margin-top:3px}.toggle{width:34px;height:19px;border-radius:12px;background:#0a9a85;position:relative}.toggle:after{content:'';position:absolute;right:3px;top:3px;width:13px;height:13px;border-radius:50%;background:#fff}.activity-item{position:relative;padding:0 0 15px 18px;margin-left:5px;border-left:1px solid #dce7e7;font-size:12px}.activity-item:before{content:'';position:absolute;left:-4px;top:3px;width:7px;height:7px;border-radius:50%;background:#0a9a85}.activity-item small{display:block;color:#7a9098;margin-top:4px}.support-link{display:block;padding:11px;background:#f4faf8;border-radius:7px;color:#0a9a85;text-decoration:none;font-size:12px;font-weight:700;margin-top:8px}
+    .profile{position:relative;background:transparent;border:0;text-align:left}.profile-avatar{width:35px;height:35px;border-radius:50%;overflow:hidden;background:#e4af78;color:#fff;font-size:11px;font-weight:700;display:grid;place-items:center;flex:none}.profile-avatar img{width:100%;height:100%;object-fit:cover}.profile-menu{position:absolute;right:0;top:50px;width:230px;background:#fff;border:1px solid #e8eff0;border-radius:10px;padding:8px;box-shadow:0 14px 35px #163a4024;z-index:8}.profile-menu .menu-user{display:flex;gap:10px;align-items:center;padding:9px 8px 12px;border-bottom:1px solid #e8eff0;margin-bottom:5px}.profile-menu .menu-user strong{font-size:12px;display:block}.profile-menu .menu-user small{font-size:10px;color:#7a9098}.profile-menu button{width:100%;padding:9px 8px;background:#fff;border:0;border-radius:6px;text-align:left;font-size:12px;color:#39545d}.profile-menu button:hover{background:#e8f8f3;color:#0a9a85}.profile-menu .logout{color:#d34e5a;border-top:1px solid #e8eff0;margin-top:5px}.account-modal{position:fixed;inset:0;background:#17394066;display:grid;place-items:center;z-index:20;padding:20px}.account-card{width:min(460px,100%);background:#fff;border-radius:13px;padding:24px;box-shadow:0 20px 70px #0003}.account-card h2{font:700 20px 'Plus Jakarta Sans';margin:0 0 5px}.account-card p{font-size:12px;color:#7a9098;margin:0 0 20px}.account-photo{display:flex;align-items:center;gap:14px;margin:14px 0}.account-photo .profile-avatar{width:58px;height:58px;font-size:16px}.upload-label{color:#0a9a85;font-size:12px;font-weight:700;cursor:pointer}.upload-label input{display:none}.account-card label:not(.upload-label){display:block;font-size:12px;font-weight:700;margin:14px 0}.account-card input:not([type=file]){width:100%;margin-top:6px;padding:11px;border:1px solid #dce7e7;border-radius:7px}.modal-actions{display:flex;justify-content:flex-end;gap:9px;margin-top:22px}
+  </style>
+  <link rel="stylesheet" href="responsive-welcome-notification-fix.css?v=1" />
+  <link rel="stylesheet" href="msms-export-chooser.css" />
+  <link rel="stylesheet" href="responsive-welcome-final.css?v=2" />
+  <link rel="stylesheet" href="inventory-dashboard-trash-fix.css?v=20260814-final">
+  <link rel="stylesheet" href="inventory-responsive-professional-fix.css?v=20260814-responsive-final">
+  <link rel="stylesheet" href="profile-add-medicine-final-layout.css?v=20260815-final-layout">
+<link rel="stylesheet" href="scrolling-authoritative-fix.css?v=20260819-scroll-native-final">
+<link rel="stylesheet" href="theme-mode-authoritative-final.css?v=20260907-final8">
+<link rel="stylesheet" href="theme-profile-upload-final-fix-20260914.css?v=20260914-final1">
+<style id="msms-final-theme-surface-normalizer">
+/* FINAL THEME SURFACE NORMALIZER — dark/night only; no layout changes */
+html[data-msms-theme="dark"] .theme-white-surface,
+html[data-msms-theme="night"] .theme-white-surface,
+html[data-msms-theme="system"][data-msms-system-dark="1"] .theme-white-surface{
+  background:#172629!important;
+  color:#eaf5f3!important;
+  border-color:#3a5559!important;
+  -webkit-text-fill-color:#eaf5f3!important;
+}
+html[data-msms-theme="dark"] .theme-white-surface *,
+html[data-msms-theme="night"] .theme-white-surface *,
+html[data-msms-theme="system"][data-msms-system-dark="1"] .theme-white-surface *{
+  border-color:inherit;
+}
+</style>
+  <!-- MSMS THEME FINAL V3 -->
+  <link rel="stylesheet" href="theme-mode-final-v3.css?v=20260916-v3">
+  <link rel="stylesheet" href="responsive-public-home-final-v2.css?v=20260922-v2">
+  <link rel="stylesheet" href="shell-authority-final.css?v=20260922-shell1">
+  <!-- MSMS public protected-request guard --><script src="msms-public-network-guard.js?v=20260922-final"></script>
+  <link rel="stylesheet" href="msms-footer-responsive-final.css?v=20260922-final">
+</head>
+<body>
+  <section id="auth" class="auth-shell hidden">
+    <div class="auth-art"><div class="brand"><span class="brand-mark">✚</span> Medical Store <b>Management System</b></div><button class="create-home" type="button" onclick="showPublicHome()">⌂&nbsp; Home</button><div class="orb orb-one"></div><div class="orb orb-two"></div><div class="auth-copy"><span class="eyebrow">SMART PHARMACY MANAGEMENT</span><h1>Care better.<br><em>Manage smarter.</em></h1><p>Everything your pharmacy needs—from fast billing to expiry alerts—in one calm, dependable workspace.</p><div class="feature-list"><span>✓ Fast POS billing</span><span>✓ Batch & expiry tracking</span><span>✓ Real-time stock</span></div></div><div class="trust"><span class="avatar-stack"><i>R</i><i>S</i><i>A</i></span> Trusted by 500+ local pharmacies</div></div>
+    <div class="auth-panel"><div class="mobile-brand"><span class="brand-mark">✚</span> Medical Store Management System</div><div class="form-wrap"><div id="login-form"><span class="eyebrow green">WELCOME BACK</span><h2>Sign in to your store</h2><p class="muted">Enter your registered email and password to access the dashboard.</p><p id="login-error" class="form-error hidden"></p><label>Email address<input id="login-email" type="email" placeholder="you@example.com" aria-label="Email address"></label><label>Password <a href="#">Forgot password?</a><div class="password-input"><input id="login-password" type="password" placeholder="Enter your password"><button class="eye" type="button">◉</button></div></label><label class="check"><input type="checkbox" checked> Remember me on this device</label><button class="primary wide" id="sign-in">Sign in to Dashboard <span>→</span></button><p class="switch">New to MSMS? <button id="show-create">Create an account</button></p></div>
+      <div id="create-form" class="hidden"><span class="eyebrow green">GET STARTED</span><h2>Set up your store</h2><p class="muted">Create your pharmacy workspace in a minute.</p><p id="create-error" class="form-error hidden"></p><label>Store name<input id="create-store-name" placeholder="Provide shop name"></label><label>Owner name<input id="owner-name" placeholder="Enter your full name"></label><label>Email address<input id="create-email" type="email" placeholder="you@example.com"></label><label>New password<input id="create-password" type="password" placeholder="At least 8 characters"></label><label>Confirm password<input id="confirm-password" type="password" placeholder="Re-enter your password"></label><button class="primary wide" id="create-account">Create account <span>→</span></button><p class="switch">Already have an account? <button id="show-login">Sign in</button></p></div>
+    </div></div>
+  </section>
+
+  <section id="public-home" style="min-height:100vh;background:#f7fbfa;color:#173940"><header style="height:100px;padding:0 6%;display:flex;align-items:center;justify-content:space-between;background:#fff;border-bottom:1px solid #e3eeee"><strong style="font:700 21px 'Plus Jakarta Sans'">✚ Medical Store Management System</strong><div><button class="secondary" onclick="showPublicAuth('login')">Log in</button> <button class="primary" onclick="showPublicAuth('create')">Create account</button></div></header><main style="max-width:1320px;margin:auto;padding:90px 6%"><div style="display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center"><div><span class="eyebrow green">SMART PHARMACY MANAGEMENT</span><h1 style="font:800 58px/1.1 'Plus Jakarta Sans';margin:20px 0">Run your pharmacy<br><em style="font-style:normal;color:#0a9a85">smarter.</em></h1><p style="font-size:18px;line-height:1.7;color:#688491">Billing, medicines, inventory, purchases, customers, reports, staff, alerts and business settings — all in one calm workspace.</p><button class="primary" style="margin-top:25px" onclick="showPublicAuth('create')">Create your account →</button></div><div class="panel"><h3>Medical Store Management System</h3><div class="cards" style="grid-template-columns:repeat(3,1fr)"><div class="card"><span>Today's Sales</span><div class="amount">₹24,580</div></div><div class="card"><span>Today's Bills</span><div class="amount">126</div></div><div class="card"><span>Stock Value</span><div class="amount">₹4.82L</div></div></div><div style="margin-top:16px" class="dashboard-grid"><div class="panel"><h3>Sales overview</h3><div class="chart"></div></div><div class="panel"><h3>Stock alerts</h3><p>Azithral 500<br>Becozinc Tablet<br>Calpol 650</p></div></div></div></div><section style="margin-top:100px;text-align:center"><span class="eyebrow green">EVERYTHING IN ONE PLACE</span><h2 style="font:800 36px 'Plus Jakarta Sans'">All the features your store needs</h2><p style="color:#688491">Features become active after you create an account or log in.</p><div class="cards" style="margin-top:35px;grid-template-columns:repeat(3,1fr);text-align:left"><div class="card"><h3>Sales & Billing</h3><p>Create invoices and payments.</p></div><div class="card"><h3>Medicines & Inventory</h3><p>Track batches, expiry and stock.</p></div><div class="card"><h3>Purchases & Returns</h3><p>Manage inward stock and returns.</p></div><div class="card"><h3>Customers & Suppliers</h3><p>Organize contacts and balances.</p></div><div class="card"><h3>Reports & Expenses</h3><p>Review sales and costs.</p></div><div class="card"><h3>Settings & Security</h3><p>Configure business and account details.</p></div></div></section></main><footer style="padding:32px 6%;background:#173f4b;color:#d8f1ec;display:flex;justify-content:space-between"><strong>✚ Medical Store Management System</strong><span>Sales · Inventory · Billing · Reports · Security</span></footer></section>
+  <main id="app" class="app hidden">
+    <aside class="sidebar"><div class="logo"><span class="brand-mark">✚</span><span>Medical Store <b>Management System</b><small>STORE MANAGEMENT</small></span></div><nav id="nav"><button class="nav-item active" data-page="dashboard"><span>▦</span> Dashboard</button><p>OPERATIONS</p><button class="nav-item" data-page="billing"><span>▣</span> Sales & Billing</button><button class="nav-item" data-page="purchases"><span>▤</span> Purchases</button><button class="nav-item" data-page="returns"><span>↩</span> Returns</button><p>CATALOGUE</p><button class="nav-item" data-page="medicines"><span>✚</span> Medicines</button><button class="nav-item" data-page="inventory"><span>▧</span> Inventory <b class="alert-dot">0</b></button><button class="nav-item" data-page="customers"><span>♙</span> Customers</button><button class="nav-item" data-page="suppliers"><span>♜</span> Suppliers</button><p>MANAGEMENT</p><button class="nav-item" data-page="expenses"><span>₹</span> Expenses</button><button class="nav-item" data-page="sales-dues"><span>◷</span> Sales Dues</button><button class="nav-item" data-page="purchase-dues"><span>◷</span> Purchase Dues</button><button class="nav-item" data-page="reports"><span>◴</span> Reports</button><button class="nav-item" data-page="staff"><span>♧</span> Staff & Users</button></nav><div class="sidebar-bottom"><button class="nav-item" data-page="settings"><span>⚙</span> Settings</button><div class="help"><b>Need help?</b><span>Visit help centre <em>→</em></span></div></div></aside>
+        <section class="workspace"><header><button class="menu" id="menu">☰</button><div class="breadcrumbs"><span id="crumb">Overview</span><h1 id="page-title">Good morning, Dr. Sharma <span>👋</span></h1></div><div class="header-actions"><button class="icon-btn">⌕</button><button class="icon-btn notification">♧<i></i></button><button class="profile" id="profile-toggle"><div class="profile-avatar"><img id="profile-photo" class="hidden" alt="Profile photo"><span id="profile-initials">A</span></div><span id="profile-name"><small>Administrator</small></span><span class="profile-more" aria-hidden="true">☰</span><b>⌄</b></button><div id="profile-menu" class="profile-menu hidden"><div class="menu-user"><div class="profile-avatar"><img id="menu-photo" class="hidden" alt="Profile photo"><span id="menu-initials">A</span></div><span><strong id="menu-name"></strong><small id="menu-email">Administrator</small></span></div><button id="view-profile">👤 &nbsp; Shop & User Profile</button><button id="manage-account">⚙️ &nbsp; Business Settings</button><button id="security-password">🔐 &nbsp; Security & Password</button><button id="activity-log">◷ &nbsp; Activity Log</button><button id="notifications">🔔 &nbsp; Notifications</button><button id="documents">📄 &nbsp; Documents & Verification</button><button id="help-support">❓ &nbsp; Help & Support</button><button id="logout" class="logout">↪ &nbsp; Log out</button></div></div></header>
+      <div class="content" id="content"></div>
+      <footer id="account-footer" style="margin:0 34px 28px;padding:20px 22px;border-radius:10px;background:#173f4b;color:#e4f5f1;display:grid;grid-template-columns:repeat(3,1fr);gap:18px"></footer>
+    </section>
+  </main>
+  <div id="account-modal" class="account-modal hidden"><section class="account-card"><button id="close-account" class="secondary" style="float:right">×</button><div id="account-modal-content"></div></section></div>
+  <div id="toast" class="toast">Saved successfully</div>
+  <script>function showPublicAuth(mode){const auth=document.getElementById('auth');document.getElementById('public-home').classList.add('hidden');auth.classList.toggle('hidden',false);auth.classList.toggle('create-mode',mode==='create');document.getElementById('login-form').classList.toggle('hidden',mode==='create');document.getElementById('create-form').classList.toggle('hidden',mode!=='create');}</script><script src="stability-preflight.js?v=20260901-stability"></script><script defer src="app.js"></script><script defer src="profile-footer.js?v=final1"></script><script defer src="public-home.js"></script><script defer src="auth-enhancements.js"></script><script defer src="payments.js"></script><script defer src="security-enhancements.js?v=security-recovery-final"></script><script defer src="email-auth.js"></script><script defer src="activity-enhancements.js"></script><script defer src="notification-enhancements.js"></script><script defer src="document-enhancements.js"></script><script defer src="help-enhancements.js"></script><script defer src="header-tools.js"></script><script defer src="dashboard-data.js"></script><script defer src="sales-workflow.js"></script><script defer src="sale-form-enhancements.js"></script><script defer src="detailed-invoice.js?v=20260815-sale-unit-invoice"></script>
+  <script defer src="purchases-workflow.js"></script><script defer src="invoice-style-enhancements.js"></script><script defer src="purchase-style-enhancements.js"></script><script defer src="medicine-catalog-enhancements.js"></script><script defer src="real-data-views.js"></script><script defer src="operations-real-workflows.js"></script><script defer src="advanced-workflows.js"></script><script defer src="medicine-management.js"></script><script defer src="search-and-medicine-actions.js"></script><script defer src="returns-and-entities-enhancements.js"></script><script defer src="settings-support-and-search.js"></script><script defer src="final-professional-enhancements.js"></script><script defer src="customer-supplier-language-fix.js"></script><script defer src="live-settings-and-language-final-fix.js"></script><script defer src="definitive-live-release.js"></script><script defer src="professional-reports-alerts.js"></script><script defer src="business-prefix-graph-enter.js"></script><script defer src="medicine-category-list.js"></script><script defer src="catalog-record-actions.js"></script>
+  <script defer src="catalog-edit-save-fix.js"></script>
+  <script defer src="contact-support-direct.js"></script>
+  <script defer src="contact-support-force.js"></script>
+  <script defer src="professional-contact-support.js"></script>
+  <script defer src="support-restore-developer-contact.js"></script>
+  <script defer src="stock-returns-dashboard.js"></script>
+  <!-- purchase-payment-dues.js disabled: superseded by authoritative DB dues controller -->
+  
+  <script defer src="purchase-autocomplete-live.js?v=20260815-live-inventory-badge?v=2"></script>
+  <script defer src="profile-documents-storage.js?v=20260814-profile-final"></script>
+  <script defer src="database-sync.js?v=20260818-durable-v2"></script>
+  <script defer src="api-session-auth.js"></script>
+  <script defer src="brand-logo-profile.js"></script>
+  <script defer src="profile-brand-interactions.js?v=1"></script>
+  <script defer src="public-brand-management.js?v=1"></script><script defer src="footer-layout-final.js?v=1"></script>
+<script defer src="session-tracker.js?v=1"></script>
+<script defer src="export-enhancements.js?v=1"></script>
+<script defer src="responsive-welcome-notification-fix.js?v=1"></script>
+<script defer src="final-requirements-fix.js?v=1"></script>
+<script defer src="final-user-ui-fix-v2.js?v=2"></script>
+<script defer src="reliable-data-controls-final.js?v=final"></script>
+  <script defer src="profile-photo-durable-final.js?v=20260814-durable"></script>
+  <script defer src="public-export-chooser-final.js?v=final"></script>
+<script defer src="public-export-modal-layout-fix.js?v=public-export-final"></script><script defer src="user-request-data-fix.js?v=1"></script><script defer src="final-requested-fixes-v3.js?v=3"></script><script defer src="customer-id-settings.js?v=1"></script><script defer src="msms-requested-final-patch.js?v=final2"></script><script defer src="final-v4-user-fix.js?v=4"></script>
+<script defer src="final-business-inventory-persistence-fix.js?v=1"></script>
+<script defer src="customer-supplier-complete-fix.js?v=1"></script>
+<script defer src="msms-final-customer-supplier-business-inventory-fix.js?v=final5"></script>
+<script defer src="msms-complete-command-fix.js?v=final8"></script>
+  <script defer src="zz-final-command-fix.js?v=final10"></script>
+<script defer src="final-requested-fix-v5.js?v=5"></script>
+  <script defer src="msms-user-requested-final-fix.js?v=20260813"></script>
+<script defer src="msms-final-command-repair.js?v=final11"></script>
+<script defer src="ultimate-final-fix.js?v=20260813-final"></script><script defer src="msms-six-requested-fixes.js?v=20260904-gst-exclusive-discount-roundoff-v2"></script>
+<script defer src="invoice-sequence-only-final-fix.js?v=1"></script><script defer src="zz-user-requested-export-sold-final.js?v=20260814-layout2"></script><script defer src="final-export-preview-button-fix.js?v=20260814-final"></script><script defer src="pdf-preview-hard-fix.js?v=20260814-hard1"></script><script defer src="security-sessions-final-cleanup.js?v=20260814-security-final"></script>
+<script defer src="zz-user-request-history-security-final.js?v=20260814-final"></script>
+<script defer src="security-save-authoritative-fix.js?v=20260814-final2"></script>
+<script defer src="settings-navigation-final.js?v=20260814-final"></script>
+  <script defer src="requested-settings-behavior-final.js?v=20260814-final"></script>
+<script defer src="activity-log-remove-all-final.js?v=20260814-remove-all-final"></script>
+<script defer src="inventory-module.js?v=20260815-live-stock-all"></script><!-- inventory-dashboard-trash-fix.js disabled: localStorage Trash conflict; database Trash is authoritative --><script defer src="documents-flow-final-fix.js?v=20260814-docflow"></script>
+<script defer src="medicine-edit-persistence-final-fix.js?v=20260814-edit-persist-final"></script>
+<script defer src="add-medicine-professional-layout.js?v=20260814-add-layout-final"></script>
+<script defer src="universal-live-search-final.js?v=20260814-search-final"></script><script defer src="final-transaction-search-edit-fix.js?v=20260814-final-requested"></script><script defer src="final-authoritative-fix.js?v=20260815-authoritative-fix5"></script><script defer src="sales-unit-fractional-fix.js?v=20260904-gst-inclusive-subtotal-v4"></script><script defer src="stock-location-final-patch.js?v=20260815-location-final"></script><script defer src="profile-database-professional-fix.js?v=20260815-profile-authoritative"></script><script defer src="final-admin-inventory-repair.js?v=20260815-final"></script>
+<script defer src="durable-sale-atomic-fix.js?v=20260818-sale-atomic-v5"></script>
+<script defer src="purchase-inventory-integration-final.js?v=20260905-click-only-strict-v2"></script>
+<link rel="stylesheet" href="requested-ui-formatting-restoration.css?v=20260816-ui-restore">
+<script defer src="requested-category-and-ui-repair.js?v=20260816-ui-restore"></script><script defer src="authoritative-refresh-stock-fix.js?v=20260816-authoritative"></script><!-- disabled: superseded by final-sales-dues-returns-v8-fix.js --><!-- disabled: superseded by final-sales-dues-returns-v8-fix.js --><script defer src="dashboard-customer-layout-final-patch.js?v=20260818-scoped-final2"></script>
+
+
+<script defer src="final-history-record-action-fix.js?v=20260817-scoped"></script>
+<script defer src="returns-dues-link-final.js?v=20260817-dues-link"></script>
+<script>window.__MSMS_SKIP_GROUPED_DUES_RENDER__=true;</script><script defer src="customer-supplier-grouped-dues-final.js?v=20260818-return-dedupe-v1"></script>
+<!-- dashboard-invoice-purchase-bulk-restore.js disabled: legacy localStorage/d.trash history delete/restore path superseded by authoritative database workflows. -->
+<script defer src="purchase-order-actions-final-fix.js?v=20260817-final2"></script>
+<script defer src="history-actions-hard-final.js?v=20260817-hard-final"></script>
+<script defer src="history-actions-true-final.js?v=20260817-true"></script><script defer src="return-invoice-prefix-only-final.js?v=20260817-return-prefix-only"></script><script defer src="return-durable-persistence-final.js?v=20260818-batch-fix2"></script><script defer src="durable-live-data-fix.js?v=20260818-durable-live3"></script>
+<script defer src="return-prefix-business-settings-final.js?v=20260817-return-prefix-business-final"></script>
+<script defer src="dashboard-single-source-final.js?v=20260821-shared-sales-chart-v5"></script>
+<script defer src="dashboard-no-dummy-flash-final.js?v=20260818-no-dummy-flash-v5"></script>
+<!-- disabled: superseded by final-sales-dues-returns-v8-fix.js -->
+<script defer src="return-invoice-prefix-display-only.js?v=20260818-display1"></script><script defer src="returns-single-record-final-fix.js?v=20260818-single-record1"></script>
+
+
+
+<script defer src="authoritative-business-actions.js?v=20260818-authoritative"></script><script defer src="authoritative-due-actions.js?v=20260818-db-first"></script><script defer src="final-stability-release.js?v=20260818-release"></script>
+<script defer src="final-release-hardening.js?v=20260818-release2"></script>
+<script defer src="authoritative-return-trash-controller.js?v=20260819-authoritative1"></script>
+<script defer src="authoritative-trash-navigation.js?v=20260819-authoritative1"></script><script defer src="legacy-trash-migration.js?v=20260819-legacy-db-migration"></script><script defer src="trash-authoritative-controller.js?v=20260819-authoritative-final"></script>
+<script defer src="authoritative-business-alerts.js?v=20260819-authoritative1"></script>
+<script defer src="universal-touchpad-scroll.js?v=20260819-authoritative2"></script>
+<script defer src="account-lifecycle-final.js?v=20260819-authoritative1"></script>
+<script defer src="finance-module.js?v=20260901-finance-final"></script><script defer src="reports-module.js?v=20260821-sales-overview-shared-v3"></script>
+<link rel="stylesheet" href="profile-avatar-authoritative-final.css?v=20260820-avatar-final">
+<script defer src="profile-avatar-authoritative-final.js?v=20260820-avatar-final"></script>
+<script defer src="profile-avatar-login-hardening-final.js?v=20260820-login-avatar-hardening"></script>
+<script defer src="profile-system-final-fix.js?v=20260821-profile-system"></script>
+<script defer src="profile-identity-authoritative-final.js?v=20260821-identity"></script>
+<link rel="stylesheet" href="screenshot-live-sections.css?v=20260821-live-v7"><script defer src="supplier-reference-repair.js?v=20260904-final"></script><script defer src="screenshot-live-sections.js?v=20260901-live-final"></script>
+<link rel="stylesheet" href="dashboard-reference-live.css?v=20260821-reference3">
+<script defer src="dashboard-reference-live.js?v=12-reference-authoritative"></script>
+<script src="dashboard-dom-contract-v7.js?v=9"></script>
+
+<script defer src="entity-id-purchase-safe-fix-v18.js?v=20260821-v18-preserve-ui"></script><script defer src="authoritative-ui-preserving-bridge.js?v=20260822-preserve-ui"></script><script defer src="return-reporting-consistency-fix.js?v=20260822-return-reporting-v2"></script><script defer src="real-final-integrity-fix.js?v=20260822-real-integrity"></script><script defer src="real-live-final-hotfix.js?v=20260822-final"></script>
+<script defer src="final-v4-working-hardening.js?v=20260823-final"></script>
+<script defer src="sales-dues-final-hardening.js?v=20260823-final"></script>
+<!-- disabled: superseded by final-sales-dues-returns-v8-fix.js -->
+<!-- disabled: superseded by final-sales-dues-returns-v8-fix.js -->
+<!-- disabled: superseded by final-sales-dues-returns-v8-fix.js -->
+<script defer src="final-sales-dues-returns-v8-fix.js?v=20260901-v9-final"></script>
+<script defer src="final-dues-discount-workflow-fix.js?v=20260901-final"></script>
+
+<script defer src="final-user-working-flow-fix-20260901.js?v=20260905-whatsapp-record-authority-v3"></script>
+<link rel="stylesheet" href="staff-users-reference-final.css?v=20260905-staff-reference-v4">
+  <script defer src="final-registered-shop-welcome-fix.js?v=20260901-final"></script>
+<script defer src="purchase-medicine-autofill-authority.js?v=20260905-click-to-open-strict-v2"></script>
+<script defer src="sales-subtotal-discount-refresh-final.js?v=20260904-subtotal-live-v4"></script>
+  <!-- SINGLE RENDER AUTHORITY: must execute after every feature/controller script. -->
+<script defer src="zz-final-working-flow-authority.js?v=20260904-returns-single-source-v1"></script>
+<link rel="stylesheet" href="trash-ui-preserve-final.css?v=20260906-trash-ui">
+<script defer src="trash-ui-preserve-final.js?v=20260906-trash-ui"></script>
+<script defer src="staff-users-reference-final.js?v=20260905-staff-reference-v4"></script>
+<script defer src="native-whatsapp-reminder-fix-20260905.js?v=20260905-native-text-only-v6"></script>
+
+<!-- FINAL THEME AUTHORITY -->
+<link rel="stylesheet" href="theme-mode-final-polish-20260907.css?v=20260907-final8">
+<link rel="stylesheet" href="theme-mode-public-auth-final.css?v=20260907-auth1">
+<link rel="stylesheet" href="public-auth-footer-real-fix.css?v=20260914-real1">
+<link rel="stylesheet" href="ui-real-fix-v8.css?v=20260914-real2">
+<script src="theme-mode-authoritative-final.js?v=20260907-final9"></script>
+<link rel="stylesheet" href="theme-ui-final-fix-20260914.css?v=20260914-final"><script src="theme-ui-final-fix-20260914.js?v=20260914-final"></script>
+<link rel="stylesheet" href="theme-ui-final-repair-20260914.css?v=20260914-final2">
+<link rel="stylesheet" href="stock-packaging-mode-fix-20260914.css?v=20260914-stock-packaging-final">
+<script src="theme-ui-final-repair-20260914.js?v=20260914-final2"></script>
+<link rel="stylesheet" href="PUBLIC-LANDING-PRESERVE-FIX-20260914.css?v=20260914-final3">
+<link rel="stylesheet" href="theme-export-final-20260914.css?v=20260914-final4">
+  <script src="msms-theme-white-leak-final.js?v=20260916-final3"></script>
+
+  <link rel="stylesheet" href="msms-theme-white-leak-final.css?v=20260916-final3">
+<script id="msms-final-theme-surface-normalizer-js">
+(function(){
+  'use strict';
+  var KEY='pragatiThemeMode';
+  var root=document.documentElement;
+  var CLASS='theme-white-surface';
+  function darkActive(){
+    var m=root.getAttribute('data-msms-theme')||localStorage.getItem(KEY)||'light';
+    return m==='dark'||m==='night'||(m==='system'&&root.getAttribute('data-msms-system-dark')==='1');
+  }
+  function whiteish(c){
+    if(!c||c==='transparent'||c==='rgba(0, 0, 0, 0)') return false;
+    var m=c.match(/rgba?\(([^)]+)\)/i);
+    if(m){
+      var p=m[1].split(/[,\s\/]+/).map(function(x){return parseFloat(x.trim())});
+      return p[0]>=245&&p[1]>=245&&p[2]>=245&&(p.length<4||isNaN(p[3])||p[3]>0.05);
+    }
+    c=c.toLowerCase().replace(/\s/g,'');
+    return c==='#fff'||c==='#ffffff'||c==='white'||c==='#f8f9fa'||c==='#f7fbfa'||c==='#f6f8fb'||c==='#f5f7fa'||c==='#f3faf8'||c==='#f5fbf9';
+  }
+  function skip(el){
+    var t=el.tagName;
+    return t==='HTML'||t==='HEAD'||t==='BODY'||t==='SCRIPT'||t==='STYLE'||t==='LINK'||t==='META'||t==='IMG'||t==='SVG'||t==='PATH'||t==='CANVAS'||t==='VIDEO'||t==='IFRAME';
+  }
+  function normalize(){
+    var all=document.querySelectorAll('body *');
+    for(var i=0;i<all.length;i++){
+      var el=all[i];
+      if(!(el instanceof HTMLElement)||skip(el)) continue;
+      if(!darkActive()) { el.classList.remove(CLASS); continue; }
+      var cs;
+      try{cs=getComputedStyle(el)}catch(e){continue}
+      if(whiteish(cs.backgroundColor)) el.classList.add(CLASS);
+      else el.classList.remove(CLASS);
+    }
+  }
+  var queued=false;
+  function queue(){if(queued)return;queued=true;requestAnimationFrame(function(){queued=false;normalize()});}
+  function boot(){queue();new MutationObserver(queue).observe(document.body,{subtree:true,childList:true,attributes:true,attributeFilter:['style','class','hidden']});new MutationObserver(queue).observe(root,{attributes:true,attributeFilter:['data-msms-theme','data-msms-system-dark']});window.addEventListener('load',queue);}
+  if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',boot,{once:true}); else boot();
+})();
+</script>
+
+  <script src="theme-mode-final-v3.js?v=20260916-v3"></script>
+  <!-- MSMS THEME HARD LOCK V4: final mode-aware surface cleanup -->
+  <link rel="stylesheet" href="responsive-public-home-final.css?v=20260922-final">
+  <link rel="stylesheet" href="msms-theme-final-hard-lock-v4.css?v=20260916-v5">
+  <script src="msms-theme-final-hard-lock-v4.js?v=20260916-v4"></script>
+  <link rel="stylesheet" href="MSMS-RESPONSIVE-AUTH-FINAL-20260922.css?v=8">
+  <script defer src="shell-authority-final.js?v=20260922-shell1"></script>
+
+  <!-- MSMS V6 final mobile/footer authority and stale-session cleanup -->
+  <link rel="stylesheet" href="msms-footer-responsive-v6.css?v=20260922-v6">
+  <link rel="stylesheet" href="msms-footer-responsive-final-v7.css?v=20260923-v7">
+  <script src="msms-auth-session-final-v6.js?v=20260922-v6"></script>
+  <!-- MSMS V9 final: stale-session console guard + 2-column mobile cards -->
+  <link rel="stylesheet" href="msms-mobile-cards-final-v9.css?v=20260923-v9">
+  <link rel="stylesheet" href="msms-mobile-responsive-v10.css?v=20260923-v10">
+  <script src="msms-console-session-responsive-final-v9.js?v=20260923-v9"></script>
+</body>
+</html>

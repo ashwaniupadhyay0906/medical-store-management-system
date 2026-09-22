@@ -1,0 +1,414 @@
+/* MSMS FINAL PUBLIC LANDING RESPONSIVE PATCH
+   Keeps the existing desktop design intact and only improves
+   tablet/phone sizing, wrapping and overflow behavior. */
+
+#public-home,
+#public-home .public-page,
+#public-home main,
+#public-home section,
+#public-home header,
+#public-home footer {
+  box-sizing: border-box;
+  max-width: 100%;
+}
+
+#public-home .public-page {
+  width: 100%;
+  min-width: 0;
+  overflow-x: clip;
+}
+
+#public-home .public-nav,
+#public-home .public-hero,
+#public-home .public-section,
+#public-home .public-contact {
+  min-width: 0;
+}
+
+#public-home .public-nav > *,
+#public-home .public-hero > *,
+#public-home .public-contact > *,
+#public-home .public-card {
+  min-width: 0;
+  max-width: 100%;
+}
+
+#public-home img,
+#public-home svg,
+#public-home video,
+#public-home canvas {
+  max-width: 100%;
+}
+
+#public-home button,
+#public-home a {
+  max-width: 100%;
+}
+
+@media (max-width: 900px) {
+  #public-home .public-nav {
+    padding-left: 22px;
+    padding-right: 22px;
+  }
+
+  #public-home .public-hero {
+    grid-template-columns: 1fr;
+    gap: 34px;
+    padding: 58px 22px 54px;
+  }
+
+  #public-home .public-hero > div {
+    width: 100%;
+  }
+
+  #public-home .public-preview {
+    width: 100%;
+  }
+}
+
+@media (max-width: 700px) {
+  #public-home .public-nav {
+    min-height: 68px;
+    height: auto;
+    padding: 11px 16px;
+    gap: 8px;
+  }
+
+  #public-home .public-logo {
+    flex: 1 1 auto;
+    min-width: 0;
+    max-width: none;
+    font-size: clamp(13px, 3.8vw, 16px);
+    line-height: 1.2;
+    overflow-wrap: anywhere;
+  }
+
+  #public-home .public-logo small {
+    font-size: 6px;
+    letter-spacing: .9px;
+    line-height: 1.3;
+  }
+
+  #public-home .public-actions {
+    flex: 0 0 auto;
+    display: flex;
+    gap: 6px;
+  }
+
+  #public-home .public-nav .public-actions button {
+    min-height: 38px;
+    padding: 8px 10px;
+    font-size: 10px;
+    white-space: nowrap;
+  }
+
+  #public-home .public-hero {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 28px;
+    padding: 42px 16px 44px;
+  }
+
+  #public-home .public-hero > div {
+    width: 100%;
+    min-width: 0;
+  }
+
+  #public-home .public-hello {
+    font-size: 14px;
+  }
+
+  #public-home .public-kicker {
+    font-size: 9px;
+    letter-spacing: 1.25px;
+  }
+
+  #public-home .public-hero h1 {
+    font-size: clamp(31px, 9.2vw, 40px) !important;
+    line-height: 1.13;
+    margin: 13px 0 14px;
+    overflow-wrap: anywhere;
+  }
+
+  #public-home .public-hero p:not(.public-hello) {
+    font-size: 14px;
+    line-height: 1.65;
+    max-width: 100%;
+  }
+
+  #public-home .public-hero > div:first-child > .public-actions {
+    display: grid;
+    grid-template-columns: 1fr;
+    width: 100%;
+    gap: 8px;
+    margin-top: 18px;
+  }
+
+  #public-home .public-hero > div:first-child > .public-actions button {
+    width: 100%;
+    min-height: 42px;
+    padding: 10px 12px;
+    white-space: normal;
+    line-height: 1.25;
+  }
+
+  #public-home .public-points {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 9px 12px;
+    margin-top: 20px;
+    font-size: 10px;
+    line-height: 1.35;
+  }
+
+  #public-home .public-points span {
+    min-width: 0;
+    overflow-wrap: anywhere;
+  }
+
+  #public-home .public-preview {
+    width: 100%;
+    padding: 15px;
+    border-radius: 16px;
+  }
+
+  #public-home .public-preview h3 {
+    font-size: 15px;
+    line-height: 1.3;
+    margin: 0 0 12px;
+    overflow-wrap: anywhere;
+  }
+
+  #public-home .preview-stats {
+    grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+    gap: 7px;
+  }
+
+  #public-home .preview-stats > div {
+    min-width: 0;
+    padding: 9px 6px;
+    overflow: hidden;
+  }
+
+  #public-home .preview-stats span {
+    font-size: 7.5px;
+    line-height: 1.25;
+    overflow-wrap: anywhere;
+  }
+
+  #public-home .preview-stats strong {
+    font-size: clamp(12px, 3.5vw, 15px) !important;
+    line-height: 1.15;
+    white-space: nowrap;
+  }
+
+  #public-home .preview-bottom {
+    grid-template-columns: 1fr !important;
+    gap: 8px;
+  }
+
+  #public-home .preview-panel {
+    min-width: 0;
+    padding: 11px;
+    overflow: hidden;
+  }
+
+  #public-home .preview-panel b {
+    font-size: 11px;
+  }
+
+  #public-home .preview-panel p {
+    font-size: 9px;
+    line-height: 1.4;
+    overflow-wrap: anywhere;
+  }
+
+  #public-home .preview-chart {
+    height: 105px;
+    max-width: 100%;
+  }
+
+  #public-home .public-section {
+    padding: 44px 16px !important;
+  }
+
+  #public-home .section-heading {
+    padding: 0 2px;
+    margin-bottom: 23px !important;
+  }
+
+  #public-home .section-heading h2 {
+    font-size: clamp(25px, 7.5vw, 32px) !important;
+    line-height: 1.2;
+    margin: 8px 0;
+  }
+
+  #public-home .section-heading p {
+    font-size: 12px;
+    line-height: 1.55;
+  }
+
+  /* Two columns remain readable on phones without creating horizontal overflow. */
+  #public-home .feature-grid,
+  #public-home .security-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 9px;
+  }
+
+  #public-home .step-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 9px;
+  }
+
+  #public-home .public-card {
+    width: 100%;
+    min-width: 0;
+    padding: 14px 11px;
+    border-radius: 11px;
+    overflow-wrap: anywhere;
+  }
+
+  #public-home .public-card b {
+    font-size: 11px;
+    line-height: 1.3;
+    margin: 7px 0 5px;
+    overflow-wrap: anywhere;
+  }
+
+  #public-home .public-card p {
+    font-size: 9px;
+    line-height: 1.48;
+    margin: 0;
+    overflow-wrap: anywhere;
+  }
+
+  #public-home .public-number {
+    font-size: 10px;
+  }
+
+  #public-home .public-contact {
+    grid-template-columns: 1fr !important;
+    gap: 17px;
+    padding: 26px 16px 23px;
+  }
+
+  #public-home .public-contact > * {
+    grid-column: 1 !important;
+  }
+
+  #public-home .public-contact h3 {
+    font-size: 15px;
+    margin-bottom: 7px;
+  }
+
+  #public-home .public-contact p,
+  #public-home .public-contact a {
+    font-size: 11px;
+    line-height: 1.6;
+    overflow-wrap: anywhere;
+  }
+
+  #public-home .public-footer {
+    padding: 14px 16px;
+    font-size: 9px;
+    line-height: 1.5;
+  }
+}
+
+@media (max-width: 430px) {
+  #public-home .public-nav {
+    padding-left: 12px;
+    padding-right: 12px;
+  }
+
+  #public-home .public-logo {
+    font-size: 12.5px;
+  }
+
+  #public-home .public-logo small {
+    font-size: 5.7px;
+  }
+
+  #public-home .public-nav .public-actions {
+    gap: 4px;
+  }
+
+  #public-home .public-nav .public-actions button {
+    min-height: 36px;
+    padding: 7px 8px;
+    font-size: 9px;
+  }
+
+  #public-home .public-hero {
+    padding-left: 13px;
+    padding-right: 13px;
+  }
+
+  #public-home .public-points {
+    gap: 8px;
+    font-size: 9px;
+  }
+
+  #public-home .preview-stats {
+    gap: 5px;
+  }
+
+  #public-home .preview-stats > div {
+    padding: 8px 5px;
+  }
+
+  #public-home .preview-stats span {
+    font-size: 7px;
+  }
+
+  #public-home .preview-stats strong {
+    font-size: 12px !important;
+  }
+
+  #public-home .public-section {
+    padding-left: 13px !important;
+    padding-right: 13px !important;
+  }
+
+  #public-home .feature-grid,
+  #public-home .step-grid,
+  #public-home .security-grid {
+    gap: 7px;
+  }
+
+  #public-home .public-card {
+    padding: 12px 9px;
+  }
+
+  #public-home .public-card b {
+    font-size: 10px;
+  }
+
+  #public-home .public-card p {
+    font-size: 8.5px;
+  }
+}
+
+@media (max-width: 340px) {
+  #public-home .public-nav .public-actions button {
+    padding-left: 6px;
+    padding-right: 6px;
+    font-size: 8px;
+  }
+
+  #public-home .public-logo {
+    font-size: 11.5px;
+  }
+
+  #public-home .public-points,
+  #public-home .feature-grid,
+  #public-home .step-grid,
+  #public-home .security-grid {
+    grid-template-columns: 1fr !important;
+  }
+
+  #public-home .preview-stats {
+    grid-template-columns: 1fr !important;
+  }
+}

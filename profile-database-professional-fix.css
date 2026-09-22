@@ -1,0 +1,27 @@
+#app .professional-profile-dialog{display:grid;gap:18px;padding:2px 2px 8px}
+#app .professional-profile-dialog .profile-edit-section{border:1px solid #e4eeee;background:linear-gradient(180deg,#fff 0%,#fbfdfd 100%);border-radius:16px;padding:20px;box-shadow:0 8px 24px rgba(25,62,69,.06)}
+#app .professional-profile-dialog .profile-section-head{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;margin-bottom:16px}
+#app .professional-profile-dialog .profile-section-kicker{display:inline-block;font-size:9px;font-weight:800;letter-spacing:.14em;color:#0a9a85;margin-bottom:4px}
+#app .professional-profile-dialog .profile-section-head h3{margin:0;font-size:17px;color:#173940}
+#app .professional-profile-dialog .profile-section-head p{margin:5px 0 0;color:#789096;font-size:11px;line-height:1.5}
+#app .professional-profile-dialog .profile-form-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 16px}
+#app .professional-profile-dialog .profile-form-grid label{font-size:11px;color:#46636a;font-weight:700;min-width:0}
+#app .professional-profile-dialog .profile-form-grid input,#app .professional-profile-dialog .profile-form-grid textarea{width:100%;box-sizing:border-box;border:1px solid #dbe8e8;background:#fff;border-radius:10px;min-height:43px;margin-top:6px;padding:10px 12px;font:500 13px inherit;color:#173940;outline:none;resize:vertical}
+#app .professional-profile-dialog .profile-form-grid input:focus,#app .professional-profile-dialog .profile-form-grid textarea:focus{border-color:#0a9a85;box-shadow:0 0 0 3px rgba(10,154,133,.10)}
+#app .professional-profile-dialog .profile-form-grid input[disabled],#app .professional-profile-dialog .profile-form-grid input[readonly]{background:#f3f7f7;color:#6e8388;cursor:not-allowed}
+#app .professional-profile-dialog .profile-form-wide{grid-column:1/-1}
+#app .professional-profile-dialog .profile-photo-controls{display:flex;align-items:center;gap:16px;padding:12px 14px;border:1px dashed #d3e4e2;border-radius:12px;background:#f8fcfb;margin-bottom:16px}
+#app .professional-profile-dialog .profile-photo-actions{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+#app .professional-profile-dialog .profile-avatar{width:68px;height:68px;border-radius:50%;overflow:hidden;display:grid;place-items:center;background:#e4f5f1;color:#0a9a85;font-weight:800;font-size:21px;flex:0 0 auto}
+#app .professional-profile-dialog .profile-avatar img{width:100%;height:100%;object-fit:cover}
+#app .professional-profile-dialog .profile-readonly-note{margin-top:12px;padding:9px 11px;border-radius:9px;background:#f5f8f8;color:#7a8d91;font-size:10px}
+#app .professional-profile-dialog .qualification-entry{grid-column:1/-1}
+#app .professional-profile-dialog .qualification-input-row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px;margin-top:6px}
+#app .professional-profile-dialog .qualification-input-row input{margin-top:0}
+#app .professional-profile-dialog .qualification-add-btn{min-height:43px;white-space:nowrap}
+#app .professional-profile-dialog .qualification-list{display:flex;flex-wrap:wrap;gap:7px;margin-top:9px;min-height:28px}
+#app .professional-profile-dialog .qualification-chip{display:inline-flex;align-items:center;gap:7px;background:#eaf8f4;color:#0a806f;border:1px solid #ccebe4;border-radius:999px;padding:6px 9px;font-size:11px;font-weight:700}
+#app .professional-profile-dialog .qualification-remove{border:0;background:transparent;color:#0a806f;font-size:16px;line-height:1;cursor:pointer;padding:0}
+#app .professional-profile-dialog .qualification-empty{color:#9aaeb2;font-size:10px;padding:5px 0}
+@media(max-width:760px){#app .professional-profile-dialog .profile-form-grid{grid-template-columns:1fr}.professional-profile-dialog .profile-form-wide,.professional-profile-dialog .qualification-entry{grid-column:auto}#app .professional-profile-dialog .profile-edit-section{padding:15px;border-radius:13px}#app .professional-profile-dialog .profile-photo-controls{align-items:flex-start;flex-direction:column}}
+@media(max-width:430px){#app .professional-profile-dialog .qualification-input-row{grid-template-columns:1fr}#app .professional-profile-dialog .qualification-add-btn{width:100%}}

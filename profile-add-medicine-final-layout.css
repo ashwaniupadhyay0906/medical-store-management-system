@@ -1,0 +1,72 @@
+/* Final responsive modal layout repair. Only Shop & User Profile and Add Medicine dialogs. */
+#app #account-modal .account-card:has(.professional-profile-dialog){
+  width:min(1180px,calc(100vw - 40px))!important;
+  max-width:1180px!important;
+  max-height:calc(100dvh - 32px)!important;
+  padding:26px 28px 22px!important;
+  border-radius:18px!important;
+  overflow:auto!important;
+  box-shadow:0 24px 80px rgba(15,55,60,.22)!important;
+}
+#app .professional-profile-dialog{
+  display:grid!important;
+  grid-template-columns:minmax(0,1fr) minmax(0,1fr)!important;
+  gap:16px!important;
+  align-items:start!important;
+}
+#app .professional-profile-dialog .profile-edit-section{
+  min-width:0!important;
+  margin:0!important;
+  padding:20px!important;
+  border:1px solid #e0ecea!important;
+  border-radius:15px!important;
+  background:linear-gradient(180deg,#fff 0%,#fbfefd 100%)!important;
+  box-shadow:0 8px 24px rgba(25,62,69,.055)!important;
+}
+#app .professional-profile-dialog .profile-edit-section:first-child{grid-column:1/-1!important}
+#app .professional-profile-dialog .profile-section-head{margin-bottom:16px!important}
+#app .professional-profile-dialog .profile-section-head h3{margin:0 0 4px!important;font:700 15px/1.3 'Plus Jakarta Sans'!important;color:#173f4b!important}
+#app .professional-profile-dialog .profile-section-head p{margin:0!important;font-size:11px!important;line-height:1.5!important;color:#7a9098!important}
+#app .professional-profile-dialog .profile-section-kicker{font-size:9px!important;letter-spacing:.14em!important;color:#0a9a85!important;font-weight:800!important}
+#app .professional-profile-dialog .profile-form-grid{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:13px 16px!important}
+#app .professional-profile-dialog .profile-form-grid label{display:flex!important;flex-direction:column!important;gap:6px!important;min-width:0!important;margin:0!important;font-size:11px!important;line-height:1.3!important;color:#35545d!important;font-weight:700!important}
+#app .professional-profile-dialog .profile-form-grid input,
+#app .professional-profile-dialog .profile-form-grid textarea,
+#app .professional-profile-dialog .profile-form-grid select{width:100%!important;min-width:0!important;box-sizing:border-box!important;min-height:43px!important;margin:0!important;padding:10px 12px!important;border:1px solid #d7e6e4!important;border-radius:9px!important;background:#fff!important;color:#173940!important;font:500 12px 'DM Sans',sans-serif!important;outline:none!important}
+#app .professional-profile-dialog .profile-form-grid textarea{min-height:76px!important;resize:vertical!important}
+#app .professional-profile-dialog .profile-form-grid input:focus,
+#app .professional-profile-dialog .profile-form-grid textarea:focus,
+#app .professional-profile-dialog .profile-form-grid select:focus{border-color:#0a9a85!important;box-shadow:0 0 0 3px rgba(10,154,133,.09)!important}
+#app .professional-profile-dialog .profile-form-grid input[readonly],
+#app .professional-profile-dialog .profile-form-grid input:disabled{background:#f3f8f7!important;color:#657d82!important;cursor:not-allowed!important}
+#app .professional-profile-dialog .profile-form-wide{grid-column:1/-1!important}
+#app .professional-profile-dialog .profile-photo-controls{display:flex!important;align-items:center!important;gap:15px!important;margin:0 0 16px!important;padding:13px!important;border:1px solid #e1ecea!important;border-radius:12px!important;background:#f8fcfb!important}
+#app .professional-profile-dialog .profile-photo-controls .profile-avatar{width:68px!important;height:68px!important;flex:0 0 68px!important}
+#app .professional-profile-dialog .profile-photo-actions{display:flex!important;align-items:center!important;gap:9px!important;flex-wrap:wrap!important;min-width:0!important}
+#app .professional-profile-dialog .qualification-input-row{display:grid!important;grid-template-columns:minmax(0,1fr) auto!important;gap:8px!important;align-items:center!important}
+#app .professional-profile-dialog .qualification-add-btn{min-height:43px!important;padding:0 15px!important;white-space:nowrap!important}
+#app .professional-profile-dialog .qualification-list{display:flex!important;flex-wrap:wrap!important;gap:7px!important;margin-top:8px!important}
+#app .professional-profile-dialog .qualification-chip{display:inline-flex!important;align-items:center!important;gap:6px!important;padding:6px 9px!important;border:1px solid #bfe6de!important;border-radius:999px!important;background:#effaf7!important;color:#146b60!important;font-size:10px!important;font-weight:700!important}
+#app .professional-profile-dialog .qualification-remove{width:18px!important;height:18px!important;min-height:18px!important;padding:0!important;border-radius:50%!important;background:#dff2ed!important;color:#167064!important;font-size:12px!important;line-height:18px!important}
+#app .professional-profile-dialog .qualification-empty{font-size:10px!important;color:#8a9ba0!important}
+#app .professional-profile-dialog .profile-readonly-note{margin-top:12px!important;padding:9px 11px!important;border-radius:8px!important;background:#f3f8f7!important;color:#71868b!important;font-size:10px!important;line-height:1.45!important}
+#app #account-modal .account-card:has(.professional-profile-dialog) .modal-actions{position:sticky!important;bottom:-22px!important;z-index:5!important;margin:20px -28px -22px!important;padding:14px 28px 0!important;background:#fff!important;border-top:1px solid #e8efee!important}
+@media(max-width:900px){
+  #app #account-modal .account-card:has(.professional-profile-dialog){width:min(94vw,760px)!important;padding:22px!important}
+  #app .professional-profile-dialog{grid-template-columns:1fr!important}
+  #app .professional-profile-dialog .profile-edit-section:first-child{grid-column:auto!important}
+}
+@media(max-width:600px){
+  #app #account-modal .account-card:has(.professional-profile-dialog){width:calc(100vw - 16px)!important;max-height:calc(100dvh - 16px)!important;padding:16px!important;border-radius:14px!important}
+  #app .professional-profile-dialog{gap:11px!important}
+  #app .professional-profile-dialog .profile-edit-section{padding:14px!important;border-radius:12px!important}
+  #app .professional-profile-dialog .profile-form-grid{grid-template-columns:1fr!important;gap:11px!important}
+  #app .professional-profile-dialog .profile-form-wide{grid-column:auto!important}
+  #app .professional-profile-dialog .profile-photo-controls{align-items:flex-start!important;flex-direction:column!important}
+  #app .professional-profile-dialog .profile-photo-actions{width:100%!important}
+  #app .professional-profile-dialog .profile-photo-actions .upload-label,
+  #app .professional-profile-dialog .profile-photo-actions .remove-photo-btn{width:100%!important}
+  #app .professional-profile-dialog .qualification-input-row{grid-template-columns:1fr!important}
+  #app .professional-profile-dialog .qualification-add-btn{width:100%!important}
+  #app #account-modal .account-card:has(.professional-profile-dialog) .modal-actions{bottom:-16px!important;margin:16px -16px -16px!important;padding:12px 16px 0!important}
+}

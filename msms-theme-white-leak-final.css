@@ -1,0 +1,326 @@
+/* MSMS FINAL THEME SURFACE CLEANUP
+   Dark/Night/System-dark only. No layout, spacing or component geometry changes.
+   Intentionally targets presentation surfaces that must follow the selected theme. */
+
+html[data-msms-theme="dark"],
+html[data-msms-theme="night"],
+html[data-msms-theme="system"][data-msms-system-dark="1"]{
+  color-scheme:dark;
+}
+
+/* Runtime-detected white surfaces. The JS only adds this class; theme CSS owns the appearance. */
+html[data-msms-theme="dark"] .msms-theme-dark-surface-guard,
+html[data-msms-theme="night"] .msms-theme-dark-surface-guard,
+html[data-msms-theme="system"][data-msms-system-dark="1"] .msms-theme-dark-surface-guard,
+html[data-msms-theme="dark"] .theme-white-surface,
+html[data-msms-theme="night"] .theme-white-surface,
+html[data-msms-theme="system"][data-msms-system-dark="1"] .theme-white-surface{
+  background:#172629 !important;
+  color:#eaf5f3 !important;
+  border-color:#3a5559 !important;
+  box-shadow:none !important;
+  -webkit-text-fill-color:#eaf5f3 !important;
+}
+
+/* Modal surfaces shown in the screenshots. */
+html[data-msms-theme="dark"] .account-modal,
+html[data-msms-theme="night"] .account-modal,
+html[data-msms-theme="system"][data-msms-system-dark="1"] .account-modal{
+  background:rgba(4,12,14,.78) !important;
+}
+html[data-msms-theme="dark"] .account-card,
+html[data-msms-theme="night"] .account-card,
+html[data-msms-theme="system"][data-msms-system-dark="1"] .account-card,
+html[data-msms-theme="dark"] .account-section,
+html[data-msms-theme="night"] .account-section,
+html[data-msms-theme="system"][data-msms-system-dark="1"] .account-section{
+  background:#172629 !important;
+  color:#eaf5f3 !important;
+  border-color:#30484c !important;
+}
+html[data-msms-theme="dark"] .account-section p,
+html[data-msms-theme="night"] .account-section p,
+html[data-msms-theme="system"][data-msms-system-dark="1"] .account-section p,
+html[data-msms-theme="dark"] .account-card p,
+html[data-msms-theme="night"] .account-card p,
+html[data-msms-theme="system"][data-msms-system-dark="1"] .account-card p,
+html[data-msms-theme="dark"] .account-section small,
+html[data-msms-theme="night"] .account-section small,
+html[data-msms-theme="system"][data-msms-system-dark="1"] .account-section small{
+  color:#9eb4b3 !important;
+}
+
+/* White option rows / export choices / document instruction cards. */
+html[data-msms-theme="dark"] .option-row,
+html[data-msms-theme="night"] .option-row,
+html[data-msms-theme="system"][data-msms-system-dark="1"] .option-row,
+html[data-msms-theme="dark"] .export-choice,
+html[data-msms-theme="night"] .export-choice,
+html[data-msms-theme="system"][data-msms-system-dark="1"] .export-choice,
+html[data-msms-theme="dark"] .document-notice,
+html[data-msms-theme="night"] .document-notice,
+html[data-msms-theme="system"][data-msms-system-dark="1"] .document-notice,
+html[data-msms-theme="dark"] .profile-readonly-note,
+html[data-msms-theme="night"] .profile-readonly-note,
+html[data-msms-theme="system"][data-msms-system-dark="1"] .profile-readonly-note,
+html[data-msms-theme="dark"] .activity-item,
+html[data-msms-theme="night"] .activity-item,
+html[data-msms-theme="system"][data-msms-system-dark="1"] .activity-item,
+html[data-msms-theme="dark"] .recovery-choice-section,
+html[data-msms-theme="night"] .recovery-choice-section,
+html[data-msms-theme="system"][data-msms-system-dark="1"] .recovery-choice-section{
+  background:#172629 !important;
+  color:#eaf5f3 !important;
+  border-color:#30484c !important;
+}
+html[data-msms-theme="dark"] .export-choice:hover,
+html[data-msms-theme="night"] .export-choice:hover,
+html[data-msms-theme="system"][data-msms-system-dark="1"] .export-choice:hover{
+  background:#1d3033 !important;
+  border-color:#079b87 !important;
+}
+html[data-msms-theme="dark"] .export-choice strong,
+html[data-msms-theme="night"] .export-choice strong,
+html[data-msms-theme="system"][data-msms-system-dark="1"] .export-choice strong,
+html[data-msms-theme="dark"] .export-choice small,
+html[data-msms-theme="night"] .export-choice small,
+html[data-msms-theme="system"][data-msms-system-dark="1"] .export-choice small{
+  color:inherit !important;
+}
+html[data-msms-theme="dark"] .export-choice small,
+html[data-msms-theme="night"] .export-choice small,
+html[data-msms-theme="system"][data-msms-system-dark="1"] .export-choice small{
+  color:#9eb4b3 !important;
+}
+
+/* Inline white/near-white blocks created by legacy feature templates. */
+html[data-msms-theme="dark"] [style*="background:#fff"],
+html[data-msms-theme="dark"] [style*="background: #fff"],
+html[data-msms-theme="dark"] [style*="background:#ffffff"],
+html[data-msms-theme="dark"] [style*="background: #ffffff"],
+html[data-msms-theme="dark"] [style*="background:white"],
+html[data-msms-theme="dark"] [style*="background: white"],
+html[data-msms-theme="dark"] [style*="background:#f5fbf9"],
+html[data-msms-theme="dark"] [style*="background: #f5fbf9"],
+html[data-msms-theme="night"] [style*="background:#fff"],
+html[data-msms-theme="night"] [style*="background: #fff"],
+html[data-msms-theme="night"] [style*="background:#ffffff"],
+html[data-msms-theme="night"] [style*="background: #ffffff"],
+html[data-msms-theme="night"] [style*="background:white"],
+html[data-msms-theme="night"] [style*="background: white"],
+html[data-msms-theme="night"] [style*="background:#f5fbf9"],
+html[data-msms-theme="night"] [style*="background: #f5fbf9"],
+html[data-msms-theme="system"][data-msms-system-dark="1"] [style*="background:#fff"],
+html[data-msms-theme="system"][data-msms-system-dark="1"] [style*="background: #fff"],
+html[data-msms-theme="system"][data-msms-system-dark="1"] [style*="background:#ffffff"],
+html[data-msms-theme="system"][data-msms-system-dark="1"] [style*="background: #ffffff"],
+html[data-msms-theme="system"][data-msms-system-dark="1"] [style*="background:white"],
+html[data-msms-theme="system"][data-msms-system-dark="1"] [style*="background: white"],
+html[data-msms-theme="system"][data-msms-system-dark="1"] [style*="background:#f5fbf9"],
+html[data-msms-theme="system"][data-msms-system-dark="1"] [style*="background: #f5fbf9"]{
+  background:#172629 !important;
+  color:#eaf5f3 !important;
+  border-color:#3a5559 !important;
+}
+
+/* White form controls inside legacy modal templates. */
+html[data-msms-theme="dark"] .account-card input,
+html[data-msms-theme="dark"] .account-card select,
+html[data-msms-theme="dark"] .account-card textarea,
+html[data-msms-theme="night"] .account-card input,
+html[data-msms-theme="night"] .account-card select,
+html[data-msms-theme="night"] .account-card textarea,
+html[data-msms-theme="system"][data-msms-system-dark="1"] .account-card input,
+html[data-msms-theme="system"][data-msms-system-dark="1"] .account-card select,
+html[data-msms-theme="system"][data-msms-system-dark="1"] .account-card textarea{
+  background:#0f181a !important;
+  color:#eaf5f3 !important;
+  border-color:#30484c !important;
+}
+
+/* Buttons/links that otherwise inherit the old light modal palette. */
+html[data-msms-theme="dark"] .account-card button.secondary,
+html[data-msms-theme="dark"] .account-card .more,
+html[data-msms-theme="night"] .account-card button.secondary,
+html[data-msms-theme="night"] .account-card .more,
+html[data-msms-theme="system"][data-msms-system-dark="1"] .account-card button.secondary,
+html[data-msms-theme="system"][data-msms-system-dark="1"] .account-card .more{
+  background:#162326 !important;
+  color:#eaf5f3 !important;
+  border-color:#395055 !important;
+}
+
+/* Do not alter image/logo/icon surfaces; those may intentionally be light for contrast. */
+html[data-msms-theme="dark"] .profile-avatar,
+html[data-msms-theme="night"] .profile-avatar,
+html[data-msms-theme="system"][data-msms-system-dark="1"] .profile-avatar{
+  color:#fff !important;
+}
+
+
+/* =========================================================
+   WHITE LEAK FINAL REPAIR — 2026-09-16 v3
+   The previous runtime guard could remove its own class after
+   calculating the now-dark computed background. Keep guarded
+   surfaces stable and explicitly cover legacy modal components.
+   No layout/geometry changes.
+   ========================================================= */
+
+html[data-msms-theme="dark"] #account-modal .msms-document-notice,
+html[data-msms-theme="night"] #account-modal .msms-document-notice,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #account-modal .msms-document-notice,
+html[data-msms-theme="dark"] #account-modal .document-notice,
+html[data-msms-theme="night"] #account-modal .document-notice,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #account-modal .document-notice{
+  background:#172326 !important;
+  color:#e8f2f0 !important;
+  border-color:#304348 !important;
+  -webkit-text-fill-color:#e8f2f0 !important;
+}
+html[data-msms-theme="night"] #account-modal .msms-document-notice,
+html[data-msms-theme="night"] #account-modal .document-notice{
+  background:#10181a !important;
+  border-color:#27373b !important;
+  color:#f0f7f5 !important;
+  -webkit-text-fill-color:#f0f7f5 !important;
+}
+html[data-msms-theme="dark"] #account-modal .msms-document-notice strong,
+html[data-msms-theme="night"] #account-modal .msms-document-notice strong,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #account-modal .msms-document-notice strong,
+html[data-msms-theme="dark"] #account-modal .document-notice strong,
+html[data-msms-theme="night"] #account-modal .document-notice strong,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #account-modal .document-notice strong{
+  color:#eef8f6 !important;
+  -webkit-text-fill-color:#eef8f6 !important;
+}
+
+/* Export modal choices: these were still using hard-coded white backgrounds. */
+html[data-msms-theme="dark"] #account-modal .export-choice,
+html[data-msms-theme="night"] #account-modal .export-choice,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #account-modal .export-choice{
+  background:#172326 !important;
+  color:#e8f2f0 !important;
+  border-color:#304348 !important;
+  -webkit-text-fill-color:#e8f2f0 !important;
+}
+html[data-msms-theme="night"] #account-modal .export-choice{
+  background:#10181a !important;
+  border-color:#27373b !important;
+  color:#f0f7f5 !important;
+}
+html[data-msms-theme="dark"] #account-modal .export-choice:hover,
+html[data-msms-theme="night"] #account-modal .export-choice:hover,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #account-modal .export-choice:hover{
+  background:#1d3033 !important;
+  border-color:#079b87 !important;
+}
+html[data-msms-theme="dark"] #account-modal .export-choice > span:first-child,
+html[data-msms-theme="night"] #account-modal .export-choice > span:first-child,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #account-modal .export-choice > span:first-child{
+  background:#203336 !important;
+  color:#e8f2f0 !important;
+}
+html[data-msms-theme="night"] #account-modal .export-choice > span:first-child{
+  background:#18272a !important;
+}
+html[data-msms-theme="dark"] #account-modal .export-choice strong,
+html[data-msms-theme="night"] #account-modal .export-choice strong,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #account-modal .export-choice strong{
+  color:#eef8f6 !important;
+  -webkit-text-fill-color:#eef8f6 !important;
+}
+html[data-msms-theme="dark"] #account-modal .export-choice small,
+html[data-msms-theme="night"] #account-modal .export-choice small,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #account-modal .export-choice small{
+  color:#9eb4b3 !important;
+  -webkit-text-fill-color:#9eb4b3 !important;
+}
+
+/* Document upload controls and other light modal controls. */
+html[data-msms-theme="dark"] #account-modal .account-section .upload-label,
+html[data-msms-theme="night"] #account-modal .account-section .upload-label,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #account-modal .account-section .upload-label{
+  background:#173d3d !important;
+  border-color:#39716d !important;
+  color:#8ff0dd !important;
+  -webkit-text-fill-color:#8ff0dd !important;
+}
+html[data-msms-theme="dark"] #account-modal .account-section .upload-label:hover,
+html[data-msms-theme="night"] #account-modal .account-section .upload-label:hover,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #account-modal .account-section .upload-label:hover{
+  background:#1c4b49 !important;
+  border-color:#4a8982 !important;
+  color:#b4fff1 !important;
+}
+html[data-msms-theme="dark"] #account-modal .account-section .option-row,
+html[data-msms-theme="night"] #account-modal .account-section .option-row,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #account-modal .account-section .option-row{
+  background:#172326 !important;
+  border-color:#304348 !important;
+  color:#e8f2f0 !important;
+}
+html[data-msms-theme="night"] #account-modal .account-section .option-row{
+  background:#10181a !important;
+  border-color:#27373b !important;
+  color:#f0f7f5 !important;
+}
+
+/* Common legacy light modal surfaces that can be injected dynamically. */
+html[data-msms-theme="dark"] #account-modal .support-link,
+html[data-msms-theme="night"] #account-modal .support-link,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #account-modal .support-link,
+html[data-msms-theme="dark"] #account-modal .profile-readonly-note,
+html[data-msms-theme="night"] #account-modal .profile-readonly-note,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #account-modal .profile-readonly-note,
+html[data-msms-theme="dark"] #account-modal .activity-item,
+html[data-msms-theme="night"] #account-modal .activity-item,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #account-modal .activity-item{
+  background:#172326 !important;
+  color:#e8f2f0 !important;
+  border-color:#304348 !important;
+}
+html[data-msms-theme="night"] #account-modal .support-link,
+html[data-msms-theme="night"] #account-modal .profile-readonly-note,
+html[data-msms-theme="night"] #account-modal .activity-item{
+  background:#10181a !important;
+  border-color:#27373b !important;
+  color:#f0f7f5 !important;
+}
+
+/* Generic white/near-white legacy surfaces in the application.
+   Images, SVG/canvas, semantic badges and primary buttons are excluded. */
+html[data-msms-theme="dark"] #app .theme-white-surface,
+html[data-msms-theme="night"] #app .theme-white-surface,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .theme-white-surface{
+  background:#172326 !important;
+  color:#e8f2f0 !important;
+  border-color:#304348 !important;
+  -webkit-text-fill-color:#e8f2f0 !important;
+}
+html[data-msms-theme="night"] #app .theme-white-surface{
+  background:#10181a !important;
+  border-color:#27373b !important;
+  color:#f0f7f5 !important;
+  -webkit-text-fill-color:#f0f7f5 !important;
+}
+
+/* Exact legacy white declarations that are known to occur outside inline style. */
+html[data-msms-theme="dark"] #app .export-choice,
+html[data-msms-theme="night"] #app .export-choice,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .export-choice,
+html[data-msms-theme="dark"] #app .session-card,
+html[data-msms-theme="night"] #app .session-card,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .session-card,
+html[data-msms-theme="dark"] #app .msms-session-card,
+html[data-msms-theme="night"] #app .msms-session-card,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .msms-session-card{
+  background:#172326 !important;
+  color:#e8f2f0 !important;
+  border-color:#304348 !important;
+}
+html[data-msms-theme="night"] #app .session-card,
+html[data-msms-theme="night"] #app .msms-session-card{
+  background:#10181a !important;
+  border-color:#27373b !important;
+  color:#f0f7f5 !important;
+}

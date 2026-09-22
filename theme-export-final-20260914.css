@@ -1,0 +1,119 @@
+/* FINAL THEME + EXPORT UI CONSISTENCY — 2026-09-14
+   Dark and Night are intentionally different palettes. System Default is removed.
+   Public landing/auth pages and both footers follow the selected mode. */
+
+/* ---------- Theme tokens ---------- */
+html[data-msms-theme="light"]{
+  --msms-bg:#f7fbfa;--msms-surface:#fff;--msms-surface-2:#eff7f5;--msms-border:#dce9e6;
+  --msms-text:#173940;--msms-muted:#6d8790;--msms-footer:#173f4b;--msms-footer-2:#11323c;
+}
+html[data-msms-theme="dark"]{
+  --msms-bg:#0d1416;--msms-surface:#172326;--msms-surface-2:#1b2b2e;--msms-border:#304348;
+  --msms-text:#e8f2f0;--msms-muted:#9eb4b3;--msms-footer:#142b31;--msms-footer-2:#0b191c;
+}
+html[data-msms-theme="night"]{
+  --msms-bg:#05090b;--msms-surface:#10181a;--msms-surface-2:#0d1517;--msms-border:#243237;
+  --msms-text:#f0f7f5;--msms-muted:#8fa6a5;--msms-footer:#0c1719;--msms-footer-2:#050b0d;
+}
+
+html[data-msms-theme="dark"],html[data-msms-theme="night"]{color-scheme:dark}
+html[data-msms-theme="light"]{color-scheme:light}
+
+/* ---------- Application shell ---------- */
+html[data-msms-theme="dark"] body,html[data-msms-theme="dark"] #app,
+html[data-msms-theme="dark"] .workspace,html[data-msms-theme="dark"] .content,
+html[data-msms-theme="night"] body,html[data-msms-theme="night"] #app,
+html[data-msms-theme="night"] .workspace,html[data-msms-theme="night"] .content{
+  background:var(--msms-bg)!important;color:var(--msms-text)!important;
+}
+html[data-msms-theme="light"] body,html[data-msms-theme="light"] #app,
+html[data-msms-theme="light"] .workspace,html[data-msms-theme="light"] .content{
+  background:var(--msms-bg)!important;color:var(--msms-text)!important;
+}
+
+html[data-msms-theme="dark"] .sidebar,html[data-msms-theme="dark"] .sidebar>.logo,html[data-msms-theme="dark"] .sidebar-bottom,
+html[data-msms-theme="dark"] .workspace>header,
+html[data-msms-theme="night"] .sidebar,html[data-msms-theme="night"] .sidebar>.logo,html[data-msms-theme="night"] .sidebar-bottom,
+html[data-msms-theme="night"] .workspace>header{
+  background:var(--msms-surface)!important;color:var(--msms-text)!important;border-color:var(--msms-border)!important;
+}
+html[data-msms-theme="dark"] .card,html[data-msms-theme="dark"] .panel,html[data-msms-theme="dark"] .toolbar,html[data-msms-theme="dark"] .full-table,
+html[data-msms-theme="night"] .card,html[data-msms-theme="night"] .panel,html[data-msms-theme="night"] .toolbar,html[data-msms-theme="night"] .full-table{
+  background:var(--msms-surface)!important;color:var(--msms-text)!important;border-color:var(--msms-border)!important;
+}
+html[data-msms-theme="night"] .card,html[data-msms-theme="night"] .panel,html[data-msms-theme="night"] .toolbar,html[data-msms-theme="night"] .full-table{
+  background:#0f181a!important;border-color:#243237!important;
+}
+html[data-msms-theme="dark"] #app .content p,html[data-msms-theme="dark"] #app .content label,
+html[data-msms-theme="night"] #app .content p,html[data-msms-theme="night"] #app .content label{color:var(--msms-muted)!important}
+html[data-msms-theme="dark"] #app .content h1,html[data-msms-theme="dark"] #app .content h2,html[data-msms-theme="dark"] #app .content h3,html[data-msms-theme="dark"] #app .content h4,
+html[data-msms-theme="night"] #app .content h1,html[data-msms-theme="night"] #app .content h2,html[data-msms-theme="night"] #app .content h3,html[data-msms-theme="night"] #app .content h4{color:var(--msms-text)!important;-webkit-text-fill-color:var(--msms-text)!important}
+
+/* ---------- Logged-in footer ---------- */
+#account-footer{box-sizing:border-box!important;width:auto!important}
+html[data-msms-theme="light"] #account-footer{background:#173f4b!important;color:#e4f5f1!important;border-color:#2b5962!important}
+html[data-msms-theme="dark"] #account-footer{background:#142b31!important;color:#dcefeb!important;border-color:#315057!important}
+html[data-msms-theme="night"] #account-footer{background:#0c1719!important;color:#dcefeb!important;border-color:#24383c!important}
+html[data-msms-theme="dark"] #account-footer .footer-section,html[data-msms-theme="night"] #account-footer .footer-section{border-color:rgba(180,225,216,.22)!important}
+html[data-msms-theme="dark"] #account-footer .footer-section-title,html[data-msms-theme="night"] #account-footer .footer-section-title{color:#f0faf7!important;-webkit-text-fill-color:#f0faf7!important}
+html[data-msms-theme="dark"] #account-footer .footer-field span,html[data-msms-theme="night"] #account-footer .footer-field span{color:#86b0ab!important;-webkit-text-fill-color:#86b0ab!important}
+html[data-msms-theme="dark"] #account-footer .footer-field strong,html[data-msms-theme="night"] #account-footer .footer-field strong{color:#e7f4f1!important;-webkit-text-fill-color:#e7f4f1!important}
+
+/* ---------- Public landing page ---------- */
+html[data-msms-theme="light"] #public-home .public-page{background:#f7fbfa!important;color:#173940!important}
+html[data-msms-theme="dark"] #public-home .public-page{background:#0d1416!important;color:#e8f2f0!important}
+html[data-msms-theme="night"] #public-home .public-page{background:#05090b!important;color:#f0f7f5!important}
+html[data-msms-theme="dark"] #public-home .public-nav{background:#142023!important;border-color:#304348!important}
+html[data-msms-theme="night"] #public-home .public-nav{background:#0d1517!important;border-color:#243237!important}
+html[data-msms-theme="dark"] #public-home .public-logo,html[data-msms-theme="dark"] #public-home .public-nav a,
+html[data-msms-theme="night"] #public-home .public-logo,html[data-msms-theme="night"] #public-home .public-nav a{color:#eaf5f2!important;-webkit-text-fill-color:#eaf5f2!important}
+html[data-msms-theme="dark"] #public-home .public-logo small,html[data-msms-theme="night"] #public-home .public-logo small{color:#8fb1ad!important;-webkit-text-fill-color:#8fb1ad!important}
+html[data-msms-theme="dark"] #public-home .public-hero h1,html[data-msms-theme="dark"] #public-home .section-heading h2,
+html[data-msms-theme="night"] #public-home .public-hero h1,html[data-msms-theme="night"] #public-home .section-heading h2{color:#f0f8f6!important;-webkit-text-fill-color:#f0f8f6!important}
+html[data-msms-theme="dark"] #public-home .public-hero p,html[data-msms-theme="dark"] #public-home .section-heading p,html[data-msms-theme="dark"] #public-home .public-card p,
+html[data-msms-theme="night"] #public-home .public-hero p,html[data-msms-theme="night"] #public-home .section-heading p,html[data-msms-theme="night"] #public-home .public-card p{color:#9eb4b3!important;-webkit-text-fill-color:#9eb4b3!important}
+html[data-msms-theme="dark"] #public-home .public-preview,html[data-msms-theme="dark"] #public-home .preview-panel,html[data-msms-theme="dark"] #public-home .preview-stats div,html[data-msms-theme="dark"] #public-home .public-card,
+html[data-msms-theme="night"] #public-home .public-preview,html[data-msms-theme="night"] #public-home .preview-panel,html[data-msms-theme="night"] #public-home .preview-stats div,html[data-msms-theme="night"] #public-home .public-card{background:#172326!important;border-color:#304348!important;color:#e8f2f0!important;box-shadow:none!important}
+html[data-msms-theme="night"] #public-home .public-preview,html[data-msms-theme="night"] #public-home .preview-panel,html[data-msms-theme="night"] #public-home .preview-stats div,html[data-msms-theme="night"] #public-home .public-card{background:#10181a!important;border-color:#243237!important;color:#f0f7f5!important}
+html[data-msms-theme="dark"] #public-home .public-section.light{background:#111d20!important}
+html[data-msms-theme="night"] #public-home .public-section.light{background:#090f11!important}
+html[data-msms-theme="dark"] #public-home .public-secondary{background:#172326!important;border-color:#3a5155!important;color:#e8f2f0!important}
+html[data-msms-theme="night"] #public-home .public-secondary{background:#10181a!important;border-color:#2b3a3e!important;color:#f0f7f5!important}
+
+/* Public footer/contact must change with the selected mode. */
+html[data-msms-theme="light"] #public-home .public-contact{background:#173f4b!important;color:#d7efea!important}
+html[data-msms-theme="dark"] #public-home .public-contact{background:#142b31!important;color:#dcefeb!important}
+html[data-msms-theme="night"] #public-home .public-contact{background:#0c1719!important;color:#dcefeb!important}
+html[data-msms-theme="light"] #public-home .public-footer{background:#11323c!important;color:#a9ccc5!important}
+html[data-msms-theme="dark"] #public-home .public-footer{background:#0b191c!important;color:#9fc0bb!important}
+html[data-msms-theme="night"] #public-home .public-footer{background:#050b0d!important;color:#8da6a4!important}
+html[data-msms-theme="dark"] #public-home .public-contact h3,html[data-msms-theme="night"] #public-home .public-contact h3{color:#f0f8f6!important;-webkit-text-fill-color:#f0f8f6!important}
+html[data-msms-theme="dark"] #public-home .public-contact p,html[data-msms-theme="dark"] #public-home .public-contact a,
+html[data-msms-theme="night"] #public-home .public-contact p,html[data-msms-theme="night"] #public-home .public-contact a{color:#b8d8d2!important;-webkit-text-fill-color:#b8d8d2!important}
+
+/* ---------- Auth/login/create account ---------- */
+html[data-msms-theme="dark"] .auth-shell,html[data-msms-theme="dark"] .auth-art,html[data-msms-theme="dark"] .auth-panel{background:#0d1416!important;color:#e8f2f0!important}
+html[data-msms-theme="night"] .auth-shell,html[data-msms-theme="night"] .auth-art,html[data-msms-theme="night"] .auth-panel{background:#05090b!important;color:#f0f7f5!important}
+html[data-msms-theme="dark"] .auth-shell .form-wrap{background:#172326!important;border-color:#304348!important;color:#e8f2f0!important}
+html[data-msms-theme="night"] .auth-shell .form-wrap{background:#10181a!important;border-color:#243237!important;color:#f0f7f5!important}
+html[data-msms-theme="dark"] .auth-shell input,html[data-msms-theme="dark"] .auth-shell select,html[data-msms-theme="dark"] .auth-shell textarea,
+html[data-msms-theme="night"] .auth-shell input,html[data-msms-theme="night"] .auth-shell select,html[data-msms-theme="night"] .auth-shell textarea{background:#0d1719!important;color:#eef8f5!important;border-color:#385055!important}
+html[data-msms-theme="night"] .auth-shell input,html[data-msms-theme="night"] .auth-shell select,html[data-msms-theme="night"] .auth-shell textarea{background:#080e10!important;border-color:#29383c!important}
+
+/* ---------- Theme modal ---------- */
+html[data-msms-theme="dark"] #account-modal .modal-content,html[data-msms-theme="dark"] #account-modal .account-card,
+html[data-msms-theme="night"] #account-modal .modal-content,html[data-msms-theme="night"] #account-modal .account-card{background:var(--msms-surface)!important;color:var(--msms-text)!important;border-color:var(--msms-border)!important}
+html[data-msms-theme="dark"] #account-modal .option-row,html[data-msms-theme="night"] #account-modal .option-row{border-color:var(--msms-border)!important}
+html[data-msms-theme="dark"] #account-modal .option-row strong,html[data-msms-theme="night"] #account-modal .option-row strong{color:var(--msms-text)!important;-webkit-text-fill-color:var(--msms-text)!important}
+html[data-msms-theme="dark"] #account-modal .option-row small,html[data-msms-theme="night"] #account-modal .option-row small{color:var(--msms-muted)!important;-webkit-text-fill-color:var(--msms-muted)!important}
+
+/* ---------- Reminder editor ---------- */
+html[data-msms-theme="dark"] .msms-rem-editor,html[data-msms-theme="dark"] .msms-rem-toolbar,
+html[data-msms-theme="night"] .msms-rem-editor,html[data-msms-theme="night"] .msms-rem-toolbar{background:#10181a!important;border-color:#34494d!important;color:#edf7f4!important}
+html[data-msms-theme="night"] .msms-rem-editor,html[data-msms-theme="night"] .msms-rem-toolbar{background:#0b1315!important;border-color:#26363a!important}
+html[data-msms-theme="dark"] .msms-rem-toolbar button,html[data-msms-theme="dark"] .msms-rem-toolbar select,
+html[data-msms-theme="night"] .msms-rem-toolbar button,html[data-msms-theme="night"] .msms-rem-toolbar select{background:#172326!important;color:#edf7f4!important;border-color:#3b5155!important}
+html[data-msms-theme="night"] .msms-rem-toolbar button,html[data-msms-theme="night"] .msms-rem-toolbar select{background:#10181a!important;border-color:#2b3b3f!important}
+
+/* ---------- Remove hamburger beside Create account on all public/auth layouts ---------- */
+#public-home .public-menu-toggle,.auth-shell .create-mobile-menu{display:none!important;visibility:hidden!important;pointer-events:none!important}

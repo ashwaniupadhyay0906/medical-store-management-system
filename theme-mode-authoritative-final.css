@@ -1,0 +1,1420 @@
+/* AUTHORITATIVE THEME LAYER
+   Loaded last so older feature CSS cannot leave white/black surfaces behind.
+   Existing layout, spacing, typography and functionality are intentionally untouched.
+*/
+html[data-msms-theme="dark"],
+html[data-msms-theme="night"]{
+  color-scheme:dark;
+}
+
+html[data-msms-theme="dark"] body,
+html[data-msms-theme="night"] body,
+html[data-msms-theme="dark"] .workspace,
+html[data-msms-theme="night"] .workspace,
+html[data-msms-theme="dark"] .content,
+html[data-msms-theme="night"] .content{
+  background:#0d1416 !important;
+  color:#e8f2f0 !important;
+}
+html[data-msms-theme="night"] body,
+html[data-msms-theme="night"] .workspace,
+html[data-msms-theme="night"] .content{
+  background:#070b0d !important;
+}
+
+/* Main structural surfaces */
+html[data-msms-theme="dark"] .sidebar,
+html[data-msms-theme="night"] .sidebar,
+html[data-msms-theme="dark"] .sidebar>.logo,
+html[data-msms-theme="night"] .sidebar>.logo,
+html[data-msms-theme="dark"] .sidebar-bottom,
+html[data-msms-theme="night"] .sidebar-bottom,
+html[data-msms-theme="dark"] .workspace>header,
+html[data-msms-theme="night"] .workspace>header,
+html[data-msms-theme="dark"] header,
+html[data-msms-theme="night"] header,
+html[data-msms-theme="dark"] footer,
+html[data-msms-theme="night"] footer{
+  background:#142023 !important;
+  color:#e8f2f0 !important;
+  border-color:#2b3c40 !important;
+}
+html[data-msms-theme="night"] .sidebar,
+html[data-msms-theme="night"] .sidebar>.logo,
+html[data-msms-theme="night"] .sidebar-bottom,
+html[data-msms-theme="night"] .workspace>header,
+html[data-msms-theme="night"] header,
+html[data-msms-theme="night"] footer{
+  background:#0d1416 !important;
+  border-color:#223135 !important;
+}
+
+/* Every application surface used by the current modules */
+html[data-msms-theme="dark"] .card,
+html[data-msms-theme="night"] .card,
+html[data-msms-theme="dark"] .panel,
+html[data-msms-theme="night"] .panel,
+html[data-msms-theme="dark"] article.panel,
+html[data-msms-theme="night"] article.panel,
+html[data-msms-theme="dark"] section.panel,
+html[data-msms-theme="night"] section.panel,
+html[data-msms-theme="dark"] .finance-card,
+html[data-msms-theme="night"] .finance-card,
+html[data-msms-theme="dark"] .finance-panel,
+html[data-msms-theme="night"] .finance-panel,
+html[data-msms-theme="dark"] .msms-panel,
+html[data-msms-theme="night"] .msms-panel,
+html[data-msms-theme="dark"] .msms-stat,
+html[data-msms-theme="night"] .msms-stat,
+html[data-msms-theme="dark"] .account-card,
+html[data-msms-theme="night"] .account-card,
+html[data-msms-theme="dark"] .report-card,
+html[data-msms-theme="night"] .report-card,
+html[data-msms-theme="dark"] .report-panel,
+html[data-msms-theme="night"] .report-panel,
+html[data-msms-theme="dark"] .ref-panel,
+html[data-msms-theme="night"] .ref-panel,
+html[data-msms-theme="dark"] .ref-stat-card,
+html[data-msms-theme="night"] .ref-stat-card,
+html[data-msms-theme="dark"] .msms-real-viewer-card,
+html[data-msms-theme="night"] .msms-real-viewer-card,
+html[data-msms-theme="dark"] .session-card,
+html[data-msms-theme="night"] .session-card,
+html[data-msms-theme="dark"] .ultimate-session-card,
+html[data-msms-theme="night"] .ultimate-session-card,
+html[data-msms-theme="dark"] .msms-session-card,
+html[data-msms-theme="night"] .msms-session-card,
+html[data-msms-theme="dark"] .msms-six-session-card,
+html[data-msms-theme="night"] .msms-six-session-card,
+html[data-msms-theme="dark"] .preview-panel,
+html[data-msms-theme="night"] .preview-panel,
+html[data-msms-theme="dark"] .due-list,
+html[data-msms-theme="night"] .due-list,
+html[data-msms-theme="dark"] .payment-summary,
+html[data-msms-theme="night"] .payment-summary,
+html[data-msms-theme="dark"] .full-table,
+html[data-msms-theme="night"] .full-table,
+html[data-msms-theme="dark"] .toolbar,
+html[data-msms-theme="night"] .toolbar,
+html[data-msms-theme="dark"] .activity-toolbar,
+html[data-msms-theme="night"] .activity-toolbar,
+html[data-msms-theme="dark"] .filters,
+html[data-msms-theme="night"] .filters,
+html[data-msms-theme="dark"] .finance-filters,
+html[data-msms-theme="night"] .finance-filters,
+html[data-msms-theme="dark"] .history-toolbar,
+html[data-msms-theme="night"] .history-toolbar,
+html[data-msms-theme="dark"] .medicine-filter-toolbar,
+html[data-msms-theme="night"] .medicine-filter-toolbar,
+html[data-msms-theme="dark"] .msms-catalog-toolbar,
+html[data-msms-theme="night"] .msms-catalog-toolbar{
+  background:#172326 !important;
+  color:#e8f2f0 !important;
+  border-color:#304348 !important;
+  box-shadow:none !important;
+}
+html[data-msms-theme="night"] .card,
+html[data-msms-theme="night"] .panel,
+html[data-msms-theme="night"] article.panel,
+html[data-msms-theme="night"] section.panel,
+html[data-msms-theme="night"] .finance-card,
+html[data-msms-theme="night"] .finance-panel,
+html[data-msms-theme="night"] .msms-panel,
+html[data-msms-theme="night"] .msms-stat,
+html[data-msms-theme="night"] .account-card,
+html[data-msms-theme="night"] .report-card,
+html[data-msms-theme="night"] .report-panel,
+html[data-msms-theme="night"] .ref-panel,
+html[data-msms-theme="night"] .ref-stat-card,
+html[data-msms-theme="night"] .full-table,
+html[data-msms-theme="night"] .toolbar,
+html[data-msms-theme="night"] .filters{
+  background:#10181a !important;
+  border-color:#27373b !important;
+}
+
+/* Dashboard surfaces that were previously hard-coded white */
+html[data-msms-theme="dark"] .dashboard-live-datetime,
+html[data-msms-theme="night"] .dashboard-live-datetime,
+html[data-msms-theme="dark"] .dashboard-stat-cards .card,
+html[data-msms-theme="night"] .dashboard-stat-cards .card,
+html[data-msms-theme="dark"] .dashboard-outstanding,
+html[data-msms-theme="night"] .dashboard-outstanding,
+html[data-msms-theme="dark"] .dashboard-sales-overview,
+html[data-msms-theme="night"] .dashboard-sales-overview,
+html[data-msms-theme="dark"] .dashboard-stock-card,
+html[data-msms-theme="night"] .dashboard-stock-card,
+html[data-msms-theme="dark"] .dashboard-actions-section,
+html[data-msms-theme="night"] .dashboard-actions-section,
+html[data-msms-theme="dark"] .dashboard-grid>.panel,
+html[data-msms-theme="night"] .dashboard-grid>.panel{
+  background:#172326 !important;
+  color:#e8f2f0 !important;
+  border-color:#304348 !important;
+}
+html[data-msms-theme="night"] .dashboard-live-datetime,
+html[data-msms-theme="night"] .dashboard-stat-cards .card,
+html[data-msms-theme="night"] .dashboard-outstanding,
+html[data-msms-theme="night"] .dashboard-sales-overview,
+html[data-msms-theme="night"] .dashboard-stock-card,
+html[data-msms-theme="night"] .dashboard-grid>.panel{
+  background:#10181a !important;
+}
+html[data-msms-theme="dark"] .dashboard-live-icon,
+html[data-msms-theme="night"] .dashboard-live-icon,
+html[data-msms-theme="dark"] .dashboard-stock-icon,
+html[data-msms-theme="night"] .dashboard-stock-icon{
+  background:#203336 !important;
+  color:#6fe0cd !important;
+}
+html[data-msms-theme="dark"] .dashboard-stock-row,
+html[data-msms-theme="night"] .dashboard-stock-row{
+  border-color:#2a3b3f !important;
+}
+
+/* Text and muted text */
+html[data-msms-theme="dark"] .content h1,
+html[data-msms-theme="night"] .content h1,
+html[data-msms-theme="dark"] .content h2,
+html[data-msms-theme="night"] .content h2,
+html[data-msms-theme="dark"] .content h3,
+html[data-msms-theme="night"] .content h3,
+html[data-msms-theme="dark"] .content h4,
+html[data-msms-theme="night"] .content h4,
+html[data-msms-theme="dark"] .card,
+html[data-msms-theme="night"] .card,
+html[data-msms-theme="dark"] .panel,
+html[data-msms-theme="night"] .panel,
+html[data-msms-theme="dark"] .option-row,
+html[data-msms-theme="night"] .option-row,
+html[data-msms-theme="dark"] label,
+html[data-msms-theme="night"] label,
+html[data-msms-theme="dark"] .overview-head,
+html[data-msms-theme="night"] .overview-head,
+html[data-msms-theme="dark"] .page-head,
+html[data-msms-theme="night"] .page-head{
+  color:#e8f2f0 !important;
+}
+html[data-msms-theme="dark"] p,
+html[data-msms-theme="night"] p,
+html[data-msms-theme="dark"] small,
+html[data-msms-theme="night"] small,
+html[data-msms-theme="dark"] .muted,
+html[data-msms-theme="night"] .muted,
+html[data-msms-theme="dark"] .page-head p,
+html[data-msms-theme="night"] .page-head p,
+html[data-msms-theme="dark"] .overview-head p,
+html[data-msms-theme="night"] .overview-head p,
+html[data-msms-theme="dark"] .dashboard-outstanding p,
+html[data-msms-theme="night"] .dashboard-outstanding p{
+  color:#9bb1b0 !important;
+}
+
+/* Forms / dropdowns / search boxes */
+html[data-msms-theme="dark"] input,
+html[data-msms-theme="night"] input,
+html[data-msms-theme="dark"] select,
+html[data-msms-theme="night"] select,
+html[data-msms-theme="dark"] textarea,
+html[data-msms-theme="night"] textarea,
+html[data-msms-theme="dark"] .search,
+html[data-msms-theme="night"] .search,
+html[data-msms-theme="dark"] .pos-search,
+html[data-msms-theme="night"] .pos-search,
+html[data-msms-theme="dark"] .page-live-search,
+html[data-msms-theme="night"] .page-live-search,
+html[data-msms-theme="dark"] .dropdown-menu,
+html[data-msms-theme="night"] .dropdown-menu,
+html[data-msms-theme="dark"] .create-menu-panel,
+html[data-msms-theme="night"] .create-menu-panel,
+html[data-msms-theme="dark"] .modal-content,
+html[data-msms-theme="night"] .modal-content,
+html[data-msms-theme="dark"] .filter-dialog-list,
+html[data-msms-theme="night"] .filter-dialog-list{
+  background:#0f181a !important;
+  color:#e8f2f0 !important;
+  border-color:#304348 !important;
+}
+html[data-msms-theme="dark"] input::placeholder,
+html[data-msms-theme="night"] input::placeholder,
+html[data-msms-theme="dark"] textarea::placeholder,
+html[data-msms-theme="night"] textarea::placeholder{
+  color:#7f9796 !important;
+}
+
+/* Secondary buttons must not stay white in dark/night */
+html[data-msms-theme="dark"] button.secondary,
+html[data-msms-theme="night"] button.secondary,
+html[data-msms-theme="dark"] .secondary,
+html[data-msms-theme="night"] .secondary,
+html[data-msms-theme="dark"] .more,
+html[data-msms-theme="night"] .more,
+html[data-msms-theme="dark"] .icon-btn,
+html[data-msms-theme="night"] .icon-btn,
+html[data-msms-theme="dark"] .icon-action,
+html[data-msms-theme="night"] .icon-action{
+  background:#162326 !important;
+  color:#e8f2f0 !important;
+  border-color:#395055 !important;
+}
+html[data-msms-theme="dark"] button.secondary:hover,
+html[data-msms-theme="night"] button.secondary:hover,
+html[data-msms-theme="dark"] .more:hover,
+html[data-msms-theme="night"] .more:hover{
+  background:#203336 !important;
+}
+html[data-msms-theme="dark"] button.primary,
+html[data-msms-theme="night"] button.primary,
+html[data-msms-theme="dark"] .primary,
+html[data-msms-theme="night"] .primary{
+  color:#fff !important;
+}
+
+/* Tables */
+html[data-msms-theme="dark"] .table,
+html[data-msms-theme="night"] .table,
+html[data-msms-theme="dark"] .msms-table,
+html[data-msms-theme="night"] .msms-table,
+html[data-msms-theme="dark"] .finance-table,
+html[data-msms-theme="night"] .finance-table,
+html[data-msms-theme="dark"] table{
+  background:#172326 !important;
+  color:#e8f2f0 !important;
+}
+html[data-msms-theme="dark"] .table th,
+html[data-msms-theme="night"] .table th,
+html[data-msms-theme="dark"] .table td,
+html[data-msms-theme="night"] .table td,
+html[data-msms-theme="dark"] .msms-table th,
+html[data-msms-theme="night"] .msms-table th,
+html[data-msms-theme="dark"] .msms-table td,
+html[data-msms-theme="night"] .msms-table td{
+  background:transparent !important;
+  color:#e8f2f0 !important;
+  border-color:#304348 !important;
+}
+html[data-msms-theme="dark"] .table thead,
+html[data-msms-theme="night"] .table thead{
+  background:#1d2c2f !important;
+}
+
+/* Navigation */
+html[data-msms-theme="dark"] .nav-item,
+html[data-msms-theme="night"] .nav-item{
+  color:#a9bfbd !important;
+}
+html[data-msms-theme="dark"] .nav-item:hover,
+html[data-msms-theme="night"] .nav-item:hover,
+html[data-msms-theme="dark"] .nav-item.active,
+html[data-msms-theme="night"] .nav-item.active{
+  background:#203438 !important;
+  color:#e9f7f4 !important;
+  box-shadow:inset 3px 0 0 #0aa58c !important;
+}
+html[data-msms-theme="dark"] .sidebar .logo,
+html[data-msms-theme="night"] .sidebar .logo,
+html[data-msms-theme="dark"] .sidebar .logo *:not(img),
+html[data-msms-theme="night"] .sidebar .logo *:not(img){
+  color:#e8f2f0 !important;
+}
+html[data-msms-theme="dark"] .sidebar-bottom,
+html[data-msms-theme="night"] .sidebar-bottom{
+  color:#e8f2f0 !important;
+}
+html[data-msms-theme="dark"] .sidebar-bottom .support-contact-card,
+html[data-msms-theme="night"] .sidebar-bottom .support-contact-card,
+html[data-msms-theme="dark"] .sidebar-bottom .support-contact-action,
+html[data-msms-theme="night"] .sidebar-bottom .support-contact-action{
+  background:#172b2e !important;
+  color:#e8f2f0 !important;
+  border-color:#2e4a4d !important;
+}
+
+/* Empty/loading/notification states */
+html[data-msms-theme="dark"] .empty,
+html[data-msms-theme="night"] .empty,
+html[data-msms-theme="dark"] .loading,
+html[data-msms-theme="night"] .loading,
+html[data-msms-theme="dark"] .live-page-empty,
+html[data-msms-theme="night"] .live-page-empty{
+  background:#10191b !important;
+  color:#dbe8e6 !important;
+  border-color:#2c3e42 !important;
+}
+html[data-msms-theme="dark"] .notification-popover,
+html[data-msms-theme="night"] .notification-popover{
+  background:#172326 !important;
+  color:#e8f2f0 !important;
+  border-color:#304348 !important;
+}
+
+/* Keep intentionally colored status/brand elements readable. */
+html[data-msms-theme="dark"] .dashboard-welcome,
+html[data-msms-theme="night"] .dashboard-welcome,
+html[data-msms-theme="dark"] .dashboard-profile-card,
+html[data-msms-theme="night"] .dashboard-profile-card{
+  color:#fff !important;
+}
+
+/* System Default: use the same complete dark theme when the OS/browser is dark. */
+html[data-msms-theme="system"][data-msms-system-dark="1"]{
+  color-scheme:dark;
+}
+html[data-msms-theme="system"][data-msms-system-dark="1"] body,
+html[data-msms-theme="system"][data-msms-system-dark="1"] .workspace,
+html[data-msms-theme="system"][data-msms-system-dark="1"] .content{
+  background:#0d1416 !important;
+  color:#e8f2f0 !important;
+}
+html[data-msms-theme="system"][data-msms-system-dark="1"] .sidebar,
+html[data-msms-theme="system"][data-msms-system-dark="1"] .sidebar>.logo,
+html[data-msms-theme="system"][data-msms-system-dark="1"] .sidebar-bottom,
+html[data-msms-theme="system"][data-msms-system-dark="1"] header,
+html[data-msms-theme="system"][data-msms-system-dark="1"] .card,
+html[data-msms-theme="system"][data-msms-system-dark="1"] .panel,
+html[data-msms-theme="system"][data-msms-system-dark="1"] article.panel,
+html[data-msms-theme="system"][data-msms-system-dark="1"] section.panel,
+html[data-msms-theme="system"][data-msms-system-dark="1"] .finance-card,
+html[data-msms-theme="system"][data-msms-system-dark="1"] .finance-panel,
+html[data-msms-theme="system"][data-msms-system-dark="1"] .account-card,
+html[data-msms-theme="system"][data-msms-system-dark="1"] .report-card,
+html[data-msms-theme="system"][data-msms-system-dark="1"] .report-panel,
+html[data-msms-theme="system"][data-msms-system-dark="1"] .dashboard-live-datetime,
+html[data-msms-theme="system"][data-msms-system-dark="1"] .dashboard-outstanding,
+html[data-msms-theme="system"][data-msms-system-dark="1"] .dashboard-grid>.panel,
+html[data-msms-theme="system"][data-msms-system-dark="1"] .full-table,
+html[data-msms-theme="system"][data-msms-system-dark="1"] .toolbar,
+html[data-msms-theme="system"][data-msms-system-dark="1"] .filters,
+html[data-msms-theme="system"][data-msms-system-dark="1"] .modal-content,
+html[data-msms-theme="system"][data-msms-system-dark="1"] .dropdown-menu{
+  background:#172326 !important;
+  color:#e8f2f0 !important;
+  border-color:#304348 !important;
+}
+html[data-msms-theme="system"][data-msms-system-dark="1"] input,
+html[data-msms-theme="system"][data-msms-system-dark="1"] select,
+html[data-msms-theme="system"][data-msms-system-dark="1"] textarea,
+html[data-msms-theme="system"][data-msms-system-dark="1"] button.secondary,
+html[data-msms-theme="system"][data-msms-system-dark="1"] .secondary{
+  background:#0f181a !important;
+  color:#e8f2f0 !important;
+  border-color:#304348 !important;
+}
+html[data-msms-theme="system"][data-msms-system-dark="1"] .nav-item:hover,
+html[data-msms-theme="system"][data-msms-system-dark="1"] .nav-item.active{
+  background:#203438 !important;
+  color:#e9f7f4 !important;
+}
+
+/* High-specificity form normalization.
+   Some older module styles use #app ... !important white inputs.  These rules
+   intentionally outrank those module rules so Dark/Night never becomes a
+   dark shell with white controls. */
+html[data-msms-theme="dark"] #app .content input:not([type="checkbox"]):not([type="radio"]):not([type="color"]),
+html[data-msms-theme="dark"] #app .content select,
+html[data-msms-theme="dark"] #app .content textarea,
+html[data-msms-theme="night"] #app .content input:not([type="checkbox"]):not([type="radio"]):not([type="color"]),
+html[data-msms-theme="night"] #app .content select,
+html[data-msms-theme="night"] #app .content textarea,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .content input:not([type="checkbox"]):not([type="radio"]):not([type="color"]),
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .content select,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .content textarea{
+  background:#0f181a !important;
+  color:#e8f2f0 !important;
+  border-color:#304348 !important;
+}
+
+html[data-msms-theme="dark"] #app .content input::placeholder,
+html[data-msms-theme="night"] #app .content input::placeholder,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .content input::placeholder,
+html[data-msms-theme="dark"] #app .content textarea::placeholder,
+html[data-msms-theme="night"] #app .content textarea::placeholder,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .content textarea::placeholder{
+  color:#7f9796 !important;
+}
+
+
+/* FINAL OVERRIDE LAYER v2 — theme owns every application control/surface.
+   This layer intentionally has higher specificity than legacy #app module CSS.
+   It changes presentation only; no layout or functionality is altered. */
+html[data-msms-theme="dark"] #app .content,
+html[data-msms-theme="night"] #app .content,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .content{
+  --bg:#0d1416 !important;
+  --ink:#e8f2f0 !important;
+  --muted:#9bb1b0 !important;
+  --line:#304348 !important;
+  background:#0d1416 !important;
+  color:#e8f2f0 !important;
+}
+html[data-msms-theme="night"] #app .content{background:#070b0d !important;}
+
+html[data-msms-theme="dark"] #app .content input,
+html[data-msms-theme="dark"] #app .content select,
+html[data-msms-theme="dark"] #app .content textarea,
+html[data-msms-theme="night"] #app .content input,
+html[data-msms-theme="night"] #app .content select,
+html[data-msms-theme="night"] #app .content textarea,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .content input,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .content select,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .content textarea{
+  background-color:#0f181a !important;
+  color:#e8f2f0 !important;
+  -webkit-text-fill-color:#e8f2f0 !important;
+  border-color:#304348 !important;
+  color-scheme:dark !important;
+}
+html[data-msms-theme="dark"] #app .content input[readonly],
+html[data-msms-theme="dark"] #app .content input:disabled,
+html[data-msms-theme="night"] #app .content input[readonly],
+html[data-msms-theme="night"] #app .content input:disabled,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .content input[readonly],
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .content input:disabled{
+  background-color:#162326 !important;
+  color:#9bb1b0 !important;
+  -webkit-text-fill-color:#9bb1b0 !important;
+}
+html[data-msms-theme="dark"] #app .content input::placeholder,
+html[data-msms-theme="dark"] #app .content textarea::placeholder,
+html[data-msms-theme="night"] #app .content input::placeholder,
+html[data-msms-theme="night"] #app .content textarea::placeholder,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .content input::placeholder,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .content textarea::placeholder{
+  color:#7f9796 !important;
+  opacity:1 !important;
+}
+
+/* Select dropdown options follow the active dark palette too. */
+html[data-msms-theme="dark"] #app .content select option,
+html[data-msms-theme="night"] #app .content select option,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .content select option{
+  background:#0f181a !important;
+  color:#e8f2f0 !important;
+}
+
+/* Inventory and other legacy modules use #app + two classes + !important. */
+html[data-msms-theme="dark"] #app .inventory-form-grid input,
+html[data-msms-theme="dark"] #app .inventory-form-grid select,
+html[data-msms-theme="dark"] #app .inventory-form-grid textarea,
+html[data-msms-theme="night"] #app .inventory-form-grid input,
+html[data-msms-theme="night"] #app .inventory-form-grid select,
+html[data-msms-theme="night"] #app .inventory-form-grid textarea,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .inventory-form-grid input,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .inventory-form-grid select,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .inventory-form-grid textarea{
+  background:#0f181a !important;
+  color:#e8f2f0 !important;
+  -webkit-text-fill-color:#e8f2f0 !important;
+  border-color:#304348 !important;
+}
+html[data-msms-theme="dark"] #app .inventory-form-grid input[readonly],
+html[data-msms-theme="dark"] #app .inventory-form-grid input:disabled,
+html[data-msms-theme="night"] #app .inventory-form-grid input[readonly],
+html[data-msms-theme="night"] #app .inventory-form-grid input:disabled,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .inventory-form-grid input[readonly],
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .inventory-form-grid input:disabled{
+  background:#162326 !important;
+  color:#9bb1b0 !important;
+  -webkit-text-fill-color:#9bb1b0 !important;
+}
+
+/* Dark structural panels and tables */
+html[data-msms-theme="dark"] #app .content .panel,
+html[data-msms-theme="dark"] #app .content .card,
+html[data-msms-theme="dark"] #app .content .full-table,
+html[data-msms-theme="dark"] #app .content .toolbar,
+html[data-msms-theme="dark"] #app .content .filters,
+html[data-msms-theme="night"] #app .content .panel,
+html[data-msms-theme="night"] #app .content .card,
+html[data-msms-theme="night"] #app .content .full-table,
+html[data-msms-theme="night"] #app .content .toolbar,
+html[data-msms-theme="night"] #app .content .filters,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .content .panel,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .content .card,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .content .full-table,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .content .toolbar,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .content .filters{
+  background:#172326 !important;
+  color:#e8f2f0 !important;
+  border-color:#304348 !important;
+}
+html[data-msms-theme="night"] #app .content .panel,
+html[data-msms-theme="night"] #app .content .card,
+html[data-msms-theme="night"] #app .content .full-table,
+html[data-msms-theme="night"] #app .content .toolbar,
+html[data-msms-theme="night"] #app .content .filters,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .content .panel,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .content .card,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .content .full-table,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .content .toolbar,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .content .filters{
+  background:#10181a !important;
+}
+
+/* Dark text hierarchy for all content labels generated by modules. */
+html[data-msms-theme="dark"] #app .content label,
+html[data-msms-theme="dark"] #app .content th,
+html[data-msms-theme="dark"] #app .content td,
+html[data-msms-theme="dark"] #app .content h1,
+html[data-msms-theme="dark"] #app .content h2,
+html[data-msms-theme="dark"] #app .content h3,
+html[data-msms-theme="dark"] #app .content h4,
+html[data-msms-theme="night"] #app .content label,
+html[data-msms-theme="night"] #app .content th,
+html[data-msms-theme="night"] #app .content td,
+html[data-msms-theme="night"] #app .content h1,
+html[data-msms-theme="night"] #app .content h2,
+html[data-msms-theme="night"] #app .content h3,
+html[data-msms-theme="night"] #app .content h4,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .content label,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .content th,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .content td,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .content h1,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .content h2,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .content h3,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .content h4{
+  color:#e8f2f0 !important;
+}
+html[data-msms-theme="dark"] #app .content p,
+html[data-msms-theme="dark"] #app .content small,
+html[data-msms-theme="night"] #app .content p,
+html[data-msms-theme="night"] #app .content small,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .content p,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .content small{
+  color:#9bb1b0 !important;
+}
+
+/* Light/System-light is explicitly restored, so switching back never leaves
+   dark values behind from a previous selection. */
+html[data-msms-theme="light"] #app .content,
+html[data-msms-theme="system"][data-msms-system-dark="0"] #app .content{
+  --bg:#f7faf9 !important;
+  --ink:#193641 !important;
+  --muted:#7a9098 !important;
+  --line:#e8eff0 !important;
+  background:#f7faf9 !important;
+  color:#193641 !important;
+}
+html[data-msms-theme="light"] #app .content input,
+html[data-msms-theme="light"] #app .content select,
+html[data-msms-theme="light"] #app .content textarea,
+html[data-msms-theme="system"][data-msms-system-dark="0"] #app .content input,
+html[data-msms-theme="system"][data-msms-system-dark="0"] #app .content select,
+html[data-msms-theme="system"][data-msms-system-dark="0"] #app .content textarea{
+  background:#fff !important;
+  color:#193641 !important;
+  -webkit-text-fill-color:#193641 !important;
+  border-color:#dce7e7 !important;
+  color-scheme:light !important;
+}
+
+/* ================================================================
+   THEME AUTHORITY v3
+   The selected mode owns ALL application presentation. Legacy modules
+   may keep their original inline colours; these rules intentionally use
+   !important on application surfaces so one page cannot remain dark/white
+   after the user changes mode.
+   ================================================================ */
+
+/* ---------- Light / Day ---------- */
+html[data-msms-theme="light"],
+html[data-msms-theme="system"][data-msms-system-dark="0"]{
+  color-scheme:light;
+  --theme-bg:#f7faf9;
+  --theme-surface:#ffffff;
+  --theme-surface-2:#f4f8f7;
+  --theme-ink:#193641;
+  --theme-muted:#6f858c;
+  --theme-line:#dce7e7;
+}
+
+html[data-msms-theme="light"] body,
+html[data-msms-theme="system"][data-msms-system-dark="0"] body,
+html[data-msms-theme="light"] #app,
+html[data-msms-theme="system"][data-msms-system-dark="0"] #app,
+html[data-msms-theme="light"] .workspace,
+html[data-msms-theme="system"][data-msms-system-dark="0"] .workspace,
+html[data-msms-theme="light"] .content,
+html[data-msms-theme="system"][data-msms-system-dark="0"] .content{
+  background:#f7faf9 !important;
+  color:#193641 !important;
+}
+
+html[data-msms-theme="light"] .sidebar,
+html[data-msms-theme="system"][data-msms-system-dark="0"] .sidebar,
+html[data-msms-theme="light"] .workspace>header,
+html[data-msms-theme="system"][data-msms-system-dark="0"] .workspace>header,
+html[data-msms-theme="light"] header,
+html[data-msms-theme="system"][data-msms-system-dark="0"] header{
+  background:#ffffff !important;
+  color:#193641 !important;
+  border-color:#dce7e7 !important;
+}
+
+html[data-msms-theme="light"] .card,
+html[data-msms-theme="system"][data-msms-system-dark="0"] .card,
+html[data-msms-theme="light"] .panel,
+html[data-msms-theme="system"][data-msms-system-dark="0"] .panel,
+html[data-msms-theme="light"] article.panel,
+html[data-msms-theme="system"][data-msms-system-dark="0"] article.panel,
+html[data-msms-theme="light"] section.panel,
+html[data-msms-theme="system"][data-msms-system-dark="0"] section.panel,
+html[data-msms-theme="light"] .full-table,
+html[data-msms-theme="system"][data-msms-system-dark="0"] .full-table,
+html[data-msms-theme="light"] .toolbar,
+html[data-msms-theme="system"][data-msms-system-dark="0"] .toolbar,
+html[data-msms-theme="light"] .filters,
+html[data-msms-theme="system"][data-msms-system-dark="0"] .filters,
+html[data-msms-theme="light"] .finance-card,
+html[data-msms-theme="system"][data-msms-system-dark="0"] .finance-card,
+html[data-msms-theme="light"] .finance-panel,
+html[data-msms-theme="system"][data-msms-system-dark="0"] .finance-panel,
+html[data-msms-theme="light"] .report-card,
+html[data-msms-theme="system"][data-msms-system-dark="0"] .report-card,
+html[data-msms-theme="light"] .report-panel,
+html[data-msms-theme="system"][data-msms-system-dark="0"] .report-panel,
+html[data-msms-theme="light"] .preview-panel,
+html[data-msms-theme="system"][data-msms-system-dark="0"] .preview-panel,
+html[data-msms-theme="light"] .due-list,
+html[data-msms-theme="system"][data-msms-system-dark="0"] .due-list,
+html[data-msms-theme="light"] .payment-summary,
+html[data-msms-theme="system"][data-msms-system-dark="0"] .payment-summary,
+html[data-msms-theme="light"] .account-card,
+html[data-msms-theme="system"][data-msms-system-dark="0"] .account-card,
+html[data-msms-theme="light"] .profile-menu,
+html[data-msms-theme="system"][data-msms-system-dark="0"] .profile-menu,
+html[data-msms-theme="light"] .dropdown-menu,
+html[data-msms-theme="system"][data-msms-system-dark="0"] .dropdown-menu,
+html[data-msms-theme="light"] .modal-content,
+html[data-msms-theme="system"][data-msms-system-dark="0"] .modal-content{
+  background:#ffffff !important;
+  color:#193641 !important;
+  border-color:#dce7e7 !important;
+}
+
+html[data-msms-theme="light"] .sidebar-bottom,
+html[data-msms-theme="system"][data-msms-system-dark="0"] .sidebar-bottom{
+  background:#ffffff !important;
+}
+
+html[data-msms-theme="light"] .help,
+html[data-msms-theme="system"][data-msms-system-dark="0"] .help{
+  background:#f0faf7 !important;
+  color:#193641 !important;
+}
+
+html[data-msms-theme="light"] input,
+html[data-msms-theme="system"][data-msms-system-dark="0"] input,
+html[data-msms-theme="light"] select,
+html[data-msms-theme="system"][data-msms-system-dark="0"] select,
+html[data-msms-theme="light"] textarea,
+html[data-msms-theme="system"][data-msms-system-dark="0"] textarea,
+html[data-msms-theme="light"] .search,
+html[data-msms-theme="system"][data-msms-system-dark="0"] .search,
+html[data-msms-theme="light"] .pos-search,
+html[data-msms-theme="system"][data-msms-system-dark="0"] .pos-search,
+html[data-msms-theme="light"] .page-live-search,
+html[data-msms-theme="system"][data-msms-system-dark="0"] .page-live-search{
+  background:#ffffff !important;
+  color:#193641 !important;
+  -webkit-text-fill-color:#193641 !important;
+  border-color:#dce7e7 !important;
+  color-scheme:light !important;
+}
+
+html[data-msms-theme="light"] .secondary,
+html[data-msms-theme="system"][data-msms-system-dark="0"] .secondary,
+html[data-msms-theme="light"] .icon-btn,
+html[data-msms-theme="system"][data-msms-system-dark="0"] .icon-btn,
+html[data-msms-theme="light"] .more,
+html[data-msms-theme="system"][data-msms-system-dark="0"] .more{
+  background:#ffffff !important;
+  color:#4b656c !important;
+  border-color:#dce7e7 !important;
+}
+
+html[data-msms-theme="light"] .table th,
+html[data-msms-theme="system"][data-msms-system-dark="0"] .table th{
+  background:#f4f8f7 !important;
+  color:#607980 !important;
+  border-color:#dce7e7 !important;
+}
+html[data-msms-theme="light"] .table td,
+html[data-msms-theme="system"][data-msms-system-dark="0"] .table td,
+html[data-msms-theme="light"] .table tr,
+html[data-msms-theme="system"][data-msms-system-dark="0"] .table tr{
+  background:#ffffff !important;
+  color:#193641 !important;
+  border-color:#e8eff0 !important;
+}
+
+html[data-msms-theme="light"] .option-row,
+html[data-msms-theme="system"][data-msms-system-dark="0"] .option-row{
+  color:#193641 !important;
+  border-color:#edf2f1 !important;
+}
+html[data-msms-theme="light"] .option-row small,
+html[data-msms-theme="system"][data-msms-system-dark="0"] .option-row small,
+html[data-msms-theme="light"] .muted,
+html[data-msms-theme="system"][data-msms-system-dark="0"] .muted,
+html[data-msms-theme="light"] .page-head p,
+html[data-msms-theme="system"][data-msms-system-dark="0"] .page-head p,
+html[data-msms-theme="light"] .overview-head p,
+html[data-msms-theme="system"][data-msms-system-dark="0"] .overview-head p{
+  color:#7a9098 !important;
+}
+
+html[data-msms-theme="light"] .profile-menu button,
+html[data-msms-theme="system"][data-msms-system-dark="0"] .profile-menu button{
+  background:#ffffff !important;
+  color:#39545d !important;
+}
+html[data-msms-theme="light"] .profile-menu button:hover,
+html[data-msms-theme="system"][data-msms-system-dark="0"] .profile-menu button:hover{
+  background:#e8f8f3 !important;
+  color:#0a9a85 !important;
+}
+
+html[data-msms-theme="light"] .account-modal,
+html[data-msms-theme="system"][data-msms-system-dark="0"] .account-modal{
+  background:rgba(23,57,64,.40) !important;
+}
+
+/* ---------- Dark / Night / System-dark ---------- */
+html[data-msms-theme="dark"],
+html[data-msms-theme="night"],
+html[data-msms-theme="system"][data-msms-system-dark="1"]{
+  color-scheme:dark;
+  --theme-bg:#0d1416;
+  --theme-surface:#172326;
+  --theme-surface-2:#10181a;
+  --theme-ink:#e8f2f0;
+  --theme-muted:#9bb1b0;
+  --theme-line:#304348;
+}
+
+html[data-msms-theme="dark"] body,
+html[data-msms-theme="night"] body,
+html[data-msms-theme="system"][data-msms-system-dark="1"] body,
+html[data-msms-theme="dark"] #app,
+html[data-msms-theme="night"] #app,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app,
+html[data-msms-theme="dark"] .workspace,
+html[data-msms-theme="night"] .workspace,
+html[data-msms-theme="system"][data-msms-system-dark="1"] .workspace,
+html[data-msms-theme="dark"] .content,
+html[data-msms-theme="night"] .content,
+html[data-msms-theme="system"][data-msms-system-dark="1"] .content{
+  background:#0d1416 !important;
+  color:#e8f2f0 !important;
+}
+html[data-msms-theme="night"] body,
+html[data-msms-theme="night"] #app,
+html[data-msms-theme="night"] .workspace,
+html[data-msms-theme="night"] .content,
+html[data-msms-theme="system"][data-msms-system-dark="1"] body,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app,
+html[data-msms-theme="system"][data-msms-system-dark="1"] .workspace,
+html[data-msms-theme="system"][data-msms-system-dark="1"] .content{
+  background:#070b0d !important;
+}
+
+html[data-msms-theme="dark"] .sidebar,
+html[data-msms-theme="night"] .sidebar,
+html[data-msms-theme="system"][data-msms-system-dark="1"] .sidebar,
+html[data-msms-theme="dark"] .workspace>header,
+html[data-msms-theme="night"] .workspace>header,
+html[data-msms-theme="system"][data-msms-system-dark="1"] .workspace>header,
+html[data-msms-theme="dark"] header,
+html[data-msms-theme="night"] header,
+html[data-msms-theme="system"][data-msms-system-dark="1"] header{
+  background:#142023 !important;
+  color:#e8f2f0 !important;
+  border-color:#2b3c40 !important;
+}
+html[data-msms-theme="night"] .sidebar,
+html[data-msms-theme="night"] .workspace>header,
+html[data-msms-theme="night"] header,
+html[data-msms-theme="system"][data-msms-system-dark="1"] .sidebar,
+html[data-msms-theme="system"][data-msms-system-dark="1"] .workspace>header,
+html[data-msms-theme="system"][data-msms-system-dark="1"] header{
+  background:#0d1416 !important;
+  border-color:#223135 !important;
+}
+
+html[data-msms-theme="dark"] .card,
+html[data-msms-theme="dark"] .panel,
+html[data-msms-theme="dark"] .full-table,
+html[data-msms-theme="dark"] .toolbar,
+html[data-msms-theme="dark"] .filters,
+html[data-msms-theme="dark"] .finance-card,
+html[data-msms-theme="dark"] .finance-panel,
+html[data-msms-theme="dark"] .report-card,
+html[data-msms-theme="dark"] .report-panel,
+html[data-msms-theme="dark"] .preview-panel,
+html[data-msms-theme="dark"] .due-list,
+html[data-msms-theme="dark"] .payment-summary,
+html[data-msms-theme="dark"] .account-card,
+html[data-msms-theme="dark"] .profile-menu,
+html[data-msms-theme="dark"] .dropdown-menu,
+html[data-msms-theme="dark"] .modal-content,
+html[data-msms-theme="night"] .card,
+html[data-msms-theme="night"] .panel,
+html[data-msms-theme="night"] .full-table,
+html[data-msms-theme="night"] .toolbar,
+html[data-msms-theme="night"] .filters,
+html[data-msms-theme="night"] .finance-card,
+html[data-msms-theme="night"] .finance-panel,
+html[data-msms-theme="night"] .report-card,
+html[data-msms-theme="night"] .report-panel,
+html[data-msms-theme="night"] .preview-panel,
+html[data-msms-theme="night"] .due-list,
+html[data-msms-theme="night"] .payment-summary,
+html[data-msms-theme="night"] .account-card,
+html[data-msms-theme="night"] .profile-menu,
+html[data-msms-theme="night"] .dropdown-menu,
+html[data-msms-theme="night"] .modal-content,
+html[data-msms-theme="system"][data-msms-system-dark="1"] .card,
+html[data-msms-theme="system"][data-msms-system-dark="1"] .panel,
+html[data-msms-theme="system"][data-msms-system-dark="1"] .full-table,
+html[data-msms-theme="system"][data-msms-system-dark="1"] .toolbar,
+html[data-msms-theme="system"][data-msms-system-dark="1"] .filters,
+html[data-msms-theme="system"][data-msms-system-dark="1"] .finance-card,
+html[data-msms-theme="system"][data-msms-system-dark="1"] .finance-panel,
+html[data-msms-theme="system"][data-msms-system-dark="1"] .report-card,
+html[data-msms-theme="system"][data-msms-system-dark="1"] .report-panel,
+html[data-msms-theme="system"][data-msms-system-dark="1"] .preview-panel,
+html[data-msms-theme="system"][data-msms-system-dark="1"] .due-list,
+html[data-msms-theme="system"][data-msms-system-dark="1"] .payment-summary,
+html[data-msms-theme="system"][data-msms-system-dark="1"] .account-card,
+html[data-msms-theme="system"][data-msms-system-dark="1"] .profile-menu,
+html[data-msms-theme="system"][data-msms-system-dark="1"] .dropdown-menu,
+html[data-msms-theme="system"][data-msms-system-dark="1"] .modal-content{
+  background:#172326 !important;
+  color:#e8f2f0 !important;
+  border-color:#304348 !important;
+}
+html[data-msms-theme="night"] .card,
+html[data-msms-theme="night"] .panel,
+html[data-msms-theme="night"] .full-table,
+html[data-msms-theme="night"] .toolbar,
+html[data-msms-theme="night"] .filters,
+html[data-msms-theme="system"][data-msms-system-dark="1"] .card,
+html[data-msms-theme="system"][data-msms-system-dark="1"] .panel,
+html[data-msms-theme="system"][data-msms-system-dark="1"] .full-table,
+html[data-msms-theme="system"][data-msms-system-dark="1"] .toolbar,
+html[data-msms-theme="system"][data-msms-system-dark="1"] .filters{
+  background:#10181a !important;
+  border-color:#27373b !important;
+}
+
+html[data-msms-theme="dark"] input,
+html[data-msms-theme="dark"] select,
+html[data-msms-theme="dark"] textarea,
+html[data-msms-theme="dark"] .search,
+html[data-msms-theme="dark"] .pos-search,
+html[data-msms-theme="dark"] .page-live-search,
+html[data-msms-theme="night"] input,
+html[data-msms-theme="night"] select,
+html[data-msms-theme="night"] textarea,
+html[data-msms-theme="night"] .search,
+html[data-msms-theme="night"] .pos-search,
+html[data-msms-theme="night"] .page-live-search,
+html[data-msms-theme="system"][data-msms-system-dark="1"] input,
+html[data-msms-theme="system"][data-msms-system-dark="1"] select,
+html[data-msms-theme="system"][data-msms-system-dark="1"] textarea,
+html[data-msms-theme="system"][data-msms-system-dark="1"] .search,
+html[data-msms-theme="system"][data-msms-system-dark="1"] .pos-search,
+html[data-msms-theme="system"][data-msms-system-dark="1"] .page-live-search{
+  background:#0f181a !important;
+  color:#e8f2f0 !important;
+  -webkit-text-fill-color:#e8f2f0 !important;
+  border-color:#304348 !important;
+  color-scheme:dark !important;
+}
+
+html[data-msms-theme="dark"] .secondary,
+html[data-msms-theme="dark"] .icon-btn,
+html[data-msms-theme="dark"] .more,
+html[data-msms-theme="night"] .secondary,
+html[data-msms-theme="night"] .icon-btn,
+html[data-msms-theme="night"] .more,
+html[data-msms-theme="system"][data-msms-system-dark="1"] .secondary,
+html[data-msms-theme="system"][data-msms-system-dark="1"] .icon-btn,
+html[data-msms-theme="system"][data-msms-system-dark="1"] .more{
+  background:#162326 !important;
+  color:#e8f2f0 !important;
+  border-color:#395055 !important;
+}
+
+html[data-msms-theme="dark"] .table th,
+html[data-msms-theme="night"] .table th,
+html[data-msms-theme="system"][data-msms-system-dark="1"] .table th{
+  background:#142023 !important;
+  color:#9bb1b0 !important;
+  border-color:#304348 !important;
+}
+html[data-msms-theme="dark"] .table td,
+html[data-msms-theme="dark"] .table tr,
+html[data-msms-theme="night"] .table td,
+html[data-msms-theme="night"] .table tr,
+html[data-msms-theme="system"][data-msms-system-dark="1"] .table td,
+html[data-msms-theme="system"][data-msms-system-dark="1"] .table tr{
+  background:#172326 !important;
+  color:#e8f2f0 !important;
+  border-color:#27373b !important;
+}
+
+html[data-msms-theme="dark"] .content h1,
+html[data-msms-theme="dark"] .content h2,
+html[data-msms-theme="dark"] .content h3,
+html[data-msms-theme="dark"] .content h4,
+html[data-msms-theme="dark"] .content label,
+html[data-msms-theme="dark"] .content th,
+html[data-msms-theme="dark"] .content td,
+html[data-msms-theme="night"] .content h1,
+html[data-msms-theme="night"] .content h2,
+html[data-msms-theme="night"] .content h3,
+html[data-msms-theme="night"] .content h4,
+html[data-msms-theme="night"] .content label,
+html[data-msms-theme="night"] .content th,
+html[data-msms-theme="night"] .content td,
+html[data-msms-theme="system"][data-msms-system-dark="1"] .content h1,
+html[data-msms-theme="system"][data-msms-system-dark="1"] .content h2,
+html[data-msms-theme="system"][data-msms-system-dark="1"] .content h3,
+html[data-msms-theme="system"][data-msms-system-dark="1"] .content h4,
+html[data-msms-theme="system"][data-msms-system-dark="1"] .content label,
+html[data-msms-theme="system"][data-msms-system-dark="1"] .content th,
+html[data-msms-theme="system"][data-msms-system-dark="1"] .content td{
+  color:#e8f2f0 !important;
+}
+html[data-msms-theme="dark"] .content p,
+html[data-msms-theme="dark"] .content small,
+html[data-msms-theme="night"] .content p,
+html[data-msms-theme="night"] .content small,
+html[data-msms-theme="system"][data-msms-system-dark="1"] .content p,
+html[data-msms-theme="system"][data-msms-system-dark="1"] .content small{
+  color:#9bb1b0 !important;
+}
+
+/* ---------- Navigation and persistent footer ---------- */
+html[data-msms-theme="light"] .nav-item,
+html[data-msms-theme="system"][data-msms-system-dark="0"] .nav-item{
+  color:#60777e !important;
+}
+html[data-msms-theme="light"] .nav-item.active,
+html[data-msms-theme="light"] .nav-item:hover,
+html[data-msms-theme="system"][data-msms-system-dark="0"] .nav-item.active,
+html[data-msms-theme="system"][data-msms-system-dark="0"] .nav-item:hover{
+  background:#e8f8f3 !important;
+  color:#0a9a85 !important;
+}
+html[data-msms-theme="dark"] .nav-item,
+html[data-msms-theme="night"] .nav-item,
+html[data-msms-theme="system"][data-msms-system-dark="1"] .nav-item{
+  color:#9bb1b0 !important;
+}
+html[data-msms-theme="dark"] .nav-item.active,
+html[data-msms-theme="dark"] .nav-item:hover,
+html[data-msms-theme="night"] .nav-item.active,
+html[data-msms-theme="night"] .nav-item:hover,
+html[data-msms-theme="system"][data-msms-system-dark="1"] .nav-item.active,
+html[data-msms-theme="system"][data-msms-system-dark="1"] .nav-item:hover{
+  background:#203336 !important;
+  color:#6fe0cd !important;
+}
+
+html[data-msms-theme="light"] #account-footer,
+html[data-msms-theme="system"][data-msms-system-dark="0"] #account-footer{
+  background:#ffffff !important;
+  color:#193641 !important;
+  border:1px solid #dce7e7 !important;
+}
+html[data-msms-theme="dark"] #account-footer,
+html[data-msms-theme="night"] #account-footer,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #account-footer{
+  background:#142023 !important;
+  color:#e8f2f0 !important;
+  border:1px solid #2b3c40 !important;
+}
+
+/* ---------- Public/auth screens also follow the selected mode ---------- */
+html[data-msms-theme="dark"] #public-home,
+html[data-msms-theme="night"] #public-home,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #public-home{
+  background:#0d1416 !important;
+  color:#e8f2f0 !important;
+}
+html[data-msms-theme="dark"] #public-home header,
+html[data-msms-theme="night"] #public-home header,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #public-home header{
+  background:#142023 !important;
+  color:#e8f2f0 !important;
+  border-color:#2b3c40 !important;
+}
+html[data-msms-theme="dark"] #public-home .card,
+html[data-msms-theme="dark"] #public-home .panel,
+html[data-msms-theme="night"] #public-home .card,
+html[data-msms-theme="night"] #public-home .panel,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #public-home .card,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #public-home .panel{
+  background:#172326 !important;
+  color:#e8f2f0 !important;
+  border-color:#304348 !important;
+}
+html[data-msms-theme="dark"] #public-home p,
+html[data-msms-theme="night"] #public-home p,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #public-home p{
+  color:#9bb1b0 !important;
+}
+html[data-msms-theme="dark"] #public-home footer,
+html[data-msms-theme="night"] #public-home footer,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #public-home footer{
+  background:#142023 !important;
+  color:#e8f2f0 !important;
+}
+
+html[data-msms-theme="dark"] .auth-shell,
+html[data-msms-theme="night"] .auth-shell,
+html[data-msms-theme="system"][data-msms-system-dark="1"] .auth-shell{
+  background:#0d1416 !important;
+  color:#e8f2f0 !important;
+}
+html[data-msms-theme="dark"] .auth-panel,
+html[data-msms-theme="night"] .auth-panel,
+html[data-msms-theme="system"][data-msms-system-dark="1"] .auth-panel{
+  background:#10181a !important;
+  color:#e8f2f0 !important;
+}
+html[data-msms-theme="dark"] .form-wrap label,
+html[data-msms-theme="night"] .form-wrap label,
+html[data-msms-theme="system"][data-msms-system-dark="1"] .form-wrap label{
+  color:#c7d7d5 !important;
+}
+
+
+/* FINAL THEME COMPLETENESS PATCH v4
+   Every selectable application mode owns module surfaces, filters, tables,
+   charts and inline-white legacy components. Print/document viewers remain
+   outside #app .content and are intentionally untouched. */
+html[data-msms-theme="dark"] #app .content .msms-filter,
+html[data-msms-theme="night"] #app .content .msms-filter,
+html[data-msms-theme="dark"] #app .content .msms-panel,
+html[data-msms-theme="night"] #app .content .msms-panel,
+html[data-msms-theme="dark"] #app .content .msms-side,
+html[data-msms-theme="night"] #app .content .msms-side,
+html[data-msms-theme="dark"] #app .content .msms-stat,
+html[data-msms-theme="night"] #app .content .msms-stat,
+html[data-msms-theme="dark"] #app .content .msms-staff-table-card,
+html[data-msms-theme="night"] #app .content .msms-staff-table-card,
+html[data-msms-theme="dark"] #app .content .msms-permission,
+html[data-msms-theme="night"] #app .content .msms-permission,
+html[data-msms-theme="dark"] #app .content .form-wrap,
+html[data-msms-theme="night"] #app .content .form-wrap,
+html[data-msms-theme="dark"] #app .content .profile-edit-section,
+html[data-msms-theme="night"] #app .content .profile-edit-section,
+html[data-msms-theme="dark"] #app .content .page-live-search,
+html[data-msms-theme="night"] #app .content .page-live-search,
+html[data-msms-theme="dark"] #app .content .ref-datebar,
+html[data-msms-theme="night"] #app .content .ref-datebar,
+html[data-msms-theme="dark"] #app .content .ref-panel,
+html[data-msms-theme="night"] #app .content .ref-panel,
+html[data-msms-theme="dark"] #app .content .ref-stat-card,
+html[data-msms-theme="night"] #app .content .ref-stat-card,
+html[data-msms-theme="dark"] #app .content .ref-dues,
+html[data-msms-theme="night"] #app .content .ref-dues,
+html[data-msms-theme="dark"] #app .content .ref-bottom-stats,
+html[data-msms-theme="night"] #app .content .ref-bottom-stats,
+html[data-msms-theme="dark"] #app .content .reports-tabs,
+html[data-msms-theme="night"] #app .content .reports-tabs,
+html[data-msms-theme="dark"] #app .content .reports-date-box,
+html[data-msms-theme="night"] #app .content .reports-date-box,
+html[data-msms-theme="dark"] #app .content .report-outline,
+html[data-msms-theme="night"] #app .content .report-outline,
+html[data-msms-theme="dark"] #app .content .reports-error,
+html[data-msms-theme="night"] #app .content .reports-error{
+  background:#172326 !important;
+  color:#e8f2f0 !important;
+  border-color:#304348 !important;
+  box-shadow:none !important;
+}
+html[data-msms-theme="night"] #app .content .msms-filter,
+html[data-msms-theme="night"] #app .content .msms-panel,
+html[data-msms-theme="night"] #app .content .msms-side,
+html[data-msms-theme="night"] #app .content .msms-stat,
+html[data-msms-theme="night"] #app .content .msms-staff-table-card,
+html[data-msms-theme="night"] #app .content .msms-permission,
+html[data-msms-theme="night"] #app .content .form-wrap,
+html[data-msms-theme="night"] #app .content .profile-edit-section,
+html[data-msms-theme="night"] #app .content .page-live-search,
+html[data-msms-theme="night"] #app .content .ref-datebar,
+html[data-msms-theme="night"] #app .content .ref-panel,
+html[data-msms-theme="night"] #app .content .ref-stat-card,
+html[data-msms-theme="night"] #app .content .ref-dues,
+html[data-msms-theme="night"] #app .content .ref-bottom-stats,
+html[data-msms-theme="night"] #app .content .reports-tabs,
+html[data-msms-theme="night"] #app .content .reports-date-box,
+html[data-msms-theme="night"] #app .content .report-outline,
+html[data-msms-theme="night"] #app .content .reports-error{
+  background:#10181a !important;
+  border-color:#27373b !important;
+}
+
+/* Finance: no white islands inside dark/night mode. */
+html[data-msms-theme="dark"] #app .content .finance-donut-hole,
+html[data-msms-theme="night"] #app .content .finance-donut-hole,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .content .finance-donut-hole{
+  background:#172326 !important;
+  color:#e8f2f0 !important;
+}
+html[data-msms-theme="night"] #app .content .finance-donut-hole{background:#10181a !important;}
+html[data-msms-theme="dark"] #app .content .finance-category-track,
+html[data-msms-theme="night"] #app .content .finance-category-track,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .content .finance-category-track{
+  background:#25363a !important;
+}
+html[data-msms-theme="dark"] #app .content .finance-bars-area,
+html[data-msms-theme="night"] #app .content .finance-bars-area,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .content .finance-bars-area{
+  border-color:#304348 !important;
+}
+html[data-msms-theme="dark"] #app .content .finance-table th,
+html[data-msms-theme="night"] #app .content .finance-table th,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .content .finance-table th{
+  background:#1d2c2f !important;
+  color:#9bb1b0 !important;
+}
+html[data-msms-theme="dark"] #app .content .finance-table td,
+html[data-msms-theme="night"] #app .content .finance-table td,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .content .finance-table td{
+  border-color:#304348 !important;
+  color:#e8f2f0 !important;
+}
+html[data-msms-theme="dark"] #app .content .finance-saved-list>div,
+html[data-msms-theme="night"] #app .content .finance-saved-list>div,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .content .finance-saved-list>div{
+  border-color:#304348 !important;
+  background:#142023 !important;
+}
+
+/* Common legacy table/filter rows that were authored as white cards. */
+html[data-msms-theme="dark"] #app .content .toolbar,
+html[data-msms-theme="night"] #app .content .toolbar,
+html[data-msms-theme="dark"] #app .content .filters,
+html[data-msms-theme="night"] #app .content .filters,
+html[data-msms-theme="dark"] #app .content .full-table,
+html[data-msms-theme="night"] #app .content .full-table,
+html[data-msms-theme="dark"] #app .content .activity-toolbar,
+html[data-msms-theme="night"] #app .content .activity-toolbar,
+html[data-msms-theme="dark"] #app .content .history-toolbar,
+html[data-msms-theme="night"] #app .content .history-toolbar,
+html[data-msms-theme="dark"] #app .content .medicine-filter-toolbar,
+html[data-msms-theme="night"] #app .content .medicine-filter-toolbar,
+html[data-msms-theme="dark"] #app .content .msms-catalog-toolbar,
+html[data-msms-theme="night"] #app .content .msms-catalog-toolbar{
+  background:#172326 !important;
+  color:#e8f2f0 !important;
+  border-color:#304348 !important;
+}
+
+/* Status badges keep their semantic colors; only neutral controls are themed. */
+html[data-msms-theme="dark"] #app .content .return-status-badge,
+html[data-msms-theme="night"] #app .content .return-status-badge,
+html[data-msms-theme="dark"] #app .content .ref-payment,
+html[data-msms-theme="night"] #app .content .ref-payment{
+  border-color:#35504f !important;
+}
+
+/* System Default when Windows/browser is dark. */
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .content .msms-filter,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .content .msms-panel,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .content .msms-side,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .content .msms-stat,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .content .msms-staff-table-card,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .content .form-wrap,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .content .profile-edit-section,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .content .page-live-search,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .content .ref-datebar,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .content .ref-panel,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .content .ref-stat-card,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .content .ref-dues,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .content .ref-bottom-stats,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .content .reports-tabs,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .content .reports-date-box,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .content .report-outline,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .content .reports-error,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .content .toolbar,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .content .filters,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .content .full-table{
+  background:#172326 !important;
+  color:#e8f2f0 !important;
+  border-color:#304348 !important;
+}
+
+html[data-msms-theme="dark"] #app .content .finance-donut{--finance-donut-empty:#27363a !important;}
+html[data-msms-theme="night"] #app .content .finance-donut{--finance-donut-empty:#1b292c !important;}
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .content .finance-donut{--finance-donut-empty:#27363a !important;}
+html[data-msms-theme="light"] #app .content .finance-donut-hole{background:#fff !important;color:#17305a !important;}
+
+/* =========================================================
+   GLOBAL MODE COMPLETENESS V4 — PUBLIC + AUTH + APP + DATE/TIME
+   No page is allowed to fall back to the legacy white theme.
+   ========================================================= */
+
+/* Theme tokens for every page surface. */
+html[data-msms-theme="dark"] body,
+html[data-msms-theme="dark"] #public-home,
+html[data-msms-theme="dark"] #auth,
+html[data-msms-theme="dark"] .auth-shell,
+html[data-msms-theme="dark"] .public-page,
+html[data-msms-theme="system"][data-msms-system-dark="1"] body,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #public-home,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #auth,
+html[data-msms-theme="system"][data-msms-system-dark="1"] .auth-shell{background:#0b1214 !important;color:#eaf5f2 !important;}
+html[data-msms-theme="night"] body,
+html[data-msms-theme="night"] #public-home,
+html[data-msms-theme="night"] #auth,
+html[data-msms-theme="night"] .auth-shell{background:#070d0f !important;color:#eef8f5 !important;}
+html[data-msms-theme="light"] body,
+html[data-msms-theme="light"] #public-home,
+html[data-msms-theme="light"] #auth,
+html[data-msms-theme="light"] .auth-shell,
+html[data-msms-theme="system"][data-msms-system-dark="0"] body,
+html[data-msms-theme="system"][data-msms-system-dark="0"] #public-home,
+html[data-msms-theme="system"][data-msms-system-dark="0"] #auth,
+html[data-msms-theme="system"][data-msms-system-dark="0"] .auth-shell{background:#f7fbfa !important;color:#193641 !important;}
+
+/* Public landing page — every structural surface follows the selected mode. */
+html[data-msms-theme="dark"] .public-page *,
+html[data-msms-theme="night"] .public-page *,
+html[data-msms-theme="system"][data-msms-system-dark="1"] .public-page *{border-color:#304348 !important;}
+html[data-msms-theme="dark"] .public-page header,
+html[data-msms-theme="dark"] .public-page main,
+html[data-msms-theme="dark"] .public-page section,
+html[data-msms-theme="dark"] .public-page article,
+html[data-msms-theme="dark"] .public-page footer,
+html[data-msms-theme="dark"] .public-page .public-hero > div,
+html[data-msms-theme="dark"] .public-page .public-preview,
+html[data-msms-theme="dark"] .public-page .preview-panel,
+html[data-msms-theme="dark"] .public-page .public-card,
+html[data-msms-theme="dark"] .public-page .public-contact,
+html[data-msms-theme="dark"] .public-page .public-contact > div,
+html[data-msms-theme="dark"] .public-page .feature-card,
+html[data-msms-theme="dark"] .public-page .step-card,
+html[data-msms-theme="dark"] .public-page .security-card,
+html[data-msms-theme="night"] .public-page header,
+html[data-msms-theme="night"] .public-page main,
+html[data-msms-theme="night"] .public-page section,
+html[data-msms-theme="night"] .public-page article,
+html[data-msms-theme="night"] .public-page footer,
+html[data-msms-theme="night"] .public-page .public-hero > div,
+html[data-msms-theme="night"] .public-page .public-preview,
+html[data-msms-theme="night"] .public-page .preview-panel,
+html[data-msms-theme="night"] .public-page .public-card,
+html[data-msms-theme="night"] .public-page .public-contact,
+html[data-msms-theme="night"] .public-page .public-contact > div,
+html[data-msms-theme="night"] .public-page .feature-card,
+html[data-msms-theme="night"] .public-page .step-card,
+html[data-msms-theme="night"] .public-page .security-card,
+html[data-msms-theme="system"][data-msms-system-dark="1"] .public-page header,
+html[data-msms-theme="system"][data-msms-system-dark="1"] .public-page main,
+html[data-msms-theme="system"][data-msms-system-dark="1"] .public-page section,
+html[data-msms-theme="system"][data-msms-system-dark="1"] .public-page article,
+html[data-msms-theme="system"][data-msms-system-dark="1"] .public-page footer,
+html[data-msms-theme="system"][data-msms-system-dark="1"] .public-page .public-hero > div,
+html[data-msms-theme="system"][data-msms-system-dark="1"] .public-page .public-preview,
+html[data-msms-theme="system"][data-msms-system-dark="1"] .public-page .preview-panel,
+html[data-msms-theme="system"][data-msms-system-dark="1"] .public-page .public-card,
+html[data-msms-theme="system"][data-msms-system-dark="1"] .public-page .public-contact,
+html[data-msms-theme="system"][data-msms-system-dark="1"] .public-page .public-contact > div,
+html[data-msms-theme="system"][data-msms-system-dark="1"] .public-page .feature-card,
+html[data-msms-theme="system"][data-msms-system-dark="1"] .public-page .step-card,
+html[data-msms-theme="system"][data-msms-system-dark="1"] .public-page .security-card{background:#111d20 !important;color:#e8f2f0 !important;}
+html[data-msms-theme="night"] .public-page header,
+html[data-msms-theme="night"] .public-page .public-preview,
+html[data-msms-theme="night"] .public-page .preview-panel,
+html[data-msms-theme="night"] .public-page .public-card{background:#0d1719 !important;}
+/* Public typography is themed by component-specific selectors in the final public/auth contract. */
+html[data-msms-theme="dark"] .public-page .public-secondary,
+html[data-msms-theme="night"] .public-page .public-secondary,
+html[data-msms-theme="system"][data-msms-system-dark="1"] .public-page .public-secondary{background:#162529 !important;color:#e8f2f0 !important;border-color:#385055 !important;}
+
+/* Authentication / Create Account page. */
+html[data-msms-theme="dark"] .auth-art,
+html[data-msms-theme="night"] .auth-art,
+html[data-msms-theme="system"][data-msms-system-dark="1"] .auth-art{background:#0d1b1e !important;color:#eaf5f2 !important;}
+html[data-msms-theme="dark"] .auth-panel,
+html[data-msms-theme="night"] .auth-panel,
+html[data-msms-theme="system"][data-msms-system-dark="1"] .auth-panel{background:#101a1c !important;color:#e8f2f0 !important;border-color:#304348 !important;}
+html[data-msms-theme="dark"] .auth-shell .form-wrap,
+html[data-msms-theme="night"] .auth-shell .form-wrap,
+html[data-msms-theme="system"][data-msms-system-dark="1"] .auth-shell .form-wrap{background:#172326 !important;color:#e8f2f0 !important;border-color:#304348 !important;}
+html[data-msms-theme="dark"] .auth-shell input,
+html[data-msms-theme="dark"] .auth-shell select,
+html[data-msms-theme="dark"] .auth-shell textarea,
+html[data-msms-theme="night"] .auth-shell input,
+html[data-msms-theme="night"] .auth-shell select,
+html[data-msms-theme="night"] .auth-shell textarea,
+html[data-msms-theme="system"][data-msms-system-dark="1"] .auth-shell input,
+html[data-msms-theme="system"][data-msms-system-dark="1"] .auth-shell select,
+html[data-msms-theme="system"][data-msms-system-dark="1"] .auth-shell textarea{background:#0d1719 !important;color:#edf7f4 !important;border-color:#385055 !important;}
+html[data-msms-theme="dark"] .auth-shell h1,
+html[data-msms-theme="dark"] .auth-shell h2,
+html[data-msms-theme="dark"] .auth-shell h3,
+html[data-msms-theme="dark"] .auth-shell label,
+html[data-msms-theme="dark"] .auth-shell p,
+html[data-msms-theme="night"] .auth-shell h1,
+html[data-msms-theme="night"] .auth-shell h2,
+html[data-msms-theme="night"] .auth-shell h3,
+html[data-msms-theme="night"] .auth-shell label,
+html[data-msms-theme="night"] .auth-shell p,
+html[data-msms-theme="system"][data-msms-system-dark="1"] .auth-shell h1,
+html[data-msms-theme="system"][data-msms-system-dark="1"] .auth-shell h2,
+html[data-msms-theme="system"][data-msms-system-dark="1"] .auth-shell h3,
+html[data-msms-theme="system"][data-msms-system-dark="1"] .auth-shell label,
+html[data-msms-theme="system"][data-msms-system-dark="1"] .auth-shell p{color:#e8f2f0 !important;}
+html[data-msms-theme="dark"] .auth-shell.create-mode .create-menu-panel,
+html[data-msms-theme="night"] .auth-shell.create-mode .create-menu-panel,
+html[data-msms-theme="system"][data-msms-system-dark="1"] .auth-shell.create-mode .create-menu-panel{background:#172326 !important;color:#e8f2f0 !important;border-color:#304348 !important;}
+html[data-msms-theme="dark"] .auth-shell.create-mode .create-menu-panel button,
+html[data-msms-theme="night"] .auth-shell.create-mode .create-menu-panel button,
+html[data-msms-theme="system"][data-msms-system-dark="1"] .auth-shell.create-mode .create-menu-panel button{background:transparent !important;color:#e8f2f0 !important;}
+
+/* Sidebar base and its bottom help area. */
+html[data-msms-theme="dark"] #app .sidebar,
+html[data-msms-theme="dark"] #app .sidebar>.logo,
+html[data-msms-theme="dark"] #app .sidebar>.sidebar-bottom,
+html[data-msms-theme="night"] #app .sidebar,
+html[data-msms-theme="night"] #app .sidebar>.logo,
+html[data-msms-theme="night"] #app .sidebar>.sidebar-bottom,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .sidebar,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .sidebar>.logo,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .sidebar>.sidebar-bottom{background:#101c1e !important;color:#e8f2f0 !important;}
+html[data-msms-theme="dark"] #app .sidebar .nav-item.active,
+html[data-msms-theme="night"] #app .sidebar .nav-item.active,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .sidebar .nav-item.active{outline:1px solid rgba(115,234,215,.14) !important;}
+
+/* Live date/time — force high contrast regardless of legacy inline/style sheets. */
+html[data-msms-theme="dark"] #app .content .dashboard-live-datetime,
+html[data-msms-theme="night"] #app .content .dashboard-live-datetime,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .content .dashboard-live-datetime{background:#172b2e !important;border:1px solid #3a5a5d !important;color:#f4fffc !important;box-shadow:0 0 0 1px rgba(115,234,215,.05),0 8px 22px rgba(0,0,0,.22) !important;}
+html[data-msms-theme="night"] #app .content .dashboard-live-datetime{background:#0e1c1f !important;border-color:#345055 !important;}
+html[data-msms-theme="dark"] #app .content .dashboard-live-datetime small,
+html[data-msms-theme="night"] #app .content .dashboard-live-datetime small,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .content .dashboard-live-datetime small{color:#8fe3d5 !important;-webkit-text-fill-color:#8fe3d5 !important;}
+html[data-msms-theme="dark"] #app .content .dashboard-live-datetime strong,
+html[data-msms-theme="night"] #app .content .dashboard-live-datetime strong,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .content .dashboard-live-datetime strong{color:#ffffff !important;-webkit-text-fill-color:#ffffff !important;font-weight:900 !important;text-shadow:0 1px 8px rgba(115,234,215,.18) !important;}
+html[data-msms-theme="dark"] #app .content .dashboard-live-icon,
+html[data-msms-theme="night"] #app .content .dashboard-live-icon,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .content .dashboard-live-icon{background:#214044 !important;color:#79f0dc !important;border-color:#3c6264 !important;}
+html[data-msms-theme="dark"] #app .content .dashboard-live-divider,
+html[data-msms-theme="night"] #app .content .dashboard-live-divider,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .content .dashboard-live-divider{background:#466468 !important;}
+
+html[data-msms-theme="light"] #app .content .dashboard-live-datetime,
+html[data-msms-theme="system"][data-msms-system-dark="0"] #app .content .dashboard-live-datetime{background:#ffffff !important;border-color:#cce5df !important;color:#173b44 !important;}
+html[data-msms-theme="light"] #app .content .dashboard-live-datetime strong,
+html[data-msms-theme="system"][data-msms-system-dark="0"] #app .content .dashboard-live-datetime strong{color:#123f49 !important;-webkit-text-fill-color:#123f49 !important;font-weight:900 !important;}
+html[data-msms-theme="light"] #app .content .dashboard-live-datetime small,
+html[data-msms-theme="system"][data-msms-system-dark="0"] #app .content .dashboard-live-datetime small{color:#53747a !important;-webkit-text-fill-color:#53747a !important;}

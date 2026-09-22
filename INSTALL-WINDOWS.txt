@@ -1,0 +1,12 @@
+PRAGATI MEDICAL STORE - WINDOWS SETUP
+
+1. Extract this ZIP into a NEW empty folder.
+2. Open Command Prompt in this folder.
+3. Verify package.json is present:
+   dir package.json
+4. Install dependencies:
+   npm install
+5. Start the server:
+   npm start
+
+Do not create/delete package.json manually. Do not run npm install from a parent folder.

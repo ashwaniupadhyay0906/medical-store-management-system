@@ -1,0 +1,138 @@
+/* Mobile header notification fix - preserves desktop layout and existing functionality. */
+#app .workspace > header .header-actions {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: flex-end !important;
+  flex: 0 0 auto !important;
+  min-width: max-content !important;
+  gap: 7px !important;
+  position: relative !important;
+  z-index: 100 !important;
+  white-space: nowrap !important;
+}
+
+#app .workspace > header .header-actions .icon-btn,
+#app .workspace > header .header-actions .notification {
+  box-sizing: border-box !important;
+  display: grid !important;
+  place-items: center !important;
+  position: relative !important;
+  flex: 0 0 36px !important;
+  width: 36px !important;
+  min-width: 36px !important;
+  height: 36px !important;
+  min-height: 36px !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  visibility: visible !important;
+  opacity: 1 !important;
+}
+
+#app .workspace > header .header-actions .notification {
+  overflow: visible !important;
+}
+
+#app .workspace > header .header-actions .notification i {
+  position: absolute !important;
+  right: 5px !important;
+  top: 5px !important;
+  z-index: 2 !important;
+}
+
+#app .workspace > header .breadcrumbs {
+  min-width: 0 !important;
+  flex: 1 1 auto !important;
+  overflow: hidden !important;
+}
+
+#app .workspace > header .breadcrumbs h1 {
+  min-width: 0 !important;
+  max-width: 100% !important;
+  overflow: hidden !important;
+  text-overflow: ellipsis !important;
+  white-space: nowrap !important;
+}
+
+@media (max-width: 720px) {
+  #app .workspace > header {
+    box-sizing: border-box !important;
+    min-width: 0 !important;
+    padding-left: max(8px, env(safe-area-inset-left)) !important;
+    padding-right: max(8px, env(safe-area-inset-right)) !important;
+    gap: 6px !important;
+  }
+
+  #app .workspace > header .header-actions {
+    flex: 0 0 auto !important;
+    min-width: 97px !important;
+    gap: 5px !important;
+    margin-left: 4px !important;
+  }
+
+  #app .workspace > header .header-actions .icon-btn,
+  #app .workspace > header .header-actions .notification {
+    display: grid !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+    flex: 0 0 30px !important;
+    width: 30px !important;
+    min-width: 30px !important;
+    height: 30px !important;
+    min-height: 30px !important;
+  }
+
+  #app .workspace > header .header-actions .notification {
+    display: grid !important;
+  }
+
+  #app .workspace > header .header-actions .profile {
+    display: grid !important;
+    place-items: center !important;
+    flex: 0 0 30px !important;
+    width: 30px !important;
+    min-width: 30px !important;
+    height: 30px !important;
+    min-height: 30px !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    border: 0 !important;
+  }
+
+  #app .workspace > header .header-actions .profile-avatar,
+  #app .workspace > header .header-actions .profile > div.profile-avatar {
+    width: 30px !important;
+    min-width: 30px !important;
+    height: 30px !important;
+    min-height: 30px !important;
+    margin: 0 !important;
+  }
+}
+
+@media (max-width: 380px) {
+  #app .workspace > header {
+    padding-left: 5px !important;
+    padding-right: 5px !important;
+    gap: 3px !important;
+  }
+
+  #app .workspace > header .header-actions {
+    min-width: 89px !important;
+    gap: 3px !important;
+    margin-left: 2px !important;
+  }
+
+  #app .workspace > header .header-actions .icon-btn,
+  #app .workspace > header .header-actions .notification,
+  #app .workspace > header .header-actions .profile,
+  #app .workspace > header .header-actions .profile-avatar,
+  #app .workspace > header .header-actions .profile > div.profile-avatar {
+    width: 28px !important;
+    min-width: 28px !important;
+    height: 28px !important;
+    min-height: 28px !important;
+  }
+
+  #app .workspace > header .breadcrumbs h1 {
+    font-size: 9px !important;
+  }
+}

@@ -1,0 +1,34 @@
+/* Cross-device usability: Android, iOS, Windows, macOS and Linux browsers. */
+:root{color-scheme:light}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{min-width:320px;overflow-x:hidden}
+.logo small,.sntrr-tagline{display:block;margin-top:3px;color:#8ea0a4;font:700 7px/1.35 'DM Sans',sans-serif;letter-spacing:.45px;text-transform:none}
+button,input,select,textarea{font:inherit;max-width:100%}
+button,.nav-item,.primary,.secondary,.icon-btn,.more{touch-action:manipulation}
+button,.primary,.secondary,.icon-btn,.nav-item{min-height:40px}
+input,select,textarea{font-size:16px}
+.full-table,.bill-items,.medicine-options{overscroll-behavior:contain;-webkit-overflow-scrolling:touch}
+.account-modal{padding:max(14px,env(safe-area-inset-top)) max(14px,env(safe-area-inset-right)) max(14px,env(safe-area-inset-bottom)) max(14px,env(safe-area-inset-left))}
+.account-card{max-height:calc(100dvh - 28px)}
+@media (max-width:720px){
+  .sidebar{width:min(84vw,310px);padding-top:max(18px,env(safe-area-inset-top));padding-bottom:max(18px,env(safe-area-inset-bottom));box-shadow:12px 0 30px #17394022}
+  .workspace header{padding-left:max(14px,env(safe-area-inset-left));padding-right:max(14px,env(safe-area-inset-right));position:sticky;top:0;z-index:2}
+  .content{padding-left:max(14px,env(safe-area-inset-left));padding-right:max(14px,env(safe-area-inset-right));padding-bottom:max(32px,env(safe-area-inset-bottom))}
+  #account-footer{margin-left:14px!important;margin-right:14px!important;grid-template-columns:1fr!important}
+  .full-table{margin-left:-3px;margin-right:-3px;border-radius:8px;padding:6px;max-width:calc(100vw - 22px)}
+  .full-table .table{min-width:640px}
+  .toolbar>button,.toolbar>.secondary{flex:1 1 auto}
+  .page-head{gap:12px;flex-wrap:wrap}.page-head>.primary,.page-head>.secondary{width:100%}
+  .modal-actions{position:sticky;bottom:-1px;padding-top:14px;background:#fff;z-index:1}.modal-actions button{flex:1}
+  .profile-menu{position:fixed;right:12px;top:66px;width:min(290px,calc(100vw - 24px))}
+}
+@media (max-width:480px){
+  .cards{grid-template-columns:1fr!important}.card{min-height:auto}
+  .header-actions{gap:7px}.profile-avatar{width:36px;height:36px}
+  .auth-panel{padding:25px 18px}.form-wrap{width:100%}.form-wrap h2{font-size:25px}
+  .account-card{border-radius:13px;padding:18px}.form-grid{grid-template-columns:1fr!important}
+  .action-group{display:grid!important;width:100%;grid-template-columns:1fr 1fr}.action-group button{width:100%}
+  .bill-layout .panel,.sale-layout-polished>.panel{padding:16px}
+}
+@media (hover:none){button:active,.nav-item:active{transform:scale(.98)}.primary:active{background:var(--teal-dark)}}
+@media (prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition-duration:.01ms!important;animation-duration:.01ms!important}}

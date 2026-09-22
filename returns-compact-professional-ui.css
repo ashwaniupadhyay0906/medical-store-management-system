@@ -1,0 +1,168 @@
+/* Returns compact professional UI: scoped only to the live Returns screen. */
+.returns-page .sale-layout-polished > .panel {
+  padding: 18px !important;
+  border-radius: 12px !important;
+}
+
+.returns-page .sale-section-heading {
+  margin-bottom: 14px !important;
+}
+
+.returns-page .sale-section-heading h3,
+.returns-page .sale-summary-panel h3 {
+  font-size: 16px !important;
+}
+
+.returns-page .sale-fields-polished {
+  gap: 12px 16px !important;
+}
+
+.returns-page .sale-fields-polished label {
+  font-size: 11px !important;
+}
+
+.returns-page .sale-fields-polished input,
+.returns-page .sale-fields-polished select {
+  min-height: 38px !important;
+  margin-top: 5px !important;
+  padding: 8px 10px !important;
+  border-radius: 7px !important;
+  font-size: 12px !important;
+}
+
+.returns-page .return-medicine-preview {
+  margin-top: 8px !important;
+}
+
+.returns-page .return-preview {
+  margin: 0 !important;
+  padding: 8px !important;
+  border-radius: 8px !important;
+}
+
+.returns-page .return-lines-heading {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  gap: 12px !important;
+  margin: 0 2px 6px !important;
+}
+
+.returns-page .return-lines-heading b {
+  font-size: 12px !important;
+}
+
+.returns-page .return-lines-heading small {
+  font-size: 9px !important;
+  color: #71858a !important;
+  text-align: right !important;
+}
+
+.returns-page .return-preview .full-table {
+  padding: 0 !important;
+  border: 0 !important;
+  border-radius: 6px !important;
+  overflow-x: auto !important;
+}
+
+.returns-page .msms-v8-return-table .table {
+  width: 100% !important;
+  min-width: 0 !important;
+  table-layout: fixed !important;
+  font-size: 10px !important;
+}
+
+.returns-page .msms-v8-return-table .table th {
+  padding: 6px 5px !important;
+  font-size: 8px !important;
+  line-height: 1.15 !important;
+  white-space: normal !important;
+  vertical-align: middle !important;
+}
+
+.returns-page .msms-v8-return-table .table td {
+  padding: 7px 5px !important;
+  font-size: 10px !important;
+  line-height: 1.25 !important;
+  vertical-align: middle !important;
+  white-space: normal !important;
+}
+
+.returns-page .msms-v8-return-table .table td strong {
+  font-size: 10px !important;
+}
+
+.returns-page .msms-v8-return-table .table th:nth-child(1),
+.returns-page .msms-v8-return-table .table td:nth-child(1) { width: 6%; text-align: center; }
+.returns-page .msms-v8-return-table .table th:nth-child(2),
+.returns-page .msms-v8-return-table .table td:nth-child(2) { width: 22%; }
+.returns-page .msms-v8-return-table .table th:nth-child(3),
+.returns-page .msms-v8-return-table .table td:nth-child(3) { width: 12%; }
+.returns-page .msms-v8-return-table .table th:nth-child(4),
+.returns-page .msms-v8-return-table .table td:nth-child(4) { width: 10%; text-align: center; }
+.returns-page .msms-v8-return-table .table th:nth-child(5),
+.returns-page .msms-v8-return-table .table td:nth-child(5) { width: 15%; text-align: center; }
+.returns-page .msms-v8-return-table .table th:nth-child(6),
+.returns-page .msms-v8-return-table .table td:nth-child(6) { width: 10%; text-align: center; }
+.returns-page .msms-v8-return-table .table th:nth-child(7),
+.returns-page .msms-v8-return-table .table td:nth-child(7) { width: 10%; text-align: right; }
+.returns-page .msms-v8-return-table .table th:nth-child(8),
+.returns-page .msms-v8-return-table .table td:nth-child(8) { width: 15%; text-align: center; }
+
+.returns-page .msms-v8-return-table input[type="checkbox"] {
+  width: 16px !important;
+  height: 16px !important;
+  margin: 0 !important;
+}
+
+.returns-page .msms-v8-return-table input[type="number"] {
+  width: 48px !important;
+  min-width: 48px !important;
+  height: 30px !important;
+  min-height: 30px !important;
+  box-sizing: border-box !important;
+  padding: 5px !important;
+  border-radius: 6px !important;
+  font-size: 11px !important;
+  text-align: center !important;
+}
+
+.returns-page .sale-summary-panel .summary-line {
+  padding: 5px 0 !important;
+  margin: 0 !important;
+  font-size: 11px !important;
+}
+
+.returns-page .sale-summary-panel .summary-line.total {
+  margin: 12px 0 8px !important;
+  padding: 12px 0 !important;
+  font-size: 18px !important;
+}
+
+.returns-page .sale-summary-panel .secondary {
+  padding: 9px !important;
+  font-size: 11px !important;
+}
+
+@media (max-width: 900px) {
+  .returns-page .return-lines-heading {
+    align-items: flex-start !important;
+    flex-direction: column !important;
+    gap: 3px !important;
+  }
+  .returns-page .return-lines-heading small {
+    text-align: left !important;
+  }
+  .returns-page .msms-v8-return-table .table {
+    min-width: 700px !important;
+  }
+}
+
+@media (max-width: 480px) {
+  .returns-page .sale-layout-polished > .panel {
+    padding: 13px !important;
+  }
+  .returns-page .msms-v8-return-table .table {
+    min-width: 680px !important;
+  }
+}

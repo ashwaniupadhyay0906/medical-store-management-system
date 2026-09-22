@@ -1,0 +1,24 @@
+PRAGATI MEDICAL STORE - DEPENDENCY SETUP
+========================================
+
+This build replaces the old mysql.exe command-line dependency with the Node.js mysql2 driver.
+
+From the project root, run:
+
+  npm install
+
+Then verify the real database connection:
+
+  npm run db:preflight
+
+Then run the real Finance + Reports test:
+
+  npm run test:finance
+
+The live transaction test is:
+
+  npm run test:live
+
+Do NOT use the old mysql.exe/PATH prerequisite. The application and tests now connect to MySQL through mysql2.
+
+A real PASS requires a reachable MySQL 8+ server and valid DB_HOST, DB_PORT, DB_NAME, DB_USER and DB_PASSWORD values.

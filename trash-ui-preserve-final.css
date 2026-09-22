@@ -1,0 +1,9 @@
+/* Exact screenshot-aligned Trash layout restoration. */
+.trash-preserve-page .msms-stats{grid-template-columns:repeat(4,minmax(0,1fr));}
+.trash-preserve-page .msms-live-head{margin-bottom:22px;}
+.trash-preserve-page .msms-head-actions button{white-space:nowrap;}
+.trash-preserve-page .msms-table{min-width:1040px;}
+.trash-preserve-page .msms-table td:first-child,.trash-preserve-page .msms-table th:first-child{width:32px;padding-left:12px;padding-right:4px;}
+.trash-preserve-page .msms-table td:last-child{min-width:125px;}
+@media(max-width:1200px){.trash-preserve-page .msms-stats{grid-template-columns:repeat(2,minmax(0,1fr));}}
+@media(max-width:760px){.trash-preserve-page .msms-stats{grid-template-columns:1fr 1fr;}.trash-preserve-page .msms-head-actions{width:100%;flex-wrap:wrap;}.trash-preserve-page .msms-head-actions button{flex:1;}.trash-preserve-page .msms-filter{align-items:stretch;}}

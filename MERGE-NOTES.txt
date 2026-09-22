@@ -1,0 +1,18 @@
+MSMS MERGED BUILD
+=================
+
+Base:
+- Backup19 project is the base.
+- Public landing page and login/signup/create-account presentation are preserved from Backup19.
+
+Dashboard:
+- MSMS dashboard responsive stylesheet: dashboard-responsive-final.css
+- MSMS profile footer implementation: profile-footer.js
+- MSMS definitive-live-release.js is used so the older Backup19 dashboard renderer does not override the MSMS dashboard.
+
+No other Backup19 authentication/public-page files were replaced by the dashboard patch.
+
+After extraction:
+1. Stop the old local server.
+2. Start the server from this project.
+3. Hard refresh Chrome with Ctrl+Shift+R.

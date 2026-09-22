@@ -1,0 +1,23 @@
+PURCHASE GST + DISCOUNT + ROUND-OFF FINAL FIX
+
+Calculation order:
+1. Purchase subtotal = quantity × purchase rate.
+2. Individual medicine discount is deducted first (if entered).
+3. GST is calculated on the discounted pre-GST purchase amount and ADDED.
+4. Subtotal Discount Received (%) is then deducted from the GST-inclusive amount.
+5. Round off rounds the final payable amount to the nearest rupee.
+6. Purchase total and Purchase balance use the rounded final amount.
+7. Generated Purchase Order shows subtotal, individual discount, GST, amount after GST,
+   subtotal discount, round off, grand total, amount paid and balance.
+8. Server/MySQL uses the same formula, so Purchase Dues receives the same final total.
+
+Example:
+Subtotal: ₹17,600
+GST 12%: +₹2,112
+Amount after GST: ₹19,712
+10% subtotal discount: -₹1,971.20
+Before round-off: ₹17,740.80
+Round off: +₹0.20
+Grand total: ₹17,741
+
+This keeps the browser summary, generated Purchase Order and MySQL purchase total consistent.

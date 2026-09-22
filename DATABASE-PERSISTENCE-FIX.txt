@@ -1,0 +1,9 @@
+PRAGATI MEDICAL STORE - DATABASE PERSISTENCE FIX
+
+The application database configuration is now anchored outside the extracted application folder:
+%USERPROFILE%\\PragatiMedicalStoreData\\.env
+
+On first run, the current DB_HOST/DB_PORT/DB_NAME/DB_USER/DB_PASSWORD/SHOP_ID values are copied there.
+On later runs, the external configuration is loaded first and the ZIP's local .env cannot silently switch the database.
+
+This is intentionally a server-only persistence fix. No UI, CSS, responsive layout, or business workflow was changed.

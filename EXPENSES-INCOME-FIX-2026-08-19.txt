@@ -1,0 +1,21 @@
+PRAGATI MEDICAL STORE - EXPENSES & INCOME FIX
+
+Fixed the Expenses & Income loading problem without replacing the existing finance UI or using dummy data.
+
+What was fixed:
+1. Finance GET requests now initialize both the extended schema and the inventory schema before reading finance data.
+2. Finance no longer depends on the user opening Inventory first. medicine_batches and related inventory tables are prepared automatically.
+3. Inventory schema initialization now uses a shared promise so simultaneous Finance/Inventory requests cannot race and create the same schema concurrently.
+4. Finance validates the required database tables and returns a real server error instead of leaving the page dependent on an uninitialized schema.
+5. Existing Billing, Purchases, Returns, Inventory, Customers, Suppliers, Reports and Trash data remain the source of truth.
+6. No dummy/sample finance transactions were added.
+7. Frontend UI and existing responsive design were not redesigned.
+
+How to run:
+- Keep the existing .env/database configuration.
+- Start with: npm start
+- Open: http://localhost:3000
+- Sign in and open Expenses & Income.
+
+Important:
+The application still requires the configured MySQL server and database to be running. This fix does not create fake database data when MySQL is unavailable.

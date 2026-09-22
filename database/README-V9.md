@@ -1,0 +1,1 @@
+V9 finance live-test patch: the isolated test server now receives an explicit database configuration from the live test runner and gives a precise database/column diagnostic if finance schema validation fails. This does not alter normal non-live configuration priority.

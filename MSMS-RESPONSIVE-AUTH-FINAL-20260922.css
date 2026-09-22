@@ -1,0 +1,428 @@
+/* MSMS AUTH + CREATE ACCOUNT FINAL RESPONSIVE AUTHORITY
+   Loaded last so older responsive patches cannot override it. */
+.auth-shell,
+.auth-shell *{box-sizing:border-box;}
+.auth-shell{width:100%;max-width:100vw;overflow-x:hidden;}
+.auth-art,.auth-panel,.form-wrap,#create-form,#login-form{min-width:0;max-width:100%;}
+.form-wrap input:not([type=checkbox]),
+.form-wrap select,
+.form-wrap button{max-width:100%;}
+
+/* Desktop: keep the two-panel design but give the create form a stable readable width. */
+@media (min-width:721px){
+  .auth-shell.create-mode{
+    grid-template-columns:minmax(0,46%) minmax(0,54%) !important;
+    min-height:100vh;
+  }
+  .auth-shell.create-mode .auth-art{
+    min-width:0 !important;
+    padding-left:clamp(42px,6vw,110px) !important;
+    padding-right:clamp(42px,5vw,90px) !important;
+  }
+  .auth-shell.create-mode .auth-panel{
+    min-width:0 !important;
+    padding:30px clamp(28px,4vw,72px) !important;
+    overflow:auto !important;
+    align-items:start !important;
+  }
+  .auth-shell.create-mode .form-wrap{
+    width:min(780px,100%) !important;
+    margin:auto !important;
+  }
+  .auth-shell.create-mode #create-form{
+    width:100% !important;
+    column-gap:18px !important;
+    row-gap:11px !important;
+  }
+  .auth-shell.create-mode #create-form > label{margin:0 !important;}
+  .auth-shell.create-mode #create-form input:not([type=checkbox]),
+  .auth-shell.create-mode #create-form select{
+    min-height:43px !important;
+    padding:10px 12px !important;
+  }
+  .auth-shell.create-mode #create-form .create-recovery-section{
+    margin-top:1px !important;
+    padding-top:11px !important;
+  }
+  .auth-shell.create-mode #create-form .security-grid{
+    column-gap:14px !important;
+    row-gap:9px !important;
+  }
+  .auth-shell.create-mode #create-form .security-grid label{margin:0 !important;}
+}
+
+/* Phone/tablet: one readable column. Never squeeze two form fields into 430px. */
+@media (max-width:720px){
+  .auth-shell.create-mode{
+    display:flex !important;
+    flex-direction:column !important;
+    width:100% !important;
+    min-height:100vh !important;
+    overflow-x:hidden !important;
+    background:#f7faf9 !important;
+  }
+  .auth-shell.create-mode .auth-art{
+    width:100% !important;
+    min-height:405px !important;
+    padding:24px 18px 78px !important;
+    flex:none !important;
+  }
+  .auth-shell.create-mode .auth-art .brand{
+    max-width:calc(100% - 20px) !important;
+    font-size:15px !important;
+    line-height:1.2 !important;
+  }
+  .auth-shell.create-mode .create-home{
+    left:18px !important;
+    top:72px !important;
+    font-size:12px !important;
+    padding:8px 11px !important;
+  }
+  .auth-shell.create-mode .create-mobile-menu{
+    right:18px !important;
+    top:18px !important;
+  }
+  .auth-shell.create-mode .auth-copy{
+    margin-top:105px !important;
+    max-width:100% !important;
+  }
+  .auth-shell.create-mode .auth-copy h1{
+    font-size:clamp(31px,9vw,39px) !important;
+    line-height:1.08 !important;
+    margin:12px 0 13px !important;
+    overflow-wrap:normal !important;
+  }
+  .auth-shell.create-mode .auth-copy p{
+    max-width:100% !important;
+    font-size:13px !important;
+    line-height:1.55 !important;
+  }
+  .auth-shell.create-mode .feature-list{
+    display:grid !important;
+    grid-template-columns:1fr !important;
+    gap:7px !important;
+    margin-top:18px !important;
+    font-size:11px !important;
+  }
+  .auth-shell.create-mode .trust{
+    left:18px !important;
+    bottom:19px !important;
+    font-size:10px !important;
+  }
+  .auth-shell.create-mode .auth-panel{
+    width:100% !important;
+    padding:0 12px 28px !important;
+    margin-top:-38px !important;
+    display:block !important;
+    position:relative !important;
+    z-index:3 !important;
+    overflow:visible !important;
+    flex:none !important;
+  }
+  .auth-shell.create-mode .mobile-brand{display:none !important;}
+  .auth-shell.create-mode .form-wrap{
+    width:100% !important;
+    max-width:620px !important;
+    margin:0 auto !important;
+    padding:22px 15px 20px !important;
+    background:#fff !important;
+    border:1px solid #e3ecea !important;
+    border-radius:16px !important;
+    box-shadow:0 12px 30px rgba(23,57,64,.12) !important;
+  }
+  .auth-shell.create-mode #create-form{
+    display:grid !important;
+    width:100% !important;
+    min-width:0 !important;
+    grid-template-columns:1fr !important;
+    grid-template-areas:
+      "eyebrow"
+      "title"
+      "muted"
+      "error"
+      "store"
+      "owner"
+      "email"
+      "verify"
+      "password"
+      "confirm"
+      "security"
+      "button"
+      "switch" !important;
+    gap:12px !important;
+  }
+  .auth-shell.create-mode #create-form > .eyebrow{grid-area:eyebrow !important;margin:0 !important;}
+  .auth-shell.create-mode #create-form > h2{grid-area:title !important;font-size:25px !important;line-height:1.18 !important;margin:0 !important;}
+  .auth-shell.create-mode #create-form > .muted{grid-area:muted !important;font-size:12px !important;line-height:1.5 !important;margin:0 !important;}
+  .auth-shell.create-mode #create-form > #create-error{grid-area:error !important;}
+  .auth-shell.create-mode #create-form .create-field-store{grid-area:store !important;}
+  .auth-shell.create-mode #create-form .create-field-owner{grid-area:owner !important;}
+  .auth-shell.create-mode #create-form .create-field-email{grid-area:email !important;}
+  .auth-shell.create-mode #create-form .email-verification-box{grid-area:verify !important;width:100% !important;min-width:0 !important;}
+  .auth-shell.create-mode #create-form .create-field-password{grid-area:password !important;}
+  .auth-shell.create-mode #create-form .create-field-confirm{grid-area:confirm !important;}
+  .auth-shell.create-mode #create-form .create-recovery-section{grid-area:security !important;min-width:0 !important;margin-top:2px !important;padding-top:12px !important;}
+  .auth-shell.create-mode #create-form > .wide{grid-area:button !important;width:100% !important;margin-top:2px !important;}
+  .auth-shell.create-mode #create-form > .switch{grid-area:switch !important;margin:4px 0 0 !important;}
+  .auth-shell.create-mode #create-form > label,
+  .auth-shell.create-mode #create-form .email-verification-box,
+  .auth-shell.create-mode #create-form .create-recovery-section{margin-left:0 !important;margin-right:0 !important;}
+  .auth-shell.create-mode #create-form input:not([type=checkbox]),
+  .auth-shell.create-mode #create-form select{
+    width:100% !important;
+    min-width:0 !important;
+    min-height:44px !important;
+    font-size:13px !important;
+    padding:10px 12px !important;
+  }
+  .auth-shell.create-mode #create-form .email-verification-box{
+    display:flex !important;
+    flex-wrap:wrap !important;
+    align-items:center !important;
+    gap:8px !important;
+  }
+  .auth-shell.create-mode #create-form .email-verification-box > div:first-child{flex:1 1 180px !important;min-width:0 !important;}
+  .auth-shell.create-mode #create-form .email-verification-actions{flex:0 0 auto !important;min-width:0 !important;}
+  .auth-shell.create-mode #create-form .create-recovery-section .security-grid{
+    display:grid !important;
+    grid-template-columns:1fr !important;
+    gap:11px !important;
+  }
+  .auth-shell.create-mode #create-form .create-recovery-section .security-grid label{margin:0 !important;}
+  .auth-shell.create-mode #create-form .create-recovery-section .security-grid input,
+  .auth-shell.create-mode #create-form .create-recovery-section .security-grid select{width:100% !important;}
+}
+
+/* Login page on phones: full-width readable card, no squeezed desktop geometry. */
+@media (max-width:720px){
+  .auth-shell:not(.create-mode){
+    display:flex !important;
+    flex-direction:column !important;
+    width:100% !important;
+    min-height:100vh !important;
+    overflow-x:hidden !important;
+  }
+  .auth-shell:not(.create-mode) .auth-art{
+    width:100% !important;
+    min-height:430px !important;
+    padding:24px 18px 80px !important;
+    flex:none !important;
+  }
+  .auth-shell:not(.create-mode) .auth-copy{
+    margin-top:105px !important;
+    max-width:100% !important;
+  }
+  .auth-shell:not(.create-mode) .auth-copy h1{
+    font-size:clamp(31px,9vw,39px) !important;
+    line-height:1.08 !important;
+  }
+  .auth-shell:not(.create-mode) .auth-panel{
+    width:100% !important;
+    padding:0 12px 28px !important;
+    margin-top:-38px !important;
+    display:block !important;
+    position:relative !important;
+    z-index:3 !important;
+  }
+  .auth-shell:not(.create-mode) .form-wrap{
+    width:100% !important;
+    max-width:520px !important;
+    margin:0 auto !important;
+    padding:22px 15px 20px !important;
+    background:#fff !important;
+    border:1px solid #e3ecea !important;
+    border-radius:16px !important;
+    box-shadow:0 12px 30px rgba(23,57,64,.12) !important;
+  }
+}
+
+@media (max-width:380px){
+  .auth-shell.create-mode .auth-art,
+  .auth-shell:not(.create-mode) .auth-art{padding-left:14px !important;padding-right:14px !important;}
+  .auth-shell.create-mode .auth-panel,
+  .auth-shell:not(.create-mode) .auth-panel{padding-left:8px !important;padding-right:8px !important;}
+  .auth-shell.create-mode .form-wrap,
+  .auth-shell:not(.create-mode) .form-wrap{padding-left:13px !important;padding-right:13px !important;}
+}
+
+/* ============================================================
+   MSMS AUTH THEME + CREATE ACCOUNT VISUAL CORRECTION - v8
+   Purpose: keep the exact existing auth layout while making the
+   light/dark palettes consistent.  No business logic is changed.
+   ============================================================ */
+
+/* Desktop auth surface: the form is part of the page, not a second card. */
+@media (min-width:721px){
+  html[data-msms-theme="light"] .auth-shell,
+  html[data-msms-theme="system"][data-msms-system-dark="0"] .auth-shell{
+    background:#f7faf9 !important;
+    color:#193641 !important;
+  }
+  html[data-msms-theme="light"] .auth-panel,
+  html[data-msms-theme="system"][data-msms-system-dark="0"] .auth-panel,
+  html[data-msms-theme="light"] .auth-shell.create-mode .form-wrap,
+  html[data-msms-theme="system"][data-msms-system-dark="0"] .auth-shell.create-mode .form-wrap{
+    background:transparent !important;
+    border:0 !important;
+    box-shadow:none !important;
+  }
+
+  html[data-msms-theme="dark"] .auth-shell,
+  html[data-msms-theme="night"] .auth-shell,
+  html[data-msms-theme="system"][data-msms-system-dark="1"] .auth-shell{
+    background:#0b1416 !important;
+    color:#e9f4f1 !important;
+  }
+  html[data-msms-theme="dark"] .auth-panel,
+  html[data-msms-theme="night"] .auth-panel,
+  html[data-msms-theme="system"][data-msms-system-dark="1"] .auth-panel,
+  html[data-msms-theme="dark"] .auth-shell.create-mode .form-wrap,
+  html[data-msms-theme="night"] .auth-shell.create-mode .form-wrap,
+  html[data-msms-theme="system"][data-msms-system-dark="1"] .auth-shell.create-mode .form-wrap{
+    background:transparent !important;
+    border:0 !important;
+    box-shadow:none !important;
+  }
+}
+
+/* Keep the branded left side recognisable in dark mode instead of turning it black. */
+html[data-msms-theme="dark"] .auth-art,
+html[data-msms-theme="night"] .auth-art,
+html[data-msms-theme="system"][data-msms-system-dark="1"] .auth-art{
+  background:linear-gradient(145deg,#062f36 0%,#075c58 62%,#087e6d 100%) !important;
+  color:#f2fffc !important;
+}
+
+/* Light auth typography and controls. */
+html[data-msms-theme="light"] .auth-shell .form-wrap,
+html[data-msms-theme="system"][data-msms-system-dark="0"] .auth-shell .form-wrap{
+  color:#193641 !important;
+}
+html[data-msms-theme="light"] .auth-shell .form-wrap h2,
+html[data-msms-theme="system"][data-msms-system-dark="0"] .auth-shell .form-wrap h2{
+  color:#173f4b !important;
+  -webkit-text-fill-color:#173f4b !important;
+}
+html[data-msms-theme="light"] .auth-shell .form-wrap label,
+html[data-msms-theme="system"][data-msms-system-dark="0"] .auth-shell .form-wrap label{
+  color:#435b63 !important;
+}
+html[data-msms-theme="light"] .auth-shell .form-wrap .muted,
+html[data-msms-theme="system"][data-msms-system-dark="0"] .auth-shell .form-wrap .muted{
+  color:#7a9098 !important;
+}
+html[data-msms-theme="light"] .auth-shell input:not([type="checkbox"]),
+html[data-msms-theme="light"] .auth-shell select,
+html[data-msms-theme="system"][data-msms-system-dark="0"] .auth-shell input:not([type="checkbox"]),
+html[data-msms-theme="system"][data-msms-system-dark="0"] .auth-shell select{
+  background:#fff !important;
+  color:#193641 !important;
+  border-color:#dce7e7 !important;
+}
+html[data-msms-theme="light"] .auth-shell input::placeholder,
+html[data-msms-theme="system"][data-msms-system-dark="0"] .auth-shell input::placeholder{
+  color:#7d9299 !important;
+  opacity:1 !important;
+}
+
+/* Dark auth typography and controls. */
+html[data-msms-theme="dark"] .auth-shell .form-wrap,
+html[data-msms-theme="night"] .auth-shell .form-wrap,
+html[data-msms-theme="system"][data-msms-system-dark="1"] .auth-shell .form-wrap{
+  color:#e9f4f1 !important;
+}
+html[data-msms-theme="dark"] .auth-shell .form-wrap h2,
+html[data-msms-theme="dark"] .auth-shell .form-wrap label,
+html[data-msms-theme="dark"] .auth-shell .form-wrap p,
+html[data-msms-theme="night"] .auth-shell .form-wrap h2,
+html[data-msms-theme="night"] .auth-shell .form-wrap label,
+html[data-msms-theme="night"] .auth-shell .form-wrap p,
+html[data-msms-theme="system"][data-msms-system-dark="1"] .auth-shell .form-wrap h2,
+html[data-msms-theme="system"][data-msms-system-dark="1"] .auth-shell .form-wrap label,
+html[data-msms-theme="system"][data-msms-system-dark="1"] .auth-shell .form-wrap p{
+  color:#e9f4f1 !important;
+  -webkit-text-fill-color:#e9f4f1 !important;
+}
+html[data-msms-theme="dark"] .auth-shell .form-wrap .muted,
+html[data-msms-theme="night"] .auth-shell .form-wrap .muted,
+html[data-msms-theme="system"][data-msms-system-dark="1"] .auth-shell .form-wrap .muted{
+  color:#9ab3b7 !important;
+  -webkit-text-fill-color:#9ab3b7 !important;
+}
+html[data-msms-theme="dark"] .auth-shell input:not([type="checkbox"]),
+html[data-msms-theme="dark"] .auth-shell select,
+html[data-msms-theme="night"] .auth-shell input:not([type="checkbox"]),
+html[data-msms-theme="night"] .auth-shell select,
+html[data-msms-theme="system"][data-msms-system-dark="1"] .auth-shell input:not([type="checkbox"]),
+html[data-msms-theme="system"][data-msms-system-dark="1"] .auth-shell select{
+  background:#101d20 !important;
+  color:#edf8f5 !important;
+  border-color:#38545a !important;
+  color-scheme:dark;
+}
+html[data-msms-theme="dark"] .auth-shell input::placeholder,
+html[data-msms-theme="night"] .auth-shell input::placeholder,
+html[data-msms-theme="system"][data-msms-system-dark="1"] .auth-shell input::placeholder{
+  color:#89a2a7 !important;
+  opacity:1 !important;
+}
+html[data-msms-theme="dark"] .auth-shell select option,
+html[data-msms-theme="night"] .auth-shell select option,
+html[data-msms-theme="system"][data-msms-system-dark="1"] .auth-shell select option{
+  background:#101d20 !important;
+  color:#edf8f5 !important;
+}
+
+/* Verification / recovery blocks were using hard-coded light colors. */
+html[data-msms-theme="dark"] .auth-shell.create-mode #create-form .email-verification-box,
+html[data-msms-theme="night"] .auth-shell.create-mode #create-form .email-verification-box,
+html[data-msms-theme="system"][data-msms-system-dark="1"] .auth-shell.create-mode #create-form .email-verification-box,
+html[data-msms-theme="dark"] .auth-shell.create-mode #create-form .create-recovery-section,
+html[data-msms-theme="night"] .auth-shell.create-mode #create-form .create-recovery-section,
+html[data-msms-theme="system"][data-msms-system-dark="1"] .auth-shell.create-mode #create-form .create-recovery-section{
+  border-color:#30484d !important;
+}
+html[data-msms-theme="dark"] .auth-shell.create-mode .recovery-title,
+html[data-msms-theme="night"] .auth-shell.create-mode .recovery-title,
+html[data-msms-theme="system"][data-msms-system-dark="1"] .auth-shell.create-mode .recovery-title,
+html[data-msms-theme="dark"] .auth-shell.create-mode .email-verification-box strong,
+html[data-msms-theme="night"] .auth-shell.create-mode .email-verification-box strong,
+html[data-msms-theme="system"][data-msms-system-dark="1"] .auth-shell.create-mode .email-verification-box strong{
+  color:#e9f4f1 !important;
+}
+html[data-msms-theme="dark"] .auth-shell.create-mode .email-verification-box small,
+html[data-msms-theme="night"] .auth-shell.create-mode .email-verification-box small,
+html[data-msms-theme="system"][data-msms-system-dark="1"] .auth-shell.create-mode .email-verification-box small{
+  color:#93adb2 !important;
+}
+html[data-msms-theme="dark"] .auth-shell.create-mode .verify-email-button,
+html[data-msms-theme="night"] .auth-shell.create-mode .verify-email-button,
+html[data-msms-theme="system"][data-msms-system-dark="1"] .auth-shell.create-mode .verify-email-button{
+  background:#12312f !important;
+  border-color:#2b6a61 !important;
+  color:#8de4d0 !important;
+}
+html[data-msms-theme="dark"] .auth-shell.create-mode .verify-email-button.verified,
+html[data-msms-theme="night"] .auth-shell.create-mode .verify-email-button.verified,
+html[data-msms-theme="system"][data-msms-system-dark="1"] .auth-shell.create-mode .verify-email-button.verified{
+  background:#12312f !important;
+  color:#8de4d0 !important;
+  border-color:#2b6a61 !important;
+}
+
+/* Mobile card remains a card, but follows the selected theme instead of hard-coded white. */
+@media (max-width:720px){
+  html[data-msms-theme="light"] .auth-shell .form-wrap,
+  html[data-msms-theme="system"][data-msms-system-dark="0"] .auth-shell .form-wrap{
+    background:#fff !important;
+    border-color:#e3ecea !important;
+    box-shadow:0 12px 30px rgba(23,57,64,.12) !important;
+  }
+  html[data-msms-theme="dark"] .auth-shell .form-wrap,
+  html[data-msms-theme="night"] .auth-shell .form-wrap,
+  html[data-msms-theme="system"][data-msms-system-dark="1"] .auth-shell .form-wrap{
+    background:#101a1c !important;
+    border-color:#30484d !important;
+    box-shadow:0 14px 34px rgba(0,0,0,.30) !important;
+  }
+}

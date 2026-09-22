@@ -1,0 +1,63 @@
+/* The Staff page uses the existing #account-footer as its single profile/business card.
+   Any obsolete custom Staff profile card is intentionally removed/hidden. */
+.msms-staff-profile-card{display:none!important}
+/* Staff & Users reference UI — intentionally scoped to the Staff page only. */
+#content .msms-staff-page{font-family:'DM Sans',sans-serif}
+.msms-staff-page .msms-staff-head{margin-bottom:20px}
+.msms-staff-page .msms-staff-toolbar{display:flex;gap:10px;margin-bottom:20px}
+.msms-staff-page .msms-staff-search{flex:1;max-width:360px;border:1px solid #e8eff0;border-radius:8px;padding:12px 14px;background:#fff;color:#193641;outline-color:#0a9a85;font-size:13px}
+.msms-staff-page .msms-staff-refresh{padding:11px 15px;border-radius:8px}
+.msms-staff-page .msms-staff-table-card{background:#fff;border:1px solid #e5edef;border-radius:12px;padding:8px 12px;overflow-x:auto;box-shadow:0 3px 12px rgba(25,54,65,.025)}
+.msms-staff-page .msms-staff-table{min-width:980px}
+.msms-staff-page .msms-staff-table th{height:38px;padding:9px 8px;font-size:10px;letter-spacing:.15px}
+.msms-staff-page .msms-staff-table td{padding:13px 8px;height:64px;vertical-align:middle}
+.msms-staff-page .msms-staff-name{display:flex;align-items:center;gap:11px;min-width:190px}
+.msms-staff-page .msms-staff-avatar{width:34px;height:34px;flex:0 0 34px;border-radius:50%;display:grid;place-items:center;color:#fff;font-size:11px;font-weight:800;background:#e7aa67}
+.msms-staff-page .msms-staff-avatar.manager{background:#4a8fe5}
+.msms-staff-page .msms-staff-avatar.staff{background:#9d78cc}
+.msms-staff-page .msms-staff-avatar.inactive{background:#ef8f96}
+.msms-staff-page .msms-staff-name strong{display:block;font-size:13px;color:#193641}
+.msms-staff-page .msms-staff-name small{display:block;margin-top:3px;color:#82959a;font-size:10px}
+.msms-staff-page .msms-role-badge,.msms-staff-page .msms-status-badge{display:inline-flex;align-items:center;justify-content:center;padding:5px 9px;border-radius:999px;font-size:10px;font-weight:800;white-space:nowrap}
+.msms-staff-page .msms-role-admin{background:#e4f6ef;color:#0b9179}
+.msms-staff-page .msms-role-manager{background:#e7f0ff;color:#2467b5}
+.msms-staff-page .msms-role-staff{background:#fff0df;color:#c87912}
+.msms-staff-page .msms-status-active{background:#e5f7f0;color:#008f76}
+.msms-staff-page .msms-status-inactive{background:#ffeaec;color:#df5964}
+.msms-staff-page .msms-action{background:none;border:0;padding:4px 6px;font-size:11px;font-weight:800;cursor:pointer;white-space:nowrap}
+.msms-staff-page .msms-action.edit{color:#07957d}
+.msms-staff-page .msms-action.deactivate{color:#e0525d}
+.msms-staff-page .msms-action.activate{color:#078e78}
+.msms-staff-page .msms-action:disabled{opacity:.45;cursor:not-allowed}
+.msms-staff-page .msms-action + .msms-action{margin-left:5px}
+.msms-staff-page .msms-staff-profile-card{display:grid;grid-template-columns:190px 1fr 1fr;margin-top:24px;border-radius:12px;overflow:hidden;background:#124b57;color:#fff;box-shadow:0 8px 24px rgba(18,75,87,.12)}
+.msms-staff-page .msms-profile-admin,.msms-staff-page .msms-profile-column{padding:25px 24px}
+.msms-staff-page .msms-profile-admin{border-right:1px solid rgba(255,255,255,.18);display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-start}
+.msms-staff-page .msms-profile-column + .msms-profile-column{border-left:1px solid rgba(255,255,255,.18)}
+.msms-staff-page .msms-profile-title{margin:0 0 17px;font:800 13px 'Plus Jakarta Sans',sans-serif;letter-spacing:.1px}
+.msms-staff-page .msms-profile-avatar{width:72px;height:72px;border-radius:50%;display:grid;place-items:center;background:#f0a95f;color:#fff;font-size:20px;font-weight:800;margin:2px 0 13px}
+.msms-staff-page .msms-profile-admin strong{font:800 16px 'Plus Jakarta Sans',sans-serif}
+.msms-staff-page .msms-profile-admin small{margin-top:5px;color:#c5dfdc;font-size:12px}
+.msms-staff-page .msms-profile-grid{display:grid;grid-template-columns:1fr 1fr;column-gap:28px;row-gap:14px}
+.msms-staff-page .msms-profile-field span{display:block;color:#73cdbd;font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:.45px;margin-bottom:4px}
+.msms-staff-page .msms-profile-field strong{display:block;color:#fff;font-size:12px;line-height:1.35;word-break:break-word}
+.msms-staff-page .msms-profile-empty{color:#9bc5c0!important;font-weight:600!important}
+.msms-staff-page .msms-staff-empty{padding:45px 20px;text-align:center;color:#7d9297;font-size:12px}
+.msms-staff-page .msms-staff-error{padding:28px;border:1px solid #f0d9dc;border-radius:12px;background:#fff8f8;color:#9f4e57}
+.msms-staff-page .msms-staff-error strong,.msms-staff-page .msms-staff-error span{display:block}
+.msms-staff-page .msms-staff-error span{margin-top:5px;font-size:12px}
+.msms-staff-form .msms-form-section{border:1px solid #e5eeec;border-radius:11px;padding:15px;margin-top:14px;background:#fbfdfc}
+.msms-staff-form .msms-form-section:first-child{margin-top:0}
+.msms-staff-form .msms-form-section h3{margin:0 0 11px;font:800 13px 'Plus Jakarta Sans',sans-serif;color:#193f46}
+.msms-staff-form .msms-form-note{margin:0 0 12px;color:#71878b;font-size:11px;line-height:1.45}
+.msms-staff-form .msms-perm-tools{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:9px}
+.msms-staff-form .msms-perm-tools small{color:#74898d;font-size:10px}
+.msms-staff-form .msms-perm-button{background:none;color:#0a9a85;border:0;font-size:10px;font-weight:800;padding:4px;cursor:pointer}
+.msms-staff-form .msms-permissions{display:grid;grid-template-columns:1fr 1fr;gap:7px}
+.msms-staff-form .msms-permission{display:flex!important;align-items:center;justify-content:space-between;gap:10px;margin:0!important;padding:10px 11px;border:1px solid #e7efed;border-radius:8px;background:#fff;color:#476168;font-size:11px!important;font-weight:700!important;cursor:pointer}
+.msms-staff-form .msms-permission input{width:17px!important;height:17px!important;margin:0!important;accent-color:#0a9a85}
+.msms-staff-form .msms-permission.disabled{opacity:.55;cursor:not-allowed}
+.msms-staff-form .msms-security-note{padding:9px 11px;border-radius:8px;background:#eef9f6;color:#54756f;font-size:10px;line-height:1.45;margin-top:9px}
+@media(max-width:1050px){.msms-staff-page .msms-staff-profile-card{grid-template-columns:1fr 1fr}.msms-staff-page .msms-profile-admin{grid-column:1/-1;border-right:0;border-bottom:1px solid rgba(255,255,255,.18);flex-direction:row;align-items:center;gap:14px}.msms-staff-page .msms-profile-avatar{margin:0}.msms-staff-page .msms-profile-admin small{margin-top:2px}}
+@media(max-width:700px){.msms-staff-page .page-head{gap:12px;align-items:flex-start}.msms-staff-page .page-head .primary{white-space:nowrap}.msms-staff-profile-card{grid-template-columns:1fr!important}.msms-staff-page .msms-profile-admin{grid-column:auto}.msms-staff-page .msms-profile-column + .msms-profile-column{border-left:0;border-top:1px solid rgba(255,255,255,.18)}.msms-staff-page .msms-profile-grid{grid-template-columns:1fr 1fr}.msms-staff-form .msms-permissions{grid-template-columns:1fr}}
+@media(max-width:480px){.msms-staff-page .msms-profile-grid{grid-template-columns:1fr}.msms-staff-page .msms-staff-head{flex-direction:column}.msms-staff-page .msms-staff-head .primary{width:100%}}

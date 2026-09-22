@@ -1,0 +1,246 @@
+/* Requested UI restoration: formatting and wide responsive behavior only. */
+#account-modal .account-card{
+  box-sizing:border-box;
+  width:min(720px,calc(100vw - 32px));
+  max-width:720px;
+  max-height:calc(100dvh - 28px);
+  overflow:auto;
+  padding:26px 28px 22px;
+  border:1px solid #e2ecea;
+  border-radius:16px;
+  background:#fff;
+  box-shadow:0 24px 80px rgba(15,55,60,.20);
+}
+#account-modal .account-card h2{
+  margin:0 0 6px;
+  color:#173f4b;
+  font:700 21px/1.25 'Plus Jakarta Sans',sans-serif;
+}
+#account-modal .account-card>p{
+  margin:0 0 18px;
+  color:#71868c;
+  font-size:12px;
+  line-height:1.55;
+}
+#account-modal .account-section{
+  margin:16px 0 0;
+  padding:17px 18px;
+  border:1px solid #e1ecea;
+  border-radius:13px;
+  background:linear-gradient(180deg,#fff 0%,#fbfdfd 100%);
+  box-shadow:0 6px 20px rgba(25,62,69,.045);
+}
+#account-modal .account-section:first-child{margin-top:0}
+#account-modal .account-section h3{
+  margin:0 0 5px;
+  color:#173f4b;
+  font:700 13px/1.35 'Plus Jakarta Sans',sans-serif;
+}
+#account-modal .account-section>p{
+  margin:0 0 13px;
+  color:#7a9098;
+  font-size:11px;
+  line-height:1.55;
+}
+#account-modal .form-grid{
+  display:grid!important;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:13px 16px;
+  width:100%;
+  align-items:start;
+}
+#account-modal .form-grid label{
+  display:flex!important;
+  flex-direction:column!important;
+  align-items:stretch!important;
+  gap:6px;
+  min-width:0;
+  margin:0!important;
+  color:#35545d;
+  font-size:11px;
+  font-weight:700;
+  line-height:1.3;
+}
+#account-modal .form-grid label.check{
+  flex-direction:row!important;
+  align-items:center!important;
+  gap:8px;
+  min-height:42px;
+}
+#account-modal .form-grid input:not([type=checkbox]),
+#account-modal .form-grid select,
+#account-modal .form-grid textarea{
+  box-sizing:border-box;
+  width:100%!important;
+  min-width:0;
+  min-height:43px;
+  margin:0!important;
+  padding:10px 12px!important;
+  border:1px solid #d8e7e5!important;
+  border-radius:9px!important;
+  background:#fff!important;
+  color:#173940;
+  font:500 12px 'DM Sans',sans-serif;
+  outline:none;
+}
+#account-modal .form-grid textarea{min-height:82px;resize:vertical}
+#account-modal .form-grid input:not([type=checkbox]):focus,
+#account-modal .form-grid select:focus,
+#account-modal .form-grid textarea:focus{
+  border-color:#0a9a85!important;
+  box-shadow:0 0 0 3px rgba(10,154,133,.09)!important;
+}
+#account-modal .form-grid input[readonly],
+#account-modal .form-grid input:disabled{
+  background:#f3f8f7!important;
+  color:#657d82;
+}
+#account-modal .account-section .option-row{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:16px;
+  min-width:0;
+  padding:12px 0;
+  border-bottom:1px solid #edf2f1;
+  color:#4e6971;
+  font-size:11px;
+}
+#account-modal .account-section .option-row:last-child{border-bottom:0}
+#account-modal .account-section .option-row strong{color:#294b54;font-size:12px}
+#account-modal .account-section .option-row small{display:block;margin-top:4px;color:#81949a;font-size:10px;line-height:1.45}
+#account-modal .activity-list{display:grid;gap:2px}
+#account-modal .activity-item{
+  position:relative;
+  margin:0;
+  padding:10px 0 12px 19px;
+  border-left:1px solid #dbe8e6;
+  color:#35545d;
+  font-size:11px;
+}
+#account-modal .activity-item:before{
+  content:'';
+  position:absolute;
+  left:-4px;
+  top:13px;
+  width:7px;
+  height:7px;
+  border-radius:50%;
+  background:#0a9a85;
+}
+#account-modal .activity-item strong{font-size:11px;color:#294b54}
+#account-modal .activity-item small{display:block;margin-top:4px;color:#81949a;font-size:10px}
+#account-modal .support-link{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:12px;
+  width:100%;
+  box-sizing:border-box;
+  margin:7px 0 0;
+  padding:11px 12px;
+  border:1px solid #e0ecea;
+  border-radius:9px;
+  background:#f7fcfa;
+  color:#0a806f;
+  text-decoration:none;
+  font-size:11px;
+  font-weight:700;
+}
+#account-modal .support-link:hover{background:#edf9f5;border-color:#cce8e1}
+#account-modal .upload-label{
+  display:inline-flex!important;
+  align-items:center;
+  justify-content:center;
+  width:auto;
+  min-height:36px;
+  box-sizing:border-box;
+  padding:8px 12px;
+  border:1px solid #cfe7e2;
+  border-radius:8px;
+  background:#f4fbf8;
+  color:#0a806f;
+  font-size:11px;
+  font-weight:700;
+  cursor:pointer;
+}
+#account-modal .upload-label input{display:none!important}
+#account-modal .modal-actions{
+  display:flex!important;
+  align-items:center;
+  justify-content:flex-end;
+  gap:9px;
+  flex-wrap:wrap;
+  margin-top:20px;
+}
+#account-modal .modal-actions button{min-height:40px}
+#account-modal .inventory-edit-card,
+#account-modal .msms-add-card{max-width:980px}
+#account-modal .inventory-edit-card .form-grid{
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:13px 15px;
+}
+#account-modal .inventory-edit-card .form-grid label:last-child{
+  grid-column:1/-1;
+}
+#account-modal .inventory-edit-card .form-grid label:has(#edit-description){
+  grid-column:1/-1;
+}
+#account-modal .inventory-edit-card .form-grid #edit-description{min-height:90px}
+#account-modal .inventory-edit-card .inventory-edit-heading{
+  display:flex;
+  align-items:flex-start;
+  gap:10px;
+  margin-bottom:14px;
+}
+#account-modal .inventory-edit-card .inventory-edit-heading .edit-kicker{
+  display:block;
+  margin-bottom:4px;
+  color:#0a9a85;
+  font-size:9px;
+  font-weight:800;
+  letter-spacing:.14em;
+  text-transform:uppercase;
+}
+#account-modal .inventory-edit-card .inventory-edit-note{
+  margin:0 0 15px;
+  padding:10px 12px;
+  border:1px solid #e0ecea;
+  border-radius:9px;
+  background:#f7fcfa;
+  color:#71868c;
+  font-size:10px;
+  line-height:1.45;
+}
+@media (max-width:980px){
+  #account-modal .inventory-edit-card .form-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:720px){
+  #account-modal{padding:9px!important}
+  #account-modal .account-card{
+    width:calc(100vw - 18px);
+    max-width:none;
+    max-height:calc(100dvh - 18px);
+    padding:19px 16px 15px;
+    border-radius:14px;
+  }
+  #account-modal .account-card h2{font-size:18px}
+  #account-modal .account-section{padding:14px;border-radius:12px}
+  #account-modal .form-grid,
+  #account-modal .inventory-edit-card .form-grid{grid-template-columns:1fr!important;gap:11px}
+  #account-modal .form-grid label:last-child,
+  #account-modal .inventory-edit-card .form-grid label:has(#edit-description){grid-column:auto}
+  #account-modal .form-grid input:not([type=checkbox]),
+  #account-modal .form-grid select,
+  #account-modal .form-grid textarea{font-size:16px;min-height:46px}
+  #account-modal .modal-actions{justify-content:stretch}
+  #account-modal .modal-actions button{flex:1 1 140px}
+  #account-modal .account-section .option-row{align-items:flex-start}
+}
+@media (max-width:430px){
+  #account-modal .account-card{padding:16px 12px 13px}
+  #account-modal .account-section{padding:12px}
+  #account-modal .account-section .option-row{flex-direction:column;align-items:stretch;gap:8px}
+  #account-modal .upload-label{width:100%}
+  #account-modal .modal-actions button{width:100%;flex-basis:100%}
+}

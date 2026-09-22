@@ -1,0 +1,1006 @@
+/* MSMS V17 - preserve desktop dashboard, improve tablet/mobile only */
+#app .workspace{min-width:0;min-height:100vh;display:flex;flex-direction:column}
+#app .workspace>.content{flex:0 0 auto;min-width:0}
+#account-footer{flex-shrink:0;min-width:0}
+
+/* Desktop/laptop/large screens: keep the original dashboard exactly as the legacy view. */
+@media (min-width:1025px){
+  #app .sidebar{width:249px!important;transform:none!important}
+  #app .workspace{margin-left:249px!important;width:calc(100% - 249px)!important}
+  #app .workspace>header{height:83px!important;padding:0 34px!important}
+  #app .content{padding:26px 34px 50px!important;max-width:1600px!important}
+  #app .dashboard-page>.dashboard-welcome,
+  #app .dashboard-page>.dashboard-stat-cards,
+  #app .dashboard-page>.dashboard-outstanding,
+  #app .dashboard-page>.dashboard-actions-section,
+  #app .dashboard-page>.dashboard-profile-card,
+  #app .dashboard-page>.dashboard-stock-card{display:none!important}
+  #app .dashboard-page>.overview-head{display:flex!important}
+  #account-footer{margin-left:34px!important;margin-right:34px!important;margin-bottom:28px!important}
+}
+
+/* Tablet: compact navigation, but preserve useful side-by-side content. */
+@media (min-width:601px) and (max-width:1024px){
+  #app .sidebar{transform:translateX(-105%)!important;width:min(82vw,310px)!important;z-index:50!important}
+  #app .sidebar.open{transform:translateX(0)!important}
+  #app .workspace{margin-left:0!important;width:100%!important}
+  #app .workspace>header{height:70px!important;padding:0 16px!important;gap:10px!important;position:sticky;top:0;z-index:20}
+  #app .menu{display:grid!important;place-items:center;flex:0 0 36px;width:36px;height:36px}
+  #app .breadcrumbs{min-width:0;flex:1 1 auto}
+  #app .breadcrumbs h1{font-size:16px!important;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  #app .header-actions{flex:0 0 auto;display:flex!important;align-items:center;gap:8px!important}
+  #app .header-actions .icon-btn{flex:0 0 36px;width:36px;height:36px}
+  #app .profile{flex:0 0 auto}
+  #app .content{padding:18px 16px 30px!important}
+  #app .dashboard-stat-cards{grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:9px!important}
+  #app .dashboard-quick-actions{grid-template-columns:repeat(4,minmax(0,1fr))!important}
+  #app .dashboard-profile-main{grid-template-columns:56px repeat(3,minmax(0,1fr))!important}
+  #account-footer{margin:0 16px 18px!important}
+}
+
+/* Phones / iPhones: 2-column information layout, never a long one-column stack. */
+@media (max-width:600px){
+  #app .workspace{margin-left:0!important;width:100%!important}
+  #app .workspace>header{height:66px!important;padding:0 8px!important;gap:5px!important;display:flex!important;position:sticky;top:0;z-index:30}
+  #app .menu{display:grid!important;place-items:center;flex:0 0 30px!important;width:30px!important;height:30px!important;min-width:30px!important;min-height:30px!important;font-size:18px!important}
+  #app .breadcrumbs{min-width:0!important;flex:1 1 auto!important;overflow:hidden!important}
+  #app .breadcrumbs>span{display:none!important}
+  #app .breadcrumbs h1{font-size:10.5px!important;line-height:1.22!important;margin:0!important;white-space:normal!important;display:-webkit-box!important;-webkit-box-orient:vertical!important;-webkit-line-clamp:2!important;overflow:hidden!important;overflow-wrap:anywhere!important}
+  #app .header-actions{display:flex!important;align-items:center!important;justify-content:flex-end!important;gap:4px!important;flex:0 0 auto!important;min-width:0!important}
+  #app .header-actions .icon-btn,
+  #app .header-actions .global-search-button,
+  #app .header-actions .notification{display:grid!important;place-items:center!important;flex:0 0 30px!important;width:30px!important;min-width:30px!important;height:30px!important;min-height:30px!important;padding:0!important;margin:0!important;border-radius:8px!important;line-height:1!important;position:relative!important;font-size:17px!important}
+  #app .header-actions .global-search-button{font-size:0!important}
+  #app .header-actions .global-search-button::before{content:'⌕';font-size:20px;line-height:1;display:block}
+  #app .header-actions .notification{font-size:16px!important}
+  #app .profile{display:grid!important;place-items:center!important;flex:0 0 30px!important;width:30px!important;min-width:30px!important;height:30px!important;padding:0!important;border:0!important;margin:0!important}
+  #app .profile>div.profile-avatar,#app .profile-avatar{width:30px!important;height:30px!important;min-width:30px!important}
+  #app .profile-name,#app .profile>span:not(.profile-more),#app .profile>b{display:none!important}
+  #app .profile-more{display:none!important}
+
+  #app .content{padding:11px 10px 24px!important;max-width:none!important}
+  #app .dashboard-page{gap:10px!important;width:100%!important}
+  #app .dashboard-welcome{display:flex!important;align-items:center!important;justify-content:space-between!important;gap:8px!important;padding:10px!important;min-width:0!important}
+  #app .dashboard-welcome>div{min-width:0!important;flex:1 1 auto!important}
+  #app .dashboard-welcome strong{font-size:11px!important;line-height:1.25!important;display:block!important;white-space:normal!important;overflow-wrap:anywhere!important}
+  #app .dashboard-welcome small{font-size:8px!important;line-height:1.3!important;display:block!important;white-space:normal!important}
+  #app .dashboard-welcome button{flex:0 0 29px!important;width:29px!important;height:29px!important;min-width:29px!important;min-height:29px!important}
+
+  #app .overview-head{margin:0!important}
+  #app .overview-head h2{font-size:18px!important;line-height:1.2!important}
+  #app .overview-head p{font-size:9px!important;line-height:1.35!important}
+
+  /* Today's sales / returns / net sales / stock value remain side-by-side. */
+  #app .dashboard-stat-cards{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:7px!important;width:100%!important}
+  #app .dashboard-stat-cards .card{min-width:0!important;min-height:108px!important;padding:10px!important}
+  #app .dashboard-stat-cards .card-top{font-size:9px!important;line-height:1.2!important;gap:5px!important}
+  #app .dashboard-stat-cards .card-icon{width:27px!important;height:27px!important;min-width:27px!important;font-size:13px!important}
+  #app .dashboard-stat-cards .amount{font-size:17px!important;margin:8px 0 4px!important;white-space:nowrap!important}
+  #app .dashboard-stat-cards .trend{font-size:8.5px!important;line-height:1.25!important}
+
+  /* Outstanding dues: its two amounts stay in one row. */
+  #app .dashboard-outstanding{padding:11px!important}
+  #app .dashboard-outstanding h3{font-size:12px!important}
+  #app .dashboard-outstanding p{font-size:8px!important}
+  #app .dashboard-dues{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:6px!important}
+  #app .dashboard-dues div{min-width:0!important;padding:7px!important}
+  #app .dashboard-dues span{font-size:8px!important}
+  #app .dashboard-dues strong{font-size:10px!important;white-space:nowrap!important}
+
+  /* Quick actions: 2 x 2 instead of a vertical list. */
+  #app .dashboard-actions-section h3{font-size:13px!important}
+  #app .dashboard-quick-actions{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:6px!important}
+  #app .dashboard-quick-action{min-width:0!important;min-height:44px!important;padding:6px 5px!important;gap:5px!important}
+  #app .dashboard-quick-action span{width:20px!important;height:20px!important;min-width:20px!important}
+  #app .dashboard-quick-action strong{font-size:8.5px!important;line-height:1.15!important;overflow-wrap:anywhere!important}
+  #app .dashboard-new-sale{width:100%!important;margin-top:6px!important}
+
+  /* Shop & User Profile becomes a clear two-section information footer. */
+  #app .dashboard-profile-card{padding:12px!important;overflow:visible!important}
+  #app .dashboard-profile-head{display:flex!important;align-items:center!important;gap:7px!important;margin-bottom:10px!important}
+  #app .dashboard-profile-head>div{min-width:0!important;flex:1 1 auto!important}
+  #app .dashboard-profile-head h3{font-size:13px!important}
+  #app .dashboard-profile-head p{font-size:8px!important}
+  #app .profile-card-menu{display:grid!important;place-items:center!important;flex:0 0 30px!important;width:30px!important;height:30px!important;min-width:30px!important;min-height:30px!important;padding:0!important}
+  #app .dashboard-profile-main{display:grid!important;grid-template-columns:46px repeat(2,minmax(0,1fr))!important;gap:8px!important;align-items:start!important}
+  #app .dashboard-profile-avatar{width:46px!important;height:46px!important;min-width:46px!important;border-radius:50%!important;overflow:hidden!important}
+  #app .dashboard-profile-avatar img{width:100%!important;height:100%!important;object-fit:cover!important;display:block!important}
+  #app .dashboard-profile-info{min-width:0!important;display:grid!important;gap:3px!important}
+  #app .dashboard-profile-info small,.dashboard-profile-bottom small{font-size:7.5px!important;line-height:1.2!important;overflow-wrap:anywhere!important}
+  #app .dashboard-profile-info strong,.dashboard-profile-bottom strong{font-size:9px!important;line-height:1.25!important;overflow-wrap:anywhere!important;word-break:break-word!important}
+  #app .dashboard-profile-bottom{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:8px!important;margin-top:10px!important;padding-top:10px!important;border-top:1px solid rgba(255,255,255,.18)!important}
+  #app .dashboard-profile-popover{right:7px!important;top:45px!important;width:min(240px,calc(100vw - 30px))!important;max-width:calc(100vw - 30px)!important;z-index:100!important}
+  #app .dashboard-profile-popover button{min-width:0!important;white-space:normal!important;text-align:left!important}
+
+  /* Stock alert rows remain readable and side-by-side in their own row. */
+  #app .dashboard-stock-card{padding:11px!important}
+  #app .dashboard-stock-row{display:grid!important;grid-template-columns:26px minmax(0,1fr) auto!important;align-items:center!important;gap:7px!important;padding:7px 0!important}
+  #app .dashboard-stock-icon{width:26px!important;height:26px!important;min-width:26px!important}
+  #app .dashboard-stock-row strong{font-size:9px!important;overflow-wrap:anywhere!important}
+  #app .dashboard-stock-row small{font-size:7.5px!important}
+
+  /* Detailed account footer: administrator separate from business details, both compact. */
+  #account-footer{margin:0 10px 12px!important;padding:12px!important;border-radius:10px!important;display:grid!important;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr)!important;gap:10px!important;text-align:left!important;line-height:1.35!important}
+  #account-footer .footer-admin,#account-footer .footer-business{min-width:0!important}
+  #account-footer .footer-admin{padding-right:9px!important;border-right:1px solid rgba(255,255,255,.18)!important}
+  #account-footer .footer-admin .footer-avatar{width:42px!important;height:42px!important}
+  #account-footer .footer-admin strong{font-size:10px!important;overflow-wrap:anywhere!important}
+  #account-footer .footer-admin small{font-size:7.5px!important}
+  #account-footer .footer-business{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:7px!important}
+  #account-footer .footer-field{min-width:0!important}
+  #account-footer .footer-field span{display:block!important;color:#9bc8bf!important;font-size:6.8px!important;text-transform:uppercase!important;letter-spacing:.45px!important}
+  #account-footer .footer-field strong{display:block!important;margin-top:2px!important;color:#fff!important;font-size:7.8px!important;overflow-wrap:anywhere!important;word-break:break-word!important}
+  #account-footer .footer-bottom{grid-column:1/-1!important;border-top:1px solid rgba(255,255,255,.18)!important;padding-top:7px!important;margin-top:1px!important;display:flex!important;justify-content:space-between!important;gap:7px!important;flex-wrap:wrap!important;font-size:7px!important;color:#cce4df!important}
+}
+
+@media (max-width:380px){
+  #app .workspace>header{padding:0 6px!important}
+  #app .breadcrumbs h1{font-size:9.5px!important}
+  #app .header-actions{gap:2px!important}
+  #app .header-actions .icon-btn,#app .header-actions .global-search-button,#app .header-actions .notification{width:28px!important;min-width:28px!important;height:28px!important;min-height:28px!important}
+  #app .profile,#app .profile-avatar,#app .profile>div.profile-avatar{width:28px!important;min-width:28px!important;height:28px!important}
+  #app .dashboard-welcome strong{font-size:10px!important}
+  #app .dashboard-stat-cards .card{min-height:100px!important;padding:9px!important}
+  #app .dashboard-stat-cards .amount{font-size:16px!important}
+  #app .dashboard-profile-main{grid-template-columns:42px repeat(2,minmax(0,1fr))!important}
+  #app .dashboard-profile-avatar{width:42px!important;height:42px!important;min-width:42px!important}
+  #account-footer{grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr)!important;padding:10px!important}
+  #account-footer .footer-business{gap:5px!important}
+  #account-footer .footer-field strong{font-size:7.2px!important}
+}
+
+/* ========================= MSMS V18 FOOTER =========================
+   The dashboard itself remains unchanged. Only the account footer is
+   restructured so every field stays readable on phone/iPhone/tablet.
+*/
+#account-footer.detailed-account-footer{
+  box-sizing:border-box!important;
+  width:auto!important;
+  min-width:0!important;
+  margin-top:24px!important;
+  padding:22px 24px 0!important;
+  background:#0f5f6b!important;
+  color:#eaf8f5!important;
+  border-radius:12px!important;
+  display:grid!important;
+  grid-template-columns:minmax(190px,.75fr) minmax(0,1.55fr) minmax(0,1.2fr)!important;
+  gap:0!important;
+  overflow:hidden!important;
+  align-items:stretch!important;
+}
+#account-footer.detailed-account-footer .footer-section{
+  min-width:0!important;
+  padding:0 22px 22px!important;
+}
+#account-footer.detailed-account-footer .footer-section:first-child{padding-left:0!important}
+#account-footer.detailed-account-footer .footer-section:last-of-type{padding-right:0!important}
+#account-footer.detailed-account-footer .footer-section + .footer-section{
+  border-left:1px solid rgba(225,255,250,.22)!important;
+}
+#account-footer.detailed-account-footer .footer-section-title{
+  display:block!important;
+  margin:0 0 14px!important;
+  color:#a8e1d8!important;
+  font-size:11px!important;
+  font-weight:800!important;
+  letter-spacing:1.15px!important;
+  text-transform:uppercase!important;
+}
+#account-footer.detailed-account-footer .footer-admin-person{
+  display:flex!important;
+  align-items:center!important;
+  gap:13px!important;
+  min-width:0!important;
+}
+#account-footer.detailed-account-footer .footer-avatar{
+  width:64px!important;
+  height:64px!important;
+  min-width:64px!important;
+  border-radius:50%!important;
+  overflow:hidden!important;
+  display:grid!important;
+  place-items:center!important;
+  background:rgba(255,255,255,.13)!important;
+  border:2px solid rgba(255,255,255,.24)!important;
+}
+#account-footer.detailed-account-footer .footer-avatar img{
+  width:100%!important;
+  height:100%!important;
+  object-fit:cover!important;
+  display:block!important;
+}
+#account-footer.detailed-account-footer .footer-initials{
+  font-size:19px!important;
+  font-weight:800!important;
+  color:#fff!important;
+}
+#account-footer.detailed-account-footer .footer-admin-name{
+  min-width:0!important;
+}
+#account-footer.detailed-account-footer .footer-admin-name strong{
+  display:block!important;
+  color:#fff!important;
+  font-size:14px!important;
+  line-height:1.3!important;
+  overflow-wrap:anywhere!important;
+  word-break:break-word!important;
+}
+#account-footer.detailed-account-footer .footer-admin-name small{
+  display:block!important;
+  margin-top:4px!important;
+  color:#bfe1dc!important;
+  font-size:10px!important;
+}
+#account-footer.detailed-account-footer .footer-fields-grid{
+  display:grid!important;
+  grid-template-columns:repeat(2,minmax(0,1fr))!important;
+  gap:12px 18px!important;
+  min-width:0!important;
+}
+#account-footer.detailed-account-footer .footer-field{
+  min-width:0!important;
+}
+#account-footer.detailed-account-footer .footer-field span{
+  display:block!important;
+  margin:0!important;
+  color:#9dd3cb!important;
+  font-size:8.5px!important;
+  line-height:1.25!important;
+  letter-spacing:.7px!important;
+  text-transform:uppercase!important;
+}
+#account-footer.detailed-account-footer .footer-field strong{
+  display:block!important;
+  margin-top:4px!important;
+  color:#fff!important;
+  font-size:11px!important;
+  font-weight:700!important;
+  line-height:1.35!important;
+  overflow-wrap:anywhere!important;
+  word-break:break-word!important;
+}
+#account-footer.detailed-account-footer .footer-bottom{
+  grid-column:1/-1!important;
+  min-width:0!important;
+  margin:0!important;
+  padding:13px 0 14px!important;
+  border-top:1px solid rgba(225,255,250,.22)!important;
+  display:flex!important;
+  justify-content:space-between!important;
+  align-items:center!important;
+  gap:12px!important;
+  flex-wrap:wrap!important;
+  color:#c8e6e1!important;
+  font-size:9px!important;
+  line-height:1.4!important;
+}
+#account-footer.detailed-account-footer .footer-bottom span:last-child{
+  margin-left:auto!important;
+  white-space:nowrap!important;
+  font-weight:700!important;
+}
+
+/* Tablet: three clearly separated areas without squeezing all information. */
+@media (min-width:601px) and (max-width:1024px){
+  #account-footer.detailed-account-footer{
+    margin:24px 16px 18px!important;
+    padding:20px 18px 0!important;
+    grid-template-columns:minmax(125px,.7fr) minmax(0,1.45fr) minmax(0,1.15fr)!important;
+  }
+  #account-footer.detailed-account-footer .footer-section{padding:0 14px 20px!important}
+  #account-footer.detailed-account-footer .footer-section:first-child{padding-left:0!important}
+  #account-footer.detailed-account-footer .footer-section:last-of-type{padding-right:0!important}
+  #account-footer.detailed-account-footer .footer-fields-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:10px 11px!important}
+  #account-footer.detailed-account-footer .footer-avatar{width:54px!important;height:54px!important;min-width:54px!important}
+  #account-footer.detailed-account-footer .footer-admin-name strong{font-size:11px!important}
+  #account-footer.detailed-account-footer .footer-admin-name small{font-size:8px!important}
+  #account-footer.detailed-account-footer .footer-field span{font-size:7px!important}
+  #account-footer.detailed-account-footer .footer-field strong{font-size:9px!important}
+  #account-footer.detailed-account-footer .footer-bottom{font-size:8px!important}
+}
+
+/* Phone + iPhone: every section is separate and complete; fields use two
+   readable columns instead of being forced into a single long column. */
+@media (max-width:600px){
+  #account-footer.detailed-account-footer{
+    width:calc(100% - 20px)!important;
+    margin:22px 10px 12px!important;
+    padding:14px 13px 0!important;
+    display:grid!important;
+    grid-template-columns:minmax(0,1fr)!important;
+    gap:0!important;
+    border-radius:11px!important;
+  }
+  #account-footer.detailed-account-footer .footer-section{
+    width:100%!important;
+    padding:0 0 15px!important;
+    min-width:0!important;
+  }
+  #account-footer.detailed-account-footer .footer-section + .footer-section{
+    border-left:0!important;
+    border-top:1px solid rgba(225,255,250,.22)!important;
+    padding-top:14px!important;
+  }
+  #account-footer.detailed-account-footer .footer-section-title{
+    margin-bottom:10px!important;
+    font-size:9px!important;
+    letter-spacing:.9px!important;
+  }
+  #account-footer.detailed-account-footer .footer-admin-person{gap:10px!important}
+  #account-footer.detailed-account-footer .footer-avatar{
+    width:48px!important;
+    height:48px!important;
+    min-width:48px!important;
+  }
+  #account-footer.detailed-account-footer .footer-initials{font-size:15px!important}
+  #account-footer.detailed-account-footer .footer-admin-name strong{font-size:11px!important;line-height:1.25!important}
+  #account-footer.detailed-account-footer .footer-admin-name small{font-size:8px!important;margin-top:3px!important}
+  #account-footer.detailed-account-footer .footer-fields-grid{
+    grid-template-columns:repeat(2,minmax(0,1fr))!important;
+    gap:9px 12px!important;
+  }
+  #account-footer.detailed-account-footer .footer-field span{font-size:6.9px!important;letter-spacing:.45px!important;line-height:1.25!important}
+  #account-footer.detailed-account-footer .footer-field strong{font-size:9px!important;line-height:1.3!important;margin-top:3px!important}
+  #account-footer.detailed-account-footer .footer-bottom{
+    padding:10px 0 11px!important;
+    font-size:7px!important;
+    line-height:1.35!important;
+  }
+  #account-footer.detailed-account-footer .footer-bottom span:last-child{margin-left:0!important}
+}
+
+/* Very narrow phones: still keep two information columns, but allow long
+   values (email/address/licence) to wrap instead of overflowing. */
+@media (max-width:380px){
+  #account-footer.detailed-account-footer{width:calc(100% - 14px)!important;margin-left:7px!important;margin-right:7px!important;padding-left:10px!important;padding-right:10px!important}
+  #account-footer.detailed-account-footer .footer-fields-grid{gap:8px 9px!important}
+  #account-footer.detailed-account-footer .footer-field span{font-size:6.3px!important}
+  #account-footer.detailed-account-footer .footer-field strong{font-size:8.3px!important}
+  #account-footer.detailed-account-footer .footer-bottom{font-size:6.5px!important}
+}
+
+/* ========================= MSMS V19 MOBILE/TABLET HARD FIX =========================
+   Desktop (>=1025px) intentionally untouched. These rules only repair the
+   compact dashboard where legacy/global CSS was collapsing the cards and
+   crowding the header/footer.
+*/
+@media (max-width:1024px){
+  #app .workspace{display:flex!important;flex-direction:column!important;min-height:100vh!important;min-width:0!important;margin-left:0!important;width:100%!important}
+  #app .workspace>.content{flex:0 0 auto!important;min-width:0!important;width:100%!important;box-sizing:border-box!important;overflow:visible!important}
+  #app .workspace>#account-footer{flex:0 0 auto!important;box-sizing:border-box!important;position:static!important;overflow:visible!important}
+
+  /* Header: one menu, one search, one profile. Never allow the controls to
+     sit on top of the greeting/store name. */
+  #app .workspace>header{box-sizing:border-box!important;width:100%!important;min-width:0!important;display:flex!important;align-items:center!important;gap:8px!important;overflow:visible!important}
+  #app .workspace>header .menu{flex:0 0 34px!important;width:34px!important;min-width:34px!important;height:34px!important}
+  #app .workspace>header .breadcrumbs{min-width:0!important;flex:1 1 auto!important;overflow:hidden!important}
+  #app .workspace>header .breadcrumbs h1{min-width:0!important;max-width:100%!important;overflow:hidden!important;text-overflow:ellipsis!important;white-space:nowrap!important}
+  #app .workspace>header .header-actions{flex:0 0 auto!important;display:flex!important;align-items:center!important;gap:7px!important;min-width:0!important;margin-left:auto!important}
+  #app .workspace>header .header-actions .icon-btn{flex:0 0 36px!important;width:36px!important;min-width:36px!important;height:36px!important;min-height:36px!important;box-sizing:border-box!important}
+  #app .workspace>header .header-actions .profile{flex:0 0 auto!important;min-width:36px!important;width:auto!important;box-sizing:border-box!important}
+
+  /* Four dashboard KPIs: four across on tablet, two across on phone. */
+  #app .dashboard-page .dashboard-stat-cards,
+  #app .dashboard-page .dashboard-stat-cards.cards{
+    display:grid!important;
+    width:100%!important;
+    min-width:0!important;
+    grid-template-columns:repeat(4,minmax(0,1fr))!important;
+    gap:10px!important;
+    align-items:stretch!important;
+  }
+  #app .dashboard-page .dashboard-stat-cards>.card{
+    display:block!important;
+    width:auto!important;
+    min-width:0!important;
+    max-width:none!important;
+    box-sizing:border-box!important;
+  }
+
+  #app .dashboard-page .dashboard-actions-section,
+  #app .dashboard-page .dashboard-outstanding,
+  #app .dashboard-page .dashboard-profile-card,
+  #app .dashboard-page .dashboard-stock-card{min-width:0!important;width:100%!important;box-sizing:border-box!important;overflow:visible!important}
+
+  /* Never clip long footer/profile values. */
+  #app .dashboard-page,
+  #app .dashboard-page>*{min-width:0!important;max-width:100%!important}
+}
+
+@media (max-width:700px){
+  #app .workspace>header{height:62px!important;padding:0 7px!important;gap:5px!important}
+  #app .workspace>header .menu{flex-basis:30px!important;width:30px!important;min-width:30px!important;height:30px!important;font-size:18px!important}
+  #app .workspace>header .breadcrumbs h1{font-size:10px!important;line-height:1.2!important;white-space:nowrap!important}
+  #app .workspace>header .breadcrumbs>span{display:none!important}
+  #app .workspace>header .header-actions{gap:4px!important}
+  /* Keep exactly one search control on compact screens. */
+  #app .workspace>header .header-actions .notification{display:none!important}
+  #app .workspace>header .header-actions .icon-btn:first-child,
+  #app .workspace>header .header-actions .global-search-button{display:grid!important;place-items:center!important;flex:0 0 30px!important;width:30px!important;min-width:30px!important;height:30px!important;padding:0!important;margin:0!important;font-size:18px!important;position:relative!important}
+  #app .workspace>header .header-actions .global-search-button::before{content:'⌕'!important;font-size:20px!important;line-height:1!important}
+  #app .workspace>header .header-actions .global-search-button{font-size:0!important}
+  #app .workspace>header .header-actions .profile{flex:0 0 30px!important;width:30px!important;min-width:30px!important;height:30px!important;padding:0!important;border:0!important;gap:0!important}
+  #app .workspace>header .header-actions .profile>div.profile-avatar,
+  #app .workspace>header .header-actions .profile-avatar{width:30px!important;height:30px!important;min-width:30px!important;padding:0!important;box-sizing:border-box!important}
+  #app .workspace>header .header-actions .profile-name,
+  #app .workspace>header .header-actions .profile-more,
+  #app .workspace>header .header-actions .profile>b{display:none!important}
+
+  #app .content{padding:10px 9px 28px!important;overflow:visible!important}
+  #app .dashboard-page{display:flex!important;flex-direction:column!important;gap:9px!important;overflow:visible!important}
+  #app .dashboard-page .dashboard-stat-cards,
+  #app .dashboard-page .dashboard-stat-cards.cards{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:7px!important}
+  #app .dashboard-page .dashboard-stat-cards>.card{min-height:105px!important;padding:10px!important}
+  #app .dashboard-page .dashboard-stat-cards .card-top{font-size:8.5px!important;line-height:1.2!important}
+  #app .dashboard-page .dashboard-stat-cards .amount{font-size:16px!important;line-height:1.2!important;white-space:nowrap!important}
+  #app .dashboard-page .dashboard-stat-cards .trend{font-size:8px!important;line-height:1.25!important;overflow-wrap:anywhere!important}
+
+  #app .dashboard-page .dashboard-welcome{min-width:0!important;width:100%!important;box-sizing:border-box!important}
+  #app .dashboard-page .dashboard-welcome strong{font-size:10.5px!important;line-height:1.25!important;overflow-wrap:anywhere!important}
+  #app .dashboard-page .dashboard-welcome small{font-size:8px!important}
+  #app .dashboard-page .overview-head h2{font-size:17px!important}
+  #app .dashboard-page .overview-head p{font-size:8.5px!important}
+
+  /* Dues and quick actions stay compact and side-by-side. */
+  #app .dashboard-dues{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:7px!important}
+  #app .dashboard-quick-actions{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:6px!important}
+  #app .dashboard-quick-action{min-width:0!important;width:auto!important}
+
+  /* Profile card: all values wrap inside their own cells rather than being
+     clipped by the card. */
+  #app .dashboard-profile-card{overflow:visible!important}
+  #app .dashboard-profile-main{grid-template-columns:44px repeat(2,minmax(0,1fr))!important;min-width:0!important}
+  #app .dashboard-profile-info,
+  #app .dashboard-profile-bottom>div{min-width:0!important;overflow-wrap:anywhere!important;word-break:break-word!important}
+  #app .dashboard-profile-info strong,
+  #app .dashboard-profile-bottom strong{overflow-wrap:anywhere!important;word-break:break-word!important}
+
+  /* Full account footer: administrator is its own section; shop and licence
+     data each get their own complete section with two readable columns. */
+  #account-footer.detailed-account-footer{
+    display:grid!important;
+    grid-template-columns:1fr!important;
+    width:calc(100% - 14px)!important;
+    margin:20px 7px 14px!important;
+    padding:14px 12px 0!important;
+    box-sizing:border-box!important;
+    overflow:visible!important;
+  }
+  #account-footer.detailed-account-footer .footer-section{width:100%!important;min-width:0!important;box-sizing:border-box!important;padding:0 0 16px!important;overflow:visible!important}
+  #account-footer.detailed-account-footer .footer-section+.footer-section{border-left:0!important;border-top:1px solid rgba(225,255,250,.22)!important;padding-top:15px!important}
+  #account-footer.detailed-account-footer .footer-fields-grid{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:10px 12px!important;width:100%!important;min-width:0!important}
+  #account-footer.detailed-account-footer .footer-field{min-width:0!important;overflow-wrap:anywhere!important;word-break:break-word!important}
+  #account-footer.detailed-account-footer .footer-field span{font-size:6.8px!important;line-height:1.25!important}
+  #account-footer.detailed-account-footer .footer-field strong{font-size:8.8px!important;line-height:1.35!important;overflow-wrap:anywhere!important;word-break:break-word!important}
+  #account-footer.detailed-account-footer .footer-admin-person{min-width:0!important}
+  #account-footer.detailed-account-footer .footer-admin-name{min-width:0!important;overflow-wrap:anywhere!important}
+  #account-footer.detailed-account-footer .footer-admin-name strong{font-size:11px!important;overflow-wrap:anywhere!important;word-break:break-word!important}
+  #account-footer.detailed-account-footer .footer-bottom{grid-column:1!important;min-width:0!important;display:flex!important;justify-content:space-between!important;flex-wrap:wrap!important;gap:7px!important;font-size:7px!important;line-height:1.35!important}
+}
+
+@media (max-width:380px){
+  #app .workspace>header{padding:0 5px!important}
+  #app .workspace>header .header-actions{gap:3px!important}
+  #app .workspace>header .header-actions .icon-btn:first-child,
+  #app .workspace>header .header-actions .global-search-button{width:28px!important;min-width:28px!important;height:28px!important}
+  #app .workspace>header .header-actions .profile,
+  #app .workspace>header .header-actions .profile>div.profile-avatar,
+  #app .workspace>header .header-actions .profile-avatar{width:28px!important;min-width:28px!important;height:28px!important}
+  #app .workspace>header .breadcrumbs h1{font-size:9px!important}
+  #app .dashboard-page .dashboard-stat-cards>.card{min-height:98px!important;padding:9px!important}
+  #app .dashboard-page .dashboard-stat-cards .amount{font-size:15px!important}
+  #account-footer.detailed-account-footer .footer-fields-grid{gap:8px 9px!important}
+  #account-footer.detailed-account-footer .footer-field span{font-size:6.2px!important}
+  #account-footer.detailed-account-footer .footer-field strong{font-size:8.2px!important}
+}
+
+
+/* ============================================================
+   MSMS V20 - ACTUAL DOM MOBILE/TABLET OVERRIDE
+   This block is intentionally last so it wins over legacy
+   .cards / .action-group responsive rules.
+   Desktop >=1025px is untouched.
+   ============================================================ */
+
+@media (min-width:601px) and (max-width:1024px){
+  #app .workspace{display:flex!important;flex-direction:column!important;width:100%!important;margin-left:0!important;min-width:0!important}
+  #app .workspace>.content{width:100%!important;box-sizing:border-box!important;min-width:0!important;overflow:visible!important}
+  #app .dashboard-page{display:flex!important;flex-direction:column!important;width:100%!important;min-width:0!important;gap:14px!important}
+  #app .dashboard-page>.dashboard-stat-cards{display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:9px!important;width:100%!important}
+  #app .dashboard-page>.dashboard-stat-cards>.card{display:block!important;width:auto!important;min-width:0!important;max-width:none!important}
+  #app .dashboard-quick-actions{display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:8px!important;width:100%!important}
+  #app .dashboard-quick-action{width:auto!important;min-width:0!important}
+  #app .dashboard-dues{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:8px!important}
+  #app .dashboard-profile-main{display:grid!important;grid-template-columns:58px repeat(3,minmax(0,1fr))!important;min-width:0!important}
+  #app .dashboard-profile-info,#app .dashboard-profile-bottom>div{min-width:0!important;overflow-wrap:anywhere!important;word-break:break-word!important}
+}
+
+@media (max-width:600px){
+  html,body,#app{width:100%!important;max-width:100%!important;min-width:0!important}
+  body{overflow-x:hidden!important}
+
+  #app .workspace{
+    display:flex!important;
+    flex-direction:column!important;
+    width:100%!important;
+    min-width:0!important;
+    margin-left:0!important;
+  }
+
+  #app .workspace>header{
+    position:sticky!important;
+    top:0!important;
+    z-index:100!important;
+    display:flex!important;
+    align-items:center!important;
+    width:100%!important;
+    min-width:0!important;
+    height:58px!important;
+    padding:0 7px!important;
+    box-sizing:border-box!important;
+    gap:5px!important;
+    background:#fff!important;
+  }
+
+  #app .workspace>header .menu{
+    flex:0 0 28px!important;
+    width:28px!important;
+    min-width:28px!important;
+    height:28px!important;
+    padding:0!important;
+  }
+
+  #app .workspace>header .breadcrumbs{
+    flex:1 1 auto!important;
+    min-width:0!important;
+    width:auto!important;
+    overflow:hidden!important;
+  }
+
+  #app .workspace>header .breadcrumbs>span{display:none!important}
+  #app .workspace>header .breadcrumbs h1{
+    display:block!important;
+    width:100%!important;
+    max-width:100%!important;
+    min-width:0!important;
+    margin:0!important;
+    font-size:10px!important;
+    line-height:1.2!important;
+    white-space:normal!important;
+    overflow:hidden!important;
+    text-overflow:clip!important;
+    overflow-wrap:anywhere!important;
+  }
+
+  /* Exactly one search button on phones. Notification is hidden;
+     profile remains a separate, non-overlapping control. */
+  #app .workspace>header .header-actions{
+    flex:0 0 auto!important;
+    width:auto!important;
+    min-width:0!important;
+    margin-left:auto!important;
+    display:flex!important;
+    align-items:center!important;
+    gap:4px!important;
+    position:static!important;
+  }
+  #app .workspace>header .header-actions .notification{display:none!important}
+  #app .workspace>header .header-actions .icon-btn:first-child{
+    display:grid!important;
+    place-items:center!important;
+    flex:0 0 30px!important;
+    width:30px!important;
+    min-width:30px!important;
+    height:30px!important;
+    min-height:30px!important;
+    padding:0!important;
+    margin:0!important;
+    font-size:19px!important;
+    line-height:1!important;
+  }
+  #app .workspace>header .header-actions .profile{
+    display:grid!important;
+    place-items:center!important;
+    flex:0 0 30px!important;
+    width:30px!important;
+    min-width:30px!important;
+    height:30px!important;
+    min-height:30px!important;
+    padding:0!important;
+    margin:0!important;
+    border:0!important;
+  }
+  #app .workspace>header .header-actions .profile-avatar,
+  #app .workspace>header .header-actions .profile>div.profile-avatar{
+    width:30px!important;
+    min-width:30px!important;
+    height:30px!important;
+    min-height:30px!important;
+    margin:0!important;
+  }
+  #app .workspace>header .profile-name,
+  #app .workspace>header .profile-more,
+  #app .workspace>header .profile>b{display:none!important}
+
+  #app .workspace>.content{
+    flex:0 0 auto!important;
+    width:100%!important;
+    min-width:0!important;
+    max-width:none!important;
+    padding:9px 8px 28px!important;
+    box-sizing:border-box!important;
+    overflow:visible!important;
+  }
+
+  #app .dashboard-page{
+    display:flex!important;
+    flex-direction:column!important;
+    width:100%!important;
+    min-width:0!important;
+    gap:9px!important;
+    overflow:visible!important;
+  }
+
+  /* Store name/welcome is a normal block BELOW the header.
+     It must never sit beside or over the greeting/search controls. */
+  #app .dashboard-page>.dashboard-welcome{
+    position:relative!important;
+    inset:auto!important;
+    float:none!important;
+    transform:none!important;
+    display:flex!important;
+    width:100%!important;
+    min-width:0!important;
+    box-sizing:border-box!important;
+    align-items:center!important;
+    justify-content:space-between!important;
+    gap:7px!important;
+    padding:9px 10px!important;
+    margin:0!important;
+    border-radius:8px!important;
+  }
+  #app .dashboard-page>.dashboard-welcome>div{
+    flex:1 1 auto!important;
+    min-width:0!important;
+  }
+  #app .dashboard-page>.dashboard-welcome strong{
+    display:block!important;
+    width:100%!important;
+    min-width:0!important;
+    font-size:10.5px!important;
+    line-height:1.25!important;
+    white-space:normal!important;
+    overflow-wrap:anywhere!important;
+  }
+  #app .dashboard-page>.dashboard-welcome small{
+    display:block!important;
+    font-size:8px!important;
+    line-height:1.3!important;
+    white-space:normal!important;
+    overflow-wrap:anywhere!important;
+  }
+  #app .dashboard-page>.dashboard-welcome button{
+    flex:0 0 30px!important;
+    width:30px!important;
+    min-width:30px!important;
+    height:30px!important;
+    min-height:30px!important;
+  }
+
+  #app .dashboard-page>.overview-head{
+    display:block!important;
+    width:100%!important;
+    min-width:0!important;
+    margin:0!important;
+  }
+  #app .dashboard-page>.overview-head h2{
+    margin:0!important;
+    font-size:17px!important;
+    line-height:1.2!important;
+  }
+  #app .dashboard-page>.overview-head p{
+    margin:3px 0 0!important;
+    font-size:8.5px!important;
+    line-height:1.35!important;
+  }
+
+  /* FORCE the four KPI cards into 2 x 2. This selector is more
+     specific than the generic .cards mobile rule. */
+  #app .dashboard-page>.dashboard-stat-cards{
+    display:grid!important;
+    grid-template-columns:repeat(2,minmax(0,1fr))!important;
+    grid-auto-flow:row!important;
+    width:100%!important;
+    min-width:0!important;
+    gap:7px!important;
+    margin:0!important;
+  }
+  #app .dashboard-page>.dashboard-stat-cards>.card{
+    display:block!important;
+    grid-column:auto!important;
+    width:auto!important;
+    min-width:0!important;
+    max-width:none!important;
+    min-height:102px!important;
+    box-sizing:border-box!important;
+    padding:9px!important;
+    margin:0!important;
+    overflow:hidden!important;
+  }
+  #app .dashboard-page>.dashboard-stat-cards>.card .card-top{
+    display:flex!important;
+    align-items:flex-start!important;
+    justify-content:space-between!important;
+    gap:4px!important;
+    min-width:0!important;
+    font-size:8.5px!important;
+    line-height:1.2!important;
+  }
+  #app .dashboard-page>.dashboard-stat-cards>.card .amount{
+    margin:8px 0 4px!important;
+    font-size:16px!important;
+    line-height:1.15!important;
+    white-space:nowrap!important;
+  }
+  #app .dashboard-page>.dashboard-stat-cards>.card .trend{
+    font-size:8px!important;
+    line-height:1.3!important;
+    white-space:normal!important;
+    overflow-wrap:anywhere!important;
+  }
+
+  /* Outstanding dues = two columns. */
+  #app .dashboard-page>.dashboard-outstanding{
+    width:100%!important;
+    min-width:0!important;
+    box-sizing:border-box!important;
+    padding:10px!important;
+    margin:0!important;
+  }
+  #app .dashboard-page>.dashboard-outstanding>div:first-child h3{
+    margin:0!important;
+    font-size:12px!important;
+  }
+  #app .dashboard-page>.dashboard-outstanding>div:first-child p{
+    margin:3px 0 7px!important;
+    font-size:8px!important;
+  }
+  #app .dashboard-page>.dashboard-outstanding .dashboard-dues{
+    display:grid!important;
+    grid-template-columns:repeat(2,minmax(0,1fr))!important;
+    gap:6px!important;
+    width:100%!important;
+  }
+  #app .dashboard-page>.dashboard-outstanding .dashboard-dues>div{
+    min-width:0!important;
+    padding:7px!important;
+    box-sizing:border-box!important;
+  }
+
+  /* Quick actions = two columns, new sale full width. */
+  #app .dashboard-page>.dashboard-actions-section{
+    width:100%!important;
+    min-width:0!important;
+    box-sizing:border-box!important;
+    margin:0!important;
+  }
+  #app .dashboard-page>.dashboard-actions-section>h3{
+    font-size:13px!important;
+    margin:0 0 6px!important;
+  }
+  #app .dashboard-page>.dashboard-actions-section .dashboard-quick-actions{
+    display:grid!important;
+    grid-template-columns:repeat(2,minmax(0,1fr))!important;
+    gap:6px!important;
+    width:100%!important;
+  }
+  #app .dashboard-page>.dashboard-actions-section .dashboard-quick-action{
+    display:flex!important;
+    width:auto!important;
+    min-width:0!important;
+    min-height:46px!important;
+    box-sizing:border-box!important;
+    padding:7px!important;
+    overflow:hidden!important;
+  }
+  #app .dashboard-page>.dashboard-actions-section .dashboard-quick-action strong{
+    min-width:0!important;
+    overflow-wrap:anywhere!important;
+    font-size:8px!important;
+  }
+  #app .dashboard-page>.dashboard-actions-section .dashboard-new-sale{
+    display:flex!important;
+    width:100%!important;
+    min-width:0!important;
+    min-height:40px!important;
+    margin-top:6px!important;
+    box-sizing:border-box!important;
+  }
+
+  /* Dashboard profile card remains readable and does not overflow. */
+  #app .dashboard-page>.dashboard-profile-card{
+    width:100%!important;
+    min-width:0!important;
+    box-sizing:border-box!important;
+    overflow:visible!important;
+  }
+  #app .dashboard-profile-head{
+    min-width:0!important;
+  }
+  #app .dashboard-profile-main{
+    display:grid!important;
+    grid-template-columns:42px repeat(2,minmax(0,1fr))!important;
+    gap:8px!important;
+    width:100%!important;
+    min-width:0!important;
+  }
+  #app .dashboard-profile-info{
+    min-width:0!important;
+    overflow-wrap:anywhere!important;
+    word-break:break-word!important;
+  }
+  #app .dashboard-profile-bottom{
+    display:grid!important;
+    grid-template-columns:repeat(2,minmax(0,1fr))!important;
+    gap:8px!important;
+  }
+  #app .dashboard-profile-info strong,
+  #app .dashboard-profile-bottom strong{
+    overflow-wrap:anywhere!important;
+    word-break:break-word!important;
+  }
+
+  /* Stock alerts are full width and readable. */
+  #app .dashboard-page>.dashboard-stock-card{
+    width:100%!important;
+    min-width:0!important;
+    box-sizing:border-box!important;
+    overflow:visible!important;
+  }
+
+  /* COMPLETE ACCOUNT FOOTER:
+     Administrator, Shop Details and Licence & Business are three
+     separate sections. Each data section uses two columns. */
+  #app #account-footer.detailed-account-footer{
+    display:grid!important;
+    grid-template-columns:1fr!important;
+    width:calc(100% - 2px)!important;
+    min-width:0!important;
+    box-sizing:border-box!important;
+    margin:18px 1px 12px!important;
+    padding:13px 11px 0!important;
+    overflow:visible!important;
+    border-radius:10px!important;
+  }
+  #app #account-footer.detailed-account-footer .footer-section{
+    display:block!important;
+    width:100%!important;
+    min-width:0!important;
+    box-sizing:border-box!important;
+    padding:0 0 14px!important;
+    overflow:visible!important;
+  }
+  #app #account-footer.detailed-account-footer .footer-section+.footer-section{
+    border-left:0!important;
+    border-top:1px solid rgba(225,255,250,.24)!important;
+    padding-top:13px!important;
+  }
+  #app #account-footer.detailed-account-footer .footer-section-title{
+    display:block!important;
+    margin:0 0 10px!important;
+    font-size:9px!important;
+    line-height:1.2!important;
+    letter-spacing:1px!important;
+  }
+
+  /* Administrator contains ONLY profile + name + role + upload action. */
+  #app #account-footer.detailed-account-footer .footer-admin-person{
+    display:flex!important;
+    align-items:center!important;
+    gap:10px!important;
+    min-width:0!important;
+  }
+  #app #account-footer.detailed-account-footer .footer-avatar{
+    width:52px!important;
+    height:52px!important;
+    min-width:52px!important;
+  }
+  #app #account-footer.detailed-account-footer .footer-admin-name{
+    min-width:0!important;
+  }
+  #app #account-footer.detailed-account-footer .footer-admin-name strong{
+    font-size:11px!important;
+    line-height:1.3!important;
+  }
+  #app #account-footer.detailed-account-footer .footer-admin-name small{
+    display:block!important;
+    margin-top:2px!important;
+    font-size:8px!important;
+  }
+
+  #app #account-footer.detailed-account-footer .footer-fields-grid{
+    display:grid!important;
+    grid-template-columns:repeat(2,minmax(0,1fr))!important;
+    gap:9px 11px!important;
+    width:100%!important;
+    min-width:0!important;
+  }
+  #app #account-footer.detailed-account-footer .footer-field{
+    min-width:0!important;
+    overflow-wrap:anywhere!important;
+    word-break:break-word!important;
+  }
+  #app #account-footer.detailed-account-footer .footer-field span{
+    display:block!important;
+    font-size:7px!important;
+    line-height:1.25!important;
+    letter-spacing:.5px!important;
+  }
+  #app #account-footer.detailed-account-footer .footer-field strong{
+    display:block!important;
+    margin-top:3px!important;
+    font-size:9px!important;
+    line-height:1.35!important;
+    overflow-wrap:anywhere!important;
+    word-break:break-word!important;
+  }
+  #app #account-footer.detailed-account-footer .footer-bottom{
+    display:flex!important;
+    grid-column:1!important;
+    width:100%!important;
+    min-width:0!important;
+    box-sizing:border-box!important;
+    justify-content:space-between!important;
+    align-items:flex-start!important;
+    flex-wrap:wrap!important;
+    gap:6px!important;
+    padding:10px 0 11px!important;
+    font-size:7px!important;
+    line-height:1.35!important;
+  }
+  #app #account-footer.detailed-account-footer .footer-bottom span{
+    min-width:0!important;
+    overflow-wrap:anywhere!important;
+  }
+  #app #account-footer.detailed-account-footer .footer-bottom span:last-child{
+    margin-left:auto!important;
+    white-space:nowrap!important;
+  }
+}
+
+@media (max-width:380px){
+  #app .workspace>header{padding:0 5px!important}
+  #app .workspace>header .breadcrumbs h1{font-size:9px!important}
+  #app .workspace>header .header-actions .icon-btn:first-child,
+  #app .workspace>header .header-actions .profile,
+  #app .workspace>header .header-actions .profile-avatar,
+  #app .workspace>header .header-actions .profile>div.profile-avatar{
+    width:28px!important;min-width:28px!important;height:28px!important;min-height:28px!important
+  }
+  #app .dashboard-page>.dashboard-stat-cards{gap:6px!important}
+  #app .dashboard-page>.dashboard-stat-cards>.card{min-height:96px!important;padding:8px!important}
+  #app .dashboard-page>.dashboard-stat-cards>.card .amount{font-size:15px!important}
+  #app #account-footer.detailed-account-footer{padding-left:9px!important;padding-right:9px!important}
+  #app #account-footer.detailed-account-footer .footer-fields-grid{gap:8px 8px!important}
+  #app #account-footer.detailed-account-footer .footer-field span{font-size:6.5px!important}
+  #app #account-footer.detailed-account-footer .footer-field strong{font-size:8.3px!important}
+}
+
+#account-footer.detailed-account-footer .footer-upload-profile{
+  display:inline-flex!important;
+  align-items:center!important;
+  justify-content:center!important;
+  margin-top:7px!important;
+  padding:6px 9px!important;
+  min-height:28px!important;
+  border:1px solid rgba(225,255,250,.3)!important;
+  border-radius:7px!important;
+  background:rgba(255,255,255,.08)!important;
+  color:#eaf8f5!important;
+  font-size:8px!important;
+  font-weight:700!important;
+  cursor:pointer!important;
+}
+#account-footer.detailed-account-footer .footer-upload-profile:hover{
+  background:rgba(255,255,255,.16)!important;
+}

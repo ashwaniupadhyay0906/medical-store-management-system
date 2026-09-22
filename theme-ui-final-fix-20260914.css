@@ -1,0 +1,79 @@
+/* FINAL THEME/UI CONTRAST FIX — 2026-09-14 */
+html[data-msms-theme="dark"] #app,
+html[data-msms-theme="night"] #app,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app{color:#e8f2f0!important}
+html[data-msms-theme="dark"] #app .content,
+html[data-msms-theme="night"] #app .content,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .content{color:#e8f2f0!important}
+html[data-msms-theme="dark"] #app .content h1,html[data-msms-theme="dark"] #app .content h2,html[data-msms-theme="dark"] #app .content h3,html[data-msms-theme="dark"] #app .content h4,
+html[data-msms-theme="night"] #app .content h1,html[data-msms-theme="night"] #app .content h2,html[data-msms-theme="night"] #app .content h3,html[data-msms-theme="night"] #app .content h4,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .content h1,html[data-msms-theme="system"][data-msms-system-dark="1"] #app .content h2,html[data-msms-theme="system"][data-msms-system-dark="1"] #app .content h3,html[data-msms-theme="system"][data-msms-system-dark="1"] #app .content h4{color:#f1faf8!important;-webkit-text-fill-color:#f1faf8!important}
+html[data-msms-theme="dark"] #app .content p,html[data-msms-theme="dark"] #app .content label,
+html[data-msms-theme="night"] #app .content p,html[data-msms-theme="night"] #app .content label,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .content p,html[data-msms-theme="system"][data-msms-system-dark="1"] #app .content label{color:#9eb4b3!important}
+html[data-msms-theme="dark"] #app .content strong,html[data-msms-theme="dark"] #app .content td strong,
+html[data-msms-theme="night"] #app .content strong,html[data-msms-theme="night"] #app .content td strong,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .content strong,html[data-msms-theme="system"][data-msms-system-dark="1"] #app .content td strong{color:#eef8f6!important;-webkit-text-fill-color:#eef8f6!important}
+html[data-msms-theme="dark"] #app .content small,html[data-msms-theme="dark"] #app .content td small,
+html[data-msms-theme="night"] #app .content small,html[data-msms-theme="night"] #app .content td small,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .content small,html[data-msms-theme="system"][data-msms-system-dark="1"] #app .content td small{color:#91aaa8!important;-webkit-text-fill-color:#91aaa8!important}
+
+/* Dues / reports / staff: never allow legacy dark-blue text to disappear. */
+html[data-msms-theme="dark"] #app .msms-two-col *,html[data-msms-theme="night"] #app .msms-two-col *,html[data-msms-theme="system"][data-msms-system-dark="1"] #app .msms-two-col *,
+html[data-msms-theme="dark"] #app .reports-page *,html[data-msms-theme="night"] #app .reports-page *,html[data-msms-theme="system"][data-msms-system-dark="1"] #app .reports-page *,
+html[data-msms-theme="dark"] #app .staff-users-page *,html[data-msms-theme="night"] #app .staff-users-page *,html[data-msms-theme="system"][data-msms-system-dark="1"] #app .staff-users-page *{text-shadow:none}
+html[data-msms-theme="dark"] #app .msms-two-col .msms-table td,html[data-msms-theme="dark"] #app .msms-two-col .msms-table th,
+html[data-msms-theme="night"] #app .msms-two-col .msms-table td,html[data-msms-theme="night"] #app .msms-two-col .msms-table th,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #app .msms-two-col .msms-table td,html[data-msms-theme="system"][data-msms-system-dark="1"] #app .msms-two-col .msms-table th{color:#dbe9e7!important;-webkit-text-fill-color:#dbe9e7!important}
+html[data-msms-theme="dark"] #app .msms-two-col .msms-table td strong,html[data-msms-theme="night"] #app .msms-two-col .msms-table td strong,html[data-msms-theme="system"][data-msms-system-dark="1"] #app .msms-two-col .msms-table td strong{color:#f1faf8!important;-webkit-text-fill-color:#f1faf8!important}
+html[data-msms-theme="dark"] #app .staff-users-page .table td,html[data-msms-theme="night"] #app .staff-users-page .table td,html[data-msms-theme="system"][data-msms-system-dark="1"] #app .staff-users-page .table td{color:#dbe9e7!important}
+html[data-msms-theme="dark"] #app .staff-users-page .table td strong,html[data-msms-theme="night"] #app .staff-users-page .table td strong,html[data-msms-theme="system"][data-msms-system-dark="1"] #app .staff-users-page .table td strong{color:#f1faf8!important;-webkit-text-fill-color:#f1faf8!important}
+
+/* Reminder editor: toolbar, editor, selection/highlight and radio controls follow the selected mode. */
+html[data-msms-theme="dark"] .msms-reminder-editor,html[data-msms-theme="night"] .msms-reminder-editor,html[data-msms-theme="system"][data-msms-system-dark="1"] .msms-reminder-editor{background:#101a1c!important;border-color:#3a5053!important}
+html[data-msms-theme="dark"] .msms-reminder-toolbar,html[data-msms-theme="night"] .msms-reminder-toolbar,html[data-msms-theme="system"][data-msms-system-dark="1"] .msms-reminder-toolbar{background:#172628!important;border-color:#3a5053!important}
+html[data-msms-theme="dark"] .msms-reminder-toolbar button,html[data-msms-theme="dark"] .msms-reminder-toolbar select,html[data-msms-theme="dark"] .msms-reminder-toolbar input,
+html[data-msms-theme="night"] .msms-reminder-toolbar button,html[data-msms-theme="night"] .msms-reminder-toolbar select,html[data-msms-theme="night"] .msms-reminder-toolbar input,
+html[data-msms-theme="system"][data-msms-system-dark="1"] .msms-reminder-toolbar button,html[data-msms-theme="system"][data-msms-system-dark="1"] .msms-reminder-toolbar select,html[data-msms-theme="system"][data-msms-system-dark="1"] .msms-reminder-toolbar input{background:#0e181a!important;color:#eaf5f3!important;border-color:#3d5558!important}
+html[data-msms-theme="dark"] .msms-reminder-editor-area,html[data-msms-theme="night"] .msms-reminder-editor-area,html[data-msms-theme="system"][data-msms-system-dark="1"] .msms-reminder-editor-area{background:#f7fbfa!important;color:#172b2e!important;-webkit-text-fill-color:#172b2e!important}
+html[data-msms-theme="dark"] .msms-reminder-help,html[data-msms-theme="night"] .msms-reminder-help,html[data-msms-theme="system"][data-msms-system-dark="1"] .msms-reminder-help{color:#9bb0af!important}
+html[data-msms-theme="dark"] #account-modal .account-section strong,html[data-msms-theme="night"] #account-modal .account-section strong,html[data-msms-theme="system"][data-msms-system-dark="1"] #account-modal .account-section strong{color:#eef8f6!important;-webkit-text-fill-color:#eef8f6!important}
+html[data-msms-theme="dark"] #account-modal .account-section p,html[data-msms-theme="night"] #account-modal .account-section p,html[data-msms-theme="system"][data-msms-system-dark="1"] #account-modal .account-section p{color:#a6bbba!important}
+html[data-msms-theme="light"] .msms-reminder-editor,html[data-msms-theme="system"][data-msms-system-dark="0"] .msms-reminder-editor{background:#fff!important;color:#17383e!important;border-color:#d6e5e2!important}
+html[data-msms-theme="light"] .msms-reminder-toolbar,html[data-msms-theme="system"][data-msms-system-dark="0"] .msms-reminder-toolbar{background:#f3faf8!important;border-color:#d6e5e2!important}
+html[data-msms-theme="light"] .msms-reminder-toolbar button,html[data-msms-theme="light"] .msms-reminder-toolbar select,
+html[data-msms-theme="system"][data-msms-system-dark="0"] .msms-reminder-toolbar button,html[data-msms-theme="system"][data-msms-system-dark="0"] .msms-reminder-toolbar select{background:#fff!important;color:#29484e!important;border-color:#cfdfdc!important}
+html[data-msms-theme="light"] .msms-reminder-editor-area,html[data-msms-theme="system"][data-msms-system-dark="0"] .msms-reminder-editor-area{background:#fff!important;color:#17383e!important;-webkit-text-fill-color:#17383e!important}
+
+/* Modal body itself must never be a white island in dark/night. */
+html[data-msms-theme="dark"] #account-modal .modal-content,html[data-msms-theme="night"] #account-modal .modal-content,html[data-msms-theme="system"][data-msms-system-dark="1"] #account-modal .modal-content{background:#142124!important;color:#e8f2f0!important;border-color:#355055!important}
+html[data-msms-theme="dark"] #account-modal .modal-head h2,html[data-msms-theme="night"] #account-modal .modal-head h2,html[data-msms-theme="system"][data-msms-system-dark="1"] #account-modal .modal-head h2{color:#f2faf8!important;-webkit-text-fill-color:#f2faf8!important}
+html[data-msms-theme="dark"] #account-modal .modal-head p,html[data-msms-theme="night"] #account-modal .modal-head p,html[data-msms-theme="system"][data-msms-system-dark="1"] #account-modal .modal-head p{color:#9bb0af!important}
+
+/* Dashboard date/time — both label and value are highlighted and readable. */
+html[data-msms-theme="dark"] .dashboard-live-date,html[data-msms-theme="dark"] .dashboard-live-time,html[data-msms-theme="night"] .dashboard-live-date,html[data-msms-theme="night"] .dashboard-live-time,html[data-msms-theme="system"][data-msms-system-dark="1"] .dashboard-live-date,html[data-msms-theme="system"][data-msms-system-dark="1"] .dashboard-live-time{background:#1a3033!important;border:1px solid #3a595c!important;border-radius:11px;padding:9px 12px}
+html[data-msms-theme="dark"] .dashboard-live-datetime strong,html[data-msms-theme="night"] .dashboard-live-datetime strong,html[data-msms-theme="system"][data-msms-system-dark="1"] .dashboard-live-datetime strong{color:#f7fffd!important;-webkit-text-fill-color:#f7fffd!important;font-weight:800!important}
+html[data-msms-theme="dark"] .dashboard-live-datetime small,html[data-msms-theme="night"] .dashboard-live-datetime small,html[data-msms-theme="system"][data-msms-system-dark="1"] .dashboard-live-datetime small{color:#78d7c5!important;-webkit-text-fill-color:#78d7c5!important;font-weight:700!important}
+html[data-msms-theme="light"] .dashboard-live-date,html[data-msms-theme="light"] .dashboard-live-time,html[data-msms-theme="system"][data-msms-system-dark="0"] .dashboard-live-date,html[data-msms-theme="system"][data-msms-system-dark="0"] .dashboard-live-time{background:#fff!important;border:1px solid #cfe4df!important;border-radius:11px;padding:9px 12px}
+html[data-msms-theme="light"] .dashboard-live-datetime strong,html[data-msms-theme="system"][data-msms-system-dark="0"] .dashboard-live-datetime strong{color:#123f49!important;-webkit-text-fill-color:#123f49!important;font-weight:800!important}
+html[data-msms-theme="light"] .dashboard-live-datetime small,html[data-msms-theme="system"][data-msms-system-dark="0"] .dashboard-live-datetime small{color:#087d6e!important;-webkit-text-fill-color:#087d6e!important;font-weight:700!important}
+
+/* Sidebar Help Centre card: fixed contrast, spacing and bottom alignment in every mode. */
+.sidebar .sidebar-bottom{padding-bottom:14px!important}
+.sidebar .help{display:block!important;box-sizing:border-box!important;min-height:68px!important;cursor:pointer!important;position:relative!important;overflow:hidden!important;border:1px solid transparent!important;transition:background .15s,border-color .15s,transform .15s!important}
+.sidebar .help b,.sidebar .help span{opacity:1!important;visibility:visible!important;-webkit-text-fill-color:currentColor!important}
+.sidebar .help b{font-weight:800!important}
+.sidebar .help span{display:block!important}
+.sidebar .help:hover{transform:translateY(-1px)!important}
+html[data-msms-theme="dark"] .sidebar .help,html[data-msms-theme="night"] .sidebar .help,html[data-msms-theme="system"][data-msms-system-dark="1"] .sidebar .help{background:#eaf8f5!important;border-color:#a9d8ce!important;color:#123f49!important;box-shadow:0 6px 18px rgba(0,0,0,.18)!important}
+html[data-msms-theme="dark"] .sidebar .help b,html[data-msms-theme="night"] .sidebar .help b,html[data-msms-theme="system"][data-msms-system-dark="1"] .sidebar .help b{color:#123f49!important;-webkit-text-fill-color:#123f49!important}
+html[data-msms-theme="dark"] .sidebar .help span,html[data-msms-theme="night"] .sidebar .help span,html[data-msms-theme="system"][data-msms-system-dark="1"] .sidebar .help span{color:#315e63!important;-webkit-text-fill-color:#315e63!important}
+html[data-msms-theme="dark"] .sidebar .help em,html[data-msms-theme="night"] .sidebar .help em,html[data-msms-theme="system"][data-msms-system-dark="1"] .sidebar .help em{color:#078f7b!important;-webkit-text-fill-color:#078f7b!important}
+html[data-msms-theme="light"] .sidebar .help,html[data-msms-theme="system"][data-msms-system-dark="0"] .sidebar .help{background:#edf9f6!important;border-color:#cde6df!important;color:#173b42!important}
+html[data-msms-theme="light"] .sidebar .help b,html[data-msms-theme="system"][data-msms-system-dark="0"] .sidebar .help b{color:#173b42!important;-webkit-text-fill-color:#173b42!important}
+html[data-msms-theme="light"] .sidebar .help span,html[data-msms-theme="system"][data-msms-system-dark="0"] .sidebar .help span{color:#58747b!important;-webkit-text-fill-color:#58747b!important}
+
+/* Public landing/auth pages: keep headings and brand text visible after mode changes. */
+html[data-msms-theme="dark"] #public-home,html[data-msms-theme="night"] #public-home,html[data-msms-theme="system"][data-msms-system-dark="1"] #public-home{color:#edf8f6!important}
+html[data-msms-theme="dark"] #public-home h1,html[data-msms-theme="dark"] #public-home h2,html[data-msms-theme="dark"] #public-home h3,html[data-msms-theme="night"] #public-home h1,html[data-msms-theme="night"] #public-home h2,html[data-msms-theme="night"] #public-home h3,html[data-msms-theme="system"][data-msms-system-dark="1"] #public-home h1,html[data-msms-theme="system"][data-msms-system-dark="1"] #public-home h2,html[data-msms-theme="system"][data-msms-system-dark="1"] #public-home h3{color:#f2faf8!important;-webkit-text-fill-color:#f2faf8!important}
+html[data-msms-theme="dark"] #public-home p,html[data-msms-theme="night"] #public-home p,html[data-msms-theme="system"][data-msms-system-dark="1"] #public-home p{color:#a4bab8!important;-webkit-text-fill-color:#a4bab8!important}

@@ -1,0 +1,10 @@
+const {makeHarness}=require('./test-harness');
+(async()=>{let h;try{console.log('1/7 Isolated shop + authenticated API');h=await makeHarness(31341,{authRequired:true});const token=await h.login();
+console.log('2/7 Empty sale rejected');let r=await h.req('POST','/api/inventory/sale',{items:[]},token);if(r.status!==400)throw Error(`Empty sale returned HTTP ${r.status}`);
+console.log('3/7 Invalid finance amount rejected');r=await h.req('POST','/api/finance',{entryType:'EXPENSE',category:'Test',title:'Edge',date:'2026-08-19',amount:'-10',paymentMode:'CASH',partyName:'Edge Vendor'},token);if(r.status!==400)throw Error(`Negative finance amount returned HTTP ${r.status}`);
+console.log('4/7 Missing medicine name rejected');r=await h.req('POST','/api/inventory/medicines',{name:'',quantity:1,purchaseRate:10,mrp:20,sellingRate:18,gstPercent:5,reorderLevel:1},token);if(r.status!==400)throw Error(`Empty medicine name returned HTTP ${r.status}`);
+console.log('5/7 Invalid inventory transfer rejected');r=await h.req('POST','/api/inventory/stock-transfers',{medicineId:999999,batchId:999999,quantity:1,fromLocation:'Main Store',toLocation:'Main Store'},token);if(r.status!==400)throw Error(`Invalid transfer returned HTTP ${r.status}`);
+console.log('6/7 Invalid settlement rejected');r=await h.req('POST','/api/finance/999999/settle',{paymentMode:'INVALID',amount:-1},token);if(r.status!==400)throw Error(`Invalid settlement returned HTTP ${r.status}`);
+console.log('7/7 Invalid date filter remains safe');r=await h.req('GET','/api/reports/summary?from=not-a-date&to=also-not-a-date',undefined,token);if(![200,400].includes(r.status))throw Error(`Unexpected invalid-date response HTTP ${r.status}`);
+console.log('\nEDGE CASE INTEGRATION TEST: PASS');console.log('Verified: empty sale, negative finance amount, empty medicine, invalid transfer, invalid settlement, and malformed report date handling.');await h.cleanup();
+}catch(e){console.error('\nEDGE CASE INTEGRATION TEST: FAIL\n'+e.stack);if(h)await h.cleanup();process.exitCode=1}})();

@@ -1,0 +1,9 @@
+Targeted fix only: final Sales Dues payment invoice.
+
+- When the full Sales Dues amount is received, the existing final due invoice remains inside View Dues only.
+- Clicking the final due invoice View button now opens the invoice in the existing same-tab modal dialog instead of a new browser tab.
+- The final Sales Dues invoice uses the same professional sales invoice layout/format as the normal Sale & Billing invoice.
+- It keeps the original invoice/reference number and medicine details.
+- The summary shows Total amount, Return adjustment (when applicable), each Amount paid entry, Payable amount, and Dues clear when fully paid.
+- Purchase Dues final invoice behavior is untouched.
+- No other UI, responsive behavior, settings, or unrelated workflows are changed.

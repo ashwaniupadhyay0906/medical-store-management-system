@@ -1,0 +1,194 @@
+/* Pragati Medical Store — public/auth/final visual contract.
+   This file is loaded last and contains presentation-only fixes.
+   It does not change business logic or inventory data. */
+
+/* ---------- Public header: login/create actions must never disappear ---------- */
+#public-home .public-nav{
+  box-sizing:border-box !important;
+  width:100% !important;
+  min-width:0 !important;
+  overflow:visible !important;
+}
+#public-home .public-logo{
+  min-width:0 !important;
+  max-width:none !important;
+  flex:1 1 auto !important;
+  overflow:hidden !important;
+}
+#public-home .public-logo.management-brand{
+  min-width:0 !important;
+}
+#public-home .public-logo.management-brand > span{
+  min-width:0 !important;
+  overflow:hidden !important;
+  text-overflow:ellipsis !important;
+  white-space:nowrap !important;
+}
+#public-home .public-actions{
+  display:flex !important;
+  flex:0 0 auto !important;
+  align-items:center !important;
+  visibility:visible !important;
+  opacity:1 !important;
+  position:relative !important;
+  z-index:20 !important;
+  margin-left:auto !important;
+}
+#public-home .public-actions button{
+  display:inline-flex !important;
+  align-items:center !important;
+  justify-content:center !important;
+  visibility:visible !important;
+  opacity:1 !important;
+  flex:0 0 auto !important;
+}
+#public-home .public-actions .public-secondary,
+#public-home .public-actions .public-primary{
+  position:relative !important;
+  z-index:21 !important;
+}
+
+/* ---------- Theme-safe public buttons ---------- */
+html[data-msms-theme="light"] #public-home .public-primary,
+html[data-msms-theme="system"][data-msms-system-dark="0"] #public-home .public-primary{
+  background:#0a9a85 !important;
+  color:#fff !important;
+  -webkit-text-fill-color:#fff !important;
+}
+html[data-msms-theme="dark"] #public-home .public-primary,
+html[data-msms-theme="night"] #public-home .public-primary,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #public-home .public-primary{
+  background:#10a88f !important;
+  color:#fff !important;
+  -webkit-text-fill-color:#fff !important;
+  border-color:#10a88f !important;
+}
+html[data-msms-theme="light"] #public-home .public-secondary,
+html[data-msms-theme="system"][data-msms-system-dark="0"] #public-home .public-secondary{
+  background:#fff !important;
+  color:#41616a !important;
+  -webkit-text-fill-color:#41616a !important;
+  border-color:#d4e4e3 !important;
+}
+html[data-msms-theme="dark"] #public-home .public-secondary,
+html[data-msms-theme="night"] #public-home .public-secondary,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #public-home .public-secondary{
+  background:#172b2f !important;
+  color:#eaf7f4 !important;
+  -webkit-text-fill-color:#eaf7f4 !important;
+  border-color:#3c5a5d !important;
+}
+
+/* ---------- Feature/trust strip: broad span theme rules must not wash out text ---------- */
+html[data-msms-theme="light"] #public-home .public-trust-strip span,
+html[data-msms-theme="system"][data-msms-system-dark="0"] #public-home .public-trust-strip span{
+  background:#fff !important;
+  color:#235762 !important;
+  -webkit-text-fill-color:#235762 !important;
+  border-color:#d7ebe5 !important;
+}
+html[data-msms-theme="light"] #public-home .public-trust-strip span::before,
+html[data-msms-theme="system"][data-msms-system-dark="0"] #public-home .public-trust-strip span::before{
+  background:#dcf5ec !important;
+  color:#078871 !important;
+  -webkit-text-fill-color:#078871 !important;
+}
+html[data-msms-theme="dark"] #public-home .public-trust-strip span,
+html[data-msms-theme="night"] #public-home .public-trust-strip span,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #public-home .public-trust-strip span{
+  background:#172b2f !important;
+  color:#d9f2ed !important;
+  -webkit-text-fill-color:#d9f2ed !important;
+  border-color:#355255 !important;
+  box-shadow:none !important;
+}
+html[data-msms-theme="dark"] #public-home .public-trust-strip span::before,
+html[data-msms-theme="night"] #public-home .public-trust-strip span::before,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #public-home .public-trust-strip span::before{
+  background:#214642 !important;
+  color:#6fe0cd !important;
+  -webkit-text-fill-color:#6fe0cd !important;
+}
+
+/* ---------- Footer: keep the reference layout, but make its palette mode-aware ---------- */
+#public-home .public-contact.footer-enhanced{
+  box-sizing:border-box !important;
+  width:100% !important;
+  min-width:0 !important;
+}
+html[data-msms-theme="light"] #public-home .public-contact.footer-enhanced,
+html[data-msms-theme="system"][data-msms-system-dark="0"] #public-home .public-contact.footer-enhanced{
+  background:#173f4b !important;
+  color:#d7efea !important;
+}
+html[data-msms-theme="dark"] #public-home .public-contact.footer-enhanced,
+html[data-msms-theme="night"] #public-home .public-contact.footer-enhanced,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #public-home .public-contact.footer-enhanced{
+  background:#101c1e !important;
+  color:#dcefeb !important;
+}
+#public-home .public-contact.footer-enhanced h3,
+#public-home .public-contact.footer-enhanced strong,
+#public-home .public-contact.footer-enhanced .footer-access-title{
+  color:#fff !important;
+  -webkit-text-fill-color:#fff !important;
+}
+#public-home .public-contact.footer-enhanced p,
+#public-home .public-contact.footer-enhanced .footer-feature-note,
+#public-home .public-contact.footer-enhanced .footer-access-copy{
+  color:#c4e8e0 !important;
+  -webkit-text-fill-color:#c4e8e0 !important;
+}
+#public-home .public-contact.footer-enhanced .footer-feature-list span{
+  color:#e5fbf5 !important;
+  -webkit-text-fill-color:#e5fbf5 !important;
+}
+#public-home .public-contact.footer-enhanced .footer-creator p b{
+  color:#65e0c3 !important;
+  -webkit-text-fill-color:#65e0c3 !important;
+}
+#public-home .public-contact.footer-enhanced .footer-creator a{
+  color:#d9fff5 !important;
+  -webkit-text-fill-color:#d9fff5 !important;
+}
+#public-home .public-contact.footer-enhanced .footer-feature-list span::before{
+  color:#57ddbc !important;
+  -webkit-text-fill-color:#57ddbc !important;
+}
+#public-home .public-contact.footer-enhanced .footer-creator,
+#public-home .public-contact.footer-enhanced .footer-access{
+  border-color:rgba(177,230,220,.28) !important;
+}
+html[data-msms-theme="light"] #public-home .public-footer,
+html[data-msms-theme="system"][data-msms-system-dark="0"] #public-home .public-footer{
+  background:#11323c !important;
+  color:#a9ccc5 !important;
+}
+html[data-msms-theme="dark"] #public-home .public-footer,
+html[data-msms-theme="night"] #public-home .public-footer,
+html[data-msms-theme="system"][data-msms-system-dark="1"] #public-home .public-footer{
+  background:#0b1517 !important;
+  color:#a9c8c3 !important;
+}
+
+/* ---------- Responsive header ---------- */
+@media (max-width:1100px){
+  #public-home .public-nav{padding-left:4% !important;padding-right:4% !important;gap:14px !important}
+  #public-home .public-logo.management-brand{font-size:17px !important}
+  #public-home .public-logo.management-brand img{width:42px !important;height:42px !important}
+  #public-home .public-nav nav{display:none !important}
+}
+@media (max-width:700px){
+  #public-home .public-nav{padding:11px 14px !important;min-height:70px !important}
+  #public-home .public-logo.management-brand{font-size:14px !important;gap:8px !important}
+  #public-home .public-logo.management-brand img{width:38px !important;height:38px !important}
+  #public-home .public-logo.management-brand > span{white-space:normal !important;line-height:1.12 !important}
+  #public-home .public-logo.management-brand small{font-size:6px !important;letter-spacing:.8px !important}
+  #public-home .public-actions{gap:5px !important}
+  #public-home .public-nav .public-actions button:not(.public-menu-toggle){min-height:38px !important;padding:8px 9px !important;font-size:10px !important}
+}
+@media (max-width:430px){
+  #public-home .public-logo.management-brand{max-width:45% !important;font-size:12px !important}
+  #public-home .public-logo.management-brand img{width:34px !important;height:34px !important}
+  #public-home .public-nav .public-actions button:not(.public-menu-toggle){padding:8px 7px !important;font-size:9px !important}
+}

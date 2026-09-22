@@ -1,0 +1,35 @@
+{
+  "name": "medical-store-management-system",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "test:finance": "node database/finance-live-transaction-test.js",
+    "test:live": "node database/live-transaction-test.js",
+    "db:preflight": "node database/db-preflight.js",
+    "db:finance-repair": "node database/finance-schema-repair.js",
+    "db:payment-fk-repair": "node database/payment-fk-repair.js",
+    "test:modules": "node database/module-integration-test.js",
+    "test:security": "node database/security-integration-test.js",
+    "test:edge": "node database/edge-case-integration-test.js",
+    "test:e2e": "node database/e2e-browser-test.js",
+    "test:all": "node database/run-all-tests.js",
+    "diagnose:sold-items-source": "node database/sold-items-source-diagnostic.js",
+    "diagnose:sold-items-live": "node database/sold-items-live-diagnostic.js",
+    "diagnose:sold-items-live-comparison": "node database/sold-items-live-comparison-diagnostic.js",
+    "diagnose:sold-items-schema-aware": "node database/sold-items-schema-aware-diagnostic.js",
+    "test:dashboard": "node database/dashboard-reference-e2e.js",
+    "db:repair-returns": "node database/repair-return-integrity.js",
+    "db:repair-returns:apply": "node database/repair-return-integrity.js --apply",
+    "diagnose:return-integrity": "node database/repair-return-integrity.js",
+    "diagnose:profile-photo": "node database/diagnose-profile-photo.js",
+    "build": "node database/build-check.js",
+    "test:static": "node database/build-check.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "mysql2": "3.14.3"
+  },
+  "version": "1.0.38"
+}

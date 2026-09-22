@@ -1,0 +1,79 @@
+/*
+ * Pragati Medical Store — Authoritative native scrolling fix
+ * Do not hijack wheel/touchpad events with JavaScript.
+ * The browser must own vertical scrolling so mouse wheels and 2-finger
+ * touchpad gestures behave normally on Windows laptops.
+ */
+html, body {
+  overscroll-behavior-y: auto;
+}
+
+body.app-active {
+  overflow: hidden !important;
+}
+
+#app.app:not(.hidden) {
+  height: 100vh !important;
+  min-height: 100vh !important;
+  overflow: hidden !important;
+}
+
+#app.app:not(.hidden) .workspace {
+  height: 100vh !important;
+  min-height: 0 !important;
+  max-height: 100vh !important;
+  overflow-y: auto !important;
+  overflow-x: hidden !important;
+  overscroll-behavior-y: auto !important;
+  overscroll-behavior-x: none !important;
+  -webkit-overflow-scrolling: touch !important;
+  scroll-behavior: auto !important;
+}
+
+#app.app:not(.hidden) .workspace > .content {
+  min-height: max-content;
+  overflow: visible !important;
+}
+
+#app.app:not(.hidden) .workspace > #account-footer {
+  flex: 0 0 auto !important;
+}
+
+/*
+ * Tables must scroll horizontally only. Vertical wheel/touchpad movement
+ * bubbles to .workspace instead of being trapped inside the table.
+ */
+#app .full-table,
+#app .bill-items,
+#app [data-horizontal-scroll],
+#app .history-table-wrap,
+#app .selectable-table-wrap {
+  max-width: 100% !important;
+  overflow-x: auto !important;
+  overflow-y: hidden !important;
+  overscroll-behavior-x: contain !important;
+  overscroll-behavior-y: auto !important;
+  -webkit-overflow-scrolling: touch !important;
+  scroll-behavior: auto !important;
+}
+
+/* Prevent nested panels from becoming accidental vertical scroll owners. */
+#app .content,
+#app .panel,
+#app .page-head,
+#app .toolbar {
+  overscroll-behavior-y: auto;
+}
+
+/* Sidebar keeps its own native vertical scrolling. */
+#app .sidebar {
+  overflow: hidden !important;
+}
+
+#app .sidebar > nav {
+  min-height: 0 !important;
+  overflow-y: auto !important;
+  overflow-x: hidden !important;
+  overscroll-behavior-y: contain !important;
+  -webkit-overflow-scrolling: touch !important;
+}

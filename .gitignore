@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+
+# Secrets / local environment
+.env
+.env.*
+!.env.example
+
+# Runtime / local data
+uploads/
+server.pid
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+
+# Archives / local test output
+*.zip
+coverage/

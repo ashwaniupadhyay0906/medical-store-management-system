@@ -1,0 +1,138 @@
+/* Inventory-only responsive and form polish. Desktop layout remains unchanged. */
+#app .inventory-form-grid{
+  display:grid!important;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:18px 22px!important;
+  align-items:start;
+  width:100%;
+  margin:0;
+}
+#app .inventory-form-grid label{
+  display:flex!important;
+  flex-direction:column!important;
+  align-items:stretch!important;
+  gap:7px;
+  min-width:0;
+  margin:0!important;
+  color:#35545d;
+  font-size:12px;
+  font-weight:700;
+  line-height:1.35;
+}
+#app .inventory-form-grid input,
+#app .inventory-form-grid select,
+#app .inventory-form-grid textarea{
+  width:100%!important;
+  min-width:0!important;
+  min-height:44px;
+  margin:0!important;
+  padding:10px 12px!important;
+  border:1px solid #d8e7e4!important;
+  border-radius:9px!important;
+  background:#fff!important;
+  color:#193641;
+  outline:none;
+  box-shadow:0 1px 2px rgba(22,67,61,.03);
+}
+#app .inventory-form-grid input:focus,
+#app .inventory-form-grid select:focus,
+#app .inventory-form-grid textarea:focus{
+  border-color:#72cbbd!important;
+  box-shadow:0 0 0 3px rgba(10,154,133,.09)!important;
+}
+#app .inventory-form-grid textarea{
+  min-height:92px;
+  resize:vertical;
+}
+#app .inventory-form-grid label:last-child{
+  grid-column:1/-1;
+}
+#app .inventory-form-grid + .option-row{
+  margin-top:20px!important;
+  padding:13px 15px!important;
+  border:1px solid #dfecea!important;
+  border-radius:9px!important;
+  background:#f8fcfb!important;
+  color:#5f777e;
+}
+#app .inventory-form-grid ~ .primary{
+  margin-top:18px!important;
+  min-height:44px;
+  padding:11px 18px!important;
+  border-radius:9px!important;
+}
+#app .inventory-form-grid input[readonly]{
+  background:#f3f8f7!important;
+  color:#607a80;
+}
+#app .inventory-form-grid select{
+  cursor:pointer;
+}
+#app .inventory-form-grid ~ .primary + .full-table,
+#app .inventory-form-grid + .primary + .full-table{
+  margin-top:20px!important;
+}
+
+/* Keep wide inventory tables genuinely wide on phones/tablets; users can swipe horizontally. */
+#app .inventory-form-grid + .option-row + .primary{}
+#app .full-table:has(table.table){
+  min-width:0;
+}
+#app .full-table .table{
+  min-width:760px;
+}
+#app .full-table .table th,
+#app .full-table .table td{
+  white-space:nowrap;
+  overflow-wrap:normal!important;
+  word-break:normal!important;
+}
+#app .full-table .table td:first-child,
+#app .full-table .table th:first-child{
+  white-space:normal;
+}
+
+@media (max-width:900px){
+  #app .inventory-form-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:15px 16px!important}
+  #app .inventory-form-grid input,
+  #app .inventory-form-grid select,
+  #app .inventory-form-grid textarea{min-height:43px}
+}
+@media (max-width:720px){
+  #app .content{overflow-x:hidden}
+  #app .page-head{width:100%;}
+  #app .inventory-form-grid{grid-template-columns:1fr!important;gap:14px!important}
+  #app .inventory-form-grid label:last-child{grid-column:auto}
+  #app .inventory-form-grid input,
+  #app .inventory-form-grid select,
+  #app .inventory-form-grid textarea{font-size:16px!important;min-height:46px;padding:11px 12px!important}
+  #app .inventory-form-grid ~ .primary{width:100%;margin-top:16px!important}
+  #app .full-table{
+    width:100%!important;
+    max-width:100%!important;
+    overflow-x:auto!important;
+    overflow-y:hidden!important;
+    -webkit-overflow-scrolling:touch;
+    padding:7px!important;
+  }
+  #app .full-table .table{min-width:760px!important;width:max-content!important}
+  #app .full-table .table th{font-size:10px!important;letter-spacing:.15px;white-space:nowrap!important}
+  #app .full-table .table td{font-size:11px!important;white-space:nowrap!important}
+  #app .inventory-form-grid + .option-row{font-size:11px!important;line-height:1.45}
+}
+@media (max-width:480px){
+  #app .content{padding-left:12px!important;padding-right:12px!important}
+  #app .inventory-form-grid{gap:12px!important}
+  #app .inventory-form-grid label{font-size:12px!important}
+  #app .panel:has(.inventory-form-grid){padding:14px!important;border-radius:12px!important}
+  #app .page-head h2{font-size:19px!important}
+  #app .page-head p{font-size:11px!important;line-height:1.45}
+  #app .full-table .table{min-width:720px!important}
+}
+@media (max-width:360px){
+  #app .content{padding-left:9px!important;padding-right:9px!important}
+  #app .panel:has(.inventory-form-grid){padding:12px!important}
+  #app .inventory-form-grid input,
+  #app .inventory-form-grid select,
+  #app .inventory-form-grid textarea{min-height:44px}
+}

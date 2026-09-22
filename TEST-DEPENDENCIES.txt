@@ -1,0 +1,7 @@
+Runtime installation is intentionally kept minimal so `npm install` installs only what the application needs to run.
+
+Playwright is used only by optional browser/E2E test scripts. It is listed separately in package.test.json and is not installed during normal application setup.
+
+If browser tests are needed later:
+  npm install --save-dev --package-lock=false playwright@1.55.0
+  npx playwright install chromium

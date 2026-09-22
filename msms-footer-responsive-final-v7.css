@@ -1,0 +1,227 @@
+/* MSMS V7 — final mobile footer authority.
+   Fixes the public landing footer at 430px and below without changing its content.
+   Also gives the authenticated account footer a safe mobile layout. */
+
+#public-home{
+  width:100% !important;
+  max-width:100vw !important;
+  overflow-x:hidden !important;
+}
+
+#public-home .public-contact.footer-enhanced{
+  box-sizing:border-box !important;
+  width:100% !important;
+  max-width:100% !important;
+  min-width:0 !important;
+  margin:0 !important;
+  overflow:hidden !important;
+}
+#public-home .public-contact.footer-enhanced *,
+#public-home .public-footer{
+  box-sizing:border-box !important;
+  min-width:0 !important;
+}
+
+#public-home .public-contact.footer-enhanced .public-footer-brand,
+#public-home .public-contact.footer-enhanced .footer-creator,
+#public-home .public-contact.footer-enhanced .footer-access{
+  width:100% !important;
+  max-width:100% !important;
+  min-width:0 !important;
+}
+#public-home .footer-feature-list span,
+#public-home .footer-creator p,
+#public-home .footer-access-copy,
+#public-home .footer-version{
+  overflow-wrap:anywhere !important;
+  word-break:break-word !important;
+  white-space:normal !important;
+}
+
+@media (max-width:700px){
+  #public-home .public-contact.footer-enhanced{
+    display:grid !important;
+    grid-template-columns:minmax(0,1fr) !important;
+    grid-template-rows:auto auto auto !important;
+    gap:0 !important;
+    padding:26px 18px 24px !important;
+    border-radius:0 !important;
+    overflow:hidden !important;
+  }
+  #public-home .public-footer-brand{
+    grid-column:1 !important;
+    grid-row:1 !important;
+    padding:0 0 22px !important;
+  }
+  #public-home .public-footer-brand h3{
+    display:flex !important;
+    align-items:center !important;
+    gap:11px !important;
+    width:100% !important;
+    margin:0 0 15px !important;
+  }
+  #public-home .public-footer-brand h3 img{
+    width:46px !important;
+    height:46px !important;
+    flex:0 0 46px !important;
+    object-fit:contain !important;
+  }
+  #public-home .public-footer-brand h3 .footer-brand-copy{
+    min-width:0 !important;
+    flex:1 1 auto !important;
+  }
+  #public-home .public-footer-brand h3 .footer-brand-copy b{
+    display:block !important;
+    font-size:15px !important;
+    line-height:1.25 !important;
+    overflow-wrap:anywhere !important;
+  }
+  #public-home .public-footer-brand h3 .footer-brand-copy small{
+    display:block !important;
+    margin-top:4px !important;
+    font-size:8px !important;
+    line-height:1.3 !important;
+    letter-spacing:1px !important;
+  }
+  #public-home .footer-feature-list{
+    display:grid !important;
+    grid-template-columns:repeat(2,minmax(0,1fr)) !important;
+    gap:8px 10px !important;
+    width:100% !important;
+    margin:0 !important;
+  }
+  #public-home .footer-feature-list span{
+    display:block !important;
+    width:100% !important;
+    padding:6px 5px !important;
+    font-size:11px !important;
+    line-height:1.35 !important;
+  }
+  #public-home .footer-feature-note{
+    margin:13px 0 0 !important;
+    font-size:10.5px !important;
+    line-height:1.5 !important;
+  }
+  #public-home .footer-creator{
+    grid-column:1 !important;
+    grid-row:2 !important;
+    border-left:0 !important;
+    border-top:1px solid rgba(177,230,220,.28) !important;
+    padding:20px 0 !important;
+  }
+  #public-home .footer-creator strong,
+  #public-home .footer-access-title{
+    display:block !important;
+    font-size:14px !important;
+    line-height:1.3 !important;
+  }
+  #public-home .footer-creator p{
+    margin:8px 0 0 !important;
+    font-size:11px !important;
+    line-height:1.65 !important;
+  }
+  #public-home .footer-creator p b{
+    display:block !important;
+    font-size:12px !important;
+    margin-bottom:2px !important;
+  }
+  #public-home .footer-creator p span,
+  #public-home .footer-creator p a{
+    display:block !important;
+  }
+  #public-home .creator-photo{
+    display:block !important;
+    width:64px !important;
+    height:64px !important;
+    margin:12px 0 0 !important;
+    border-radius:50% !important;
+    object-fit:cover !important;
+  }
+  #public-home .footer-version{
+    display:inline-block !important;
+    margin-top:9px !important;
+    font-size:9.5px !important;
+    line-height:1.3 !important;
+  }
+  #public-home .footer-access{
+    grid-column:1 !important;
+    grid-row:3 !important;
+    border-left:0 !important;
+    border-top:1px solid rgba(177,230,220,.28) !important;
+    padding:20px 0 0 !important;
+    text-align:left !important;
+  }
+  #public-home .footer-access-copy{
+    width:100% !important;
+    max-width:none !important;
+    margin:8px 0 0 !important;
+    font-size:10.5px !important;
+    line-height:1.6 !important;
+  }
+  #public-home .public-footer{
+    width:100% !important;
+    padding:13px 18px max(13px,env(safe-area-inset-bottom)) !important;
+    font-size:10px !important;
+    line-height:1.5 !important;
+    text-align:center !important;
+  }
+}
+
+@media (max-width:420px){
+  #public-home .public-contact.footer-enhanced{padding-left:14px !important;padding-right:14px !important;}
+  #public-home .public-footer-brand{padding-bottom:20px !important;}
+  #public-home .public-footer-brand h3{gap:9px !important;}
+  #public-home .public-footer-brand h3 img{width:42px !important;height:42px !important;flex-basis:42px !important;}
+  #public-home .public-footer-brand h3 .footer-brand-copy b{font-size:14px !important;}
+  #public-home .public-footer-brand h3 .footer-brand-copy small{font-size:7px !important;letter-spacing:.8px !important;}
+  #public-home .footer-feature-list{grid-template-columns:1fr 1fr !important;gap:7px 8px !important;}
+  #public-home .footer-feature-list span{font-size:10.5px !important;padding:5px 4px !important;}
+  #public-home .footer-feature-note{font-size:10px !important;}
+  #public-home .footer-creator strong,#public-home .footer-access-title{font-size:13px !important;}
+  #public-home .footer-creator p,#public-home .footer-access-copy{font-size:10.5px !important;}
+}
+
+@media (max-width:340px){
+  #public-home .footer-feature-list{grid-template-columns:1fr !important;}
+  #public-home .footer-feature-list span{font-size:10.5px !important;}
+}
+
+/* Authenticated workspace footer: target the actual markup emitted by profile-footer.js. */
+#app #account-footer{
+  box-sizing:border-box !important;
+  width:calc(100% - 32px) !important;
+  max-width:100% !important;
+  min-width:0 !important;
+  margin:18px 16px 22px !important;
+  overflow:hidden !important;
+}
+#app #account-footer .footer-sections{
+  display:grid !important;
+  grid-template-columns:repeat(3,minmax(0,1fr)) !important;
+  width:100% !important;
+  min-width:0 !important;
+}
+#app #account-footer .footer-section,
+#app #account-footer .footer-fields,
+#app #account-footer .footer-field{min-width:0 !important;box-sizing:border-box !important;}
+#app #account-footer .footer-field span,
+#app #account-footer .footer-field strong{overflow-wrap:anywhere !important;word-break:break-word !important;white-space:normal !important;}
+
+@media (max-width:700px){
+  #app #account-footer{width:calc(100% - 20px) !important;margin:16px 10px 18px !important;padding:0 !important;}
+  #app #account-footer .footer-sections{display:grid !important;grid-template-columns:1fr !important;}
+  #app #account-footer .footer-section{width:100% !important;padding:17px 15px !important;border-left:0 !important;}
+  #app #account-footer .footer-section + .footer-section{border-top:1px solid rgba(225,255,250,.2) !important;}
+  #app #account-footer .footer-section-title{font-size:12px !important;line-height:1.35 !important;margin:0 0 11px !important;}
+  #app #account-footer .admin-profile{display:flex !important;align-items:center !important;gap:11px !important;}
+  #app #account-footer .admin-avatar{width:48px !important;height:48px !important;flex:0 0 48px !important;}
+  #app #account-footer .admin-name{font-size:13px !important;line-height:1.35 !important;overflow-wrap:anywhere !important;}
+  #app #account-footer .admin-role{font-size:10px !important;line-height:1.35 !important;}
+  #app #account-footer .footer-fields{display:grid !important;grid-template-columns:repeat(2,minmax(0,1fr)) !important;gap:11px 14px !important;}
+  #app #account-footer .footer-field span{display:block !important;font-size:9px !important;line-height:1.25 !important;}
+  #app #account-footer .footer-field strong{display:block !important;margin-top:3px !important;font-size:11px !important;line-height:1.4 !important;}
+}
+
+@media (max-width:380px){
+  #app #account-footer .footer-fields{grid-template-columns:1fr !important;gap:9px !important;}
+}
