@@ -15,8 +15,47 @@
     let box=document.getElementById('inventory-subnav');
     if(!box){box=document.createElement('div');box.id='inventory-subnav';box.className='inventory-subnav';inv.insertAdjacentElement('afterend',box)}
     box.innerHTML=[['medicines','Medicine List'],['locations','Stock Location'],['adjustment','Stock Adjustment'],['transfer','Stock Transfer'],['expiry','Expiry Management'],['damage','Damage Stock']].map(([k,l])=>`<button type="button" data-inventory-tab="${k}" aria-current="${k===activeTab?'page':'false'}">${l}</button>`).join('');
-    box.querySelectorAll('[data-inventory-tab]').forEach(b=>{b.classList.toggle('active',b.dataset.inventoryTab===activeTab);b.onclick=e=>{e.stopPropagation();activeTab=b.dataset.inventoryTab;renderInventory(activeTab)}});
-    inv.onclick=e=>{if(e.target.closest('[data-inventory-tab]'))return;activeTab='medicines';renderInventory('medicines')};
+    box.querySelectorAll('[data-inventory-tab]').forEach(b => {
+    b.classList.toggle(
+        'active',
+        b.dataset.inventoryTab === activeTab
+    );
+
+    b.onclick = e => {
+        e.stopPropagation();
+
+        activeTab = b.dataset.inventoryTab;
+
+        // Open selected Inventory section
+        renderInventory(activeTab);
+
+        // Close sidebar on mobile/tablet
+        const isMobile =
+            window.innerWidth <= 1024 ||
+            window.matchMedia('(pointer: coarse)').matches;
+
+        if (isMobile) {
+            const sidebar = document.querySelector('#app .sidebar');
+
+            if (sidebar) {
+                sidebar.classList.remove('open');
+                sidebar.classList.remove('active');
+            }
+
+            document.body.classList.remove('sidebar-open');
+            document.documentElement.classList.remove('sidebar-open');
+
+            // Remove any mobile overlay/backdrop if present
+            document.querySelectorAll(
+                '.sidebar-overlay, .mobile-sidebar-overlay, .nav-overlay'
+            ).forEach(el => {
+                el.classList.remove('active');
+                el.classList.remove('open');
+            });
+        }
+    };
+});   
+inv.onclick=e=>{if(e.target.closest('[data-inventory-tab]'))return;activeTab='medicines';renderInventory('medicines')};
     box.classList.remove('hidden');
   }
   async function load(url){return api(url)}
